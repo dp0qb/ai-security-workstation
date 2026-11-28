@@ -1,0 +1,2 @@
+def record(event):
+    return {"event_id": event.id, "route": event.route, "status": event.status}

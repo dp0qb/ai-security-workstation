@@ -1,0 +1,2 @@
+def record(event):
+    return dict(event.approved_items)

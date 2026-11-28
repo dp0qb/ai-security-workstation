@@ -1,0 +1,2 @@
+def record(msg):
+    return {"status": msg.status, "event_id": msg.id, "route": msg.route}
