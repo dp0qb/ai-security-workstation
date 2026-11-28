@@ -1,0 +1,6 @@
+{
+  "before": {"guest_write": true, "log_fields": ["actor_alias", "demo_private"], "audit": false},
+  "after": {"guest_write": false, "log_fields": ["actor_alias"], "audit": true},
+  "log": {"actor_alias": "fictional-07"},
+  "expected": {"guest_write": false, "log_fields": ["actor_alias"], "audit": true}
+}
