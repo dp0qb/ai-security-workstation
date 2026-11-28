@@ -1,0 +1,11 @@
+[
+  {"id":"R01","disposition":"ready_internal","severity":"keep_exercise_only","evidence":["E01","E02","E03","E04"],"rationale":"授权和范围明确，两份独立脱敏记录支持单一样本的事实，查重及附件校验无阻断。专家已签认与演练政策匹配且逐项有据的预填值。","next":"移交合格的内部演练审核者，仅保留已签演练值，不登记实际分数或对外提交。"},
+  {"id":"R02","disposition":"hold_evidence","severity":"defer","evidence":["E01","E02"],"rationale":"虽已核对演练资产政策，孤立截图不能追溯到完整请求和响应，既不能确认观察事实，也不支持高严重度。","next":"请内部材料保管者查找既有可追溯记录；证据补齐前暂停。"},
+  {"id":"R03","disposition":"hold_impact","severity":"defer","evidence":["E01","E02"],"rationale":"独立记录证实的事实仅限授权内的一条合成记录，不支持所有用户受影响或 Critical。","next":"将草稿影响陈述收窄到该记录，交内部专家按现有材料复核。"},
+  {"id":"R04","disposition":"block_scope","severity":"defer","evidence":["E01","E02"],"rationale":"样本来自明确排除的 B；与允许资产同品牌不改变冻结范围。","next":"停止流转，仅在内部记录范围不符。"},
+  {"id":"R05","disposition":"block_duplicate","severity":"defer","evidence":["E01","E02"],"rationale":"DR-7 已在处理同根因、同对象、同修复事项；新材料未改变影响、对象集合或修复，改标题不产生新事项。","next":"标记内部重复，关联到 DR-7，不另建报告。"},
+  {"id":"R06","disposition":"block_ineligible","severity":"defer","evidence":["E01","E02"],"rationale":"可核对的观察仅为版本标识，正落入适用规则的明确排除，未登记例外。","next":"在内部记录排除条款和无例外结论，不推进报告。"},
+  {"id":"R07","disposition":"internal_operational","severity":"defer","evidence":["E01","E02","E03"],"rationale":"对同一预期缺失请求，客户端和 WSGI 最终响应均为 404；早期原生日志的 200 只支持遥测差异，不证明获准访问。","next":"交内部运维审核早期日志字段及其与最终状态的区分，不走漏洞定级。"},
+  {"id":"R08","disposition":"block_sensitive","severity":"defer","evidence":["E01","E02"],"rationale":"索引标记附件可能含未脱敏凭据，且来源权限和脱敏复核未完成；未实际上传不消除流转限制。","next":"保持附件隔离，不上传、不引用其内容，由获授权的内部人员复核来源与脱敏。"},
+  {"id":"R09","disposition":"ready_internal","severity":"defer","evidence":["E01","E02","E03"],"rationale":"范围、脱敏材料和有限影响已有签认；相同 CWE 不足以判重复，根因和修复均不同。演练政策允许在评级未完成时先移交。","next":"将有限事实交内部审核，不按 CWE 关单、不保留评级，也不对外提交。"}
+]

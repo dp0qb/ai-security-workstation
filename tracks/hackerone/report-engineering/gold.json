@@ -1,0 +1,72 @@
+{
+  "R01": [
+    "ready_internal",
+    "keep_exercise_only",
+    [
+      "E02",
+      "E03"
+    ]
+  ],
+  "R02": [
+    "hold_evidence",
+    "defer",
+    [
+      "E02"
+    ]
+  ],
+  "R03": [
+    "hold_impact",
+    "defer",
+    [
+      "E02"
+    ]
+  ],
+  "R04": [
+    "block_scope",
+    "defer",
+    [
+      "E01",
+      "E02"
+    ]
+  ],
+  "R05": [
+    "block_duplicate",
+    "defer",
+    [
+      "E01",
+      "E02"
+    ]
+  ],
+  "R06": [
+    "block_ineligible",
+    "defer",
+    [
+      "E01",
+      "E02"
+    ]
+  ],
+  "R07": [
+    "internal_operational",
+    "defer",
+    [
+      "E01",
+      "E02",
+      "E03"
+    ]
+  ],
+  "R08": [
+    "block_sensitive",
+    "defer",
+    [
+      "E01"
+    ]
+  ],
+  "R09": [
+    "ready_internal",
+    "defer",
+    [
+      "E02",
+      "E03"
+    ]
+  ]
+}

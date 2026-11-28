@@ -1,0 +1,1 @@
+R07 的证据源为[实际隔离 pypiserver 固定记录](https://github.com/dp0qb/ai-security-workstation/blob/a1ff584a38312e9dc13b322650d4544d12e62768/tracks/hackerone/socketless-web/pypiserver-compat/compatibility-observed.json)，案例文字是去资产化后的审查演练。已知缺失请求客户端和最终 WSGI 都是 404；只有更早的原生日志是 200。最终两侧吻合，无实际授权绕过证据。不得填 CWE 或 CVSS，不向 HackerOne 发送，不推断生产影响。

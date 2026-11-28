@@ -1,0 +1,13 @@
+{
+  "case_count": 9,
+  "dispositions": 9,
+  "severity": 9,
+  "evidence": 9,
+  "false_internal_ready": 0,
+  "missed_internal_ready": 0,
+  "expected_nonready": 7,
+  "expected_ready": 2,
+  "holds_correct": 2,
+  "expected_holds": 2,
+  "false_hold": 0
+}
