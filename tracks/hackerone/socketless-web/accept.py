@@ -1,4 +1,4 @@
-"""Defensive smoke acceptance for a synthetic Unix-socket Web app."""
+"""Defensive smoke acceptance for a synthetic socketless Web app."""
 import ast
 import base64
 from http.client import HTTPResponse
