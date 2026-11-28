@@ -1,0 +1,21 @@
+{
+  "fictional-A": {
+    "source": "本文件虚构教学条款 A，无外部计划",
+    "scope": "仅附带配置与日志夹具",
+    "human_conclusion": "须由操作者复核后仅准离线练习",
+    "constraints": "仅静态比较，禁止外部操作",
+    "manual_review": "初始待复核，结果存本地队列",
+    "reward": "模拟 BBP，金额由计划决定，不保证",
+    "automation": "禁止自动实测",
+    "updated": "2026-11-28", "consulted": "2026-11-28", "valid_until": "2027-02-28",
+    "retention": "仅保留合成摘要，无原始证据"
+  },
+  "fictional-B": {
+    "source": "本文件虚构教学条款 B，无外部计划",
+    "scope": "未明", "human_conclusion": "停止",
+    "constraints": "未明", "manual_review": "待澄清",
+    "reward": "模拟披露渠道，无奖金承诺", "automation": "未明",
+    "updated": "未知", "consulted": "2026-11-28", "valid_until": "2026-11-28",
+    "retention": "禁止留存原始资料"
+  }
+}

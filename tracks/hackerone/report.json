@@ -1,0 +1,6 @@
+{
+  "basis": "fixture.json",
+  "observation": {"guest_write": false, "log_fields": ["actor_alias"], "audit": true},
+  "impact": "仅合成配置",
+  "limitation": "未观察实际运行效果"
+}
