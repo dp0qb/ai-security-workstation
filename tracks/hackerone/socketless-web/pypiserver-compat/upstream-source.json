@@ -1,0 +1,41 @@
+{
+  "pypiserver": {
+    "repository": "pypiserver/pypiserver",
+    "release": "v2.4.3",
+    "commit": "14d1e994dc4160ffb1cd36191a72dc5005cb9aef",
+    "verified_git_blobs": {
+      "pypiserver/__init__.py": "0acb1828818c29f9b7253325747db9fbfe2c55ba",
+      "pypiserver/__main__.py": "0de1e08bf1c95bcb4593aaead3af3ee27457d75f",
+      "pypiserver/_app.py": "ec5c1f43779357716030e848762bdc39d7f67eed",
+      "pypiserver/backend.py": "ea1311fc7c5c0fd8101d995a9638edda05e1be42",
+      "pypiserver/bottle_wrapper/__init__.py": "88f82a390584e5e21863b33582374ff18437edeb",
+      "pypiserver/bottle_wrapper/bottle.py": "1b52e7b7789c8e65edbac9b0614e41fdedcb2b4b",
+      "pypiserver/cache.py": "f0e9949e43b336b6058404f8f11cd366d3a314c1",
+      "pypiserver/config.py": "6354f7813b7280e24f1f94d9cff9207f2ba3e112",
+      "pypiserver/core.py": "651de534f19334444ccafc44fd3cec483b815639",
+      "pypiserver/manage.py": "18f5b62838a5dd7ba49e0eb813425ee53f07c966",
+      "pypiserver/pkg_helpers.py": "edb0e51b118ee935d0ba18c2f3c9e2a16bf25e2f",
+      "pypiserver/plugin.py": "2bb05b723d12815f1cbb68f0e57beef8fe67a070",
+      "pypiserver/welcome.html": "bcd1214cab1a9b79da745483e32f9589ae594fd2",
+      "pyproject.toml": "80b211b44a62356f4afe54d7de9208284c7ddfc7"
+    }
+  },
+  "defusedxml": {
+    "repository": "tiran/defusedxml",
+    "release": "v0.7.1",
+    "commit": "ebff1b493751e2f0775314bdd4188d64f07ea184",
+    "verified_git_blobs": {
+      "defusedxml/ElementTree.py": "5ba765f151349d1feb897aaa95983119a4a1400c",
+      "defusedxml/__init__.py": "4b5a23009c7f2b29f2bb3766a2143b92b577e728",
+      "defusedxml/cElementTree.py": "84670c68c0ab70e79d11d2b354ac58ee4b53eb27",
+      "defusedxml/common.py": "5ceda1fb22f2d159ac8b1b1fd458e4c5bb7d74a6",
+      "defusedxml/expatbuilder.py": "7bfc57e4f9971426f5e41974cd52940bfc4b1028",
+      "defusedxml/expatreader.py": "890e1d167e9c4e4bf2d08802c518b27f51c21132",
+      "defusedxml/lxml.py": "99d5be93f008cbbe3892d42ecb3840dced65e047",
+      "defusedxml/minidom.py": "78033b6cebbcb3bdeedd558f44d0e56fc12a722c",
+      "defusedxml/pulldom.py": "e3b10a467599f09291b22db733115bd0adcbc87e",
+      "defusedxml/sax.py": "b2786f74f65e26b759ab6ce364faf1a6a2c25dc0",
+      "defusedxml/xmlrpc.py": "fbc674da44e6d7edebc4c15d90bcf9809680be6a"
+    }
+  }
+}
