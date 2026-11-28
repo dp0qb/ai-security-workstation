@@ -1,0 +1,47 @@
+{
+  "sample": "previously recorded fixed pypiserver WSGI harness; not a new application run",
+  "canonicalMatches": 5,
+  "nativeMatches": 4,
+  "rows": [
+    {
+      "method": "GET",
+      "path": "/",
+      "client": 200,
+      "wsgi": 200,
+      "native": 200,
+      "result": "consistent"
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "client": 200,
+      "wsgi": 200,
+      "native": 200,
+      "result": "consistent"
+    },
+    {
+      "method": "GET",
+      "path": "/simple/",
+      "client": 200,
+      "wsgi": 200,
+      "native": 200,
+      "result": "consistent"
+    },
+    {
+      "method": "GET",
+      "path": "/packages/",
+      "client": 200,
+      "wsgi": 200,
+      "native": 200,
+      "result": "consistent"
+    },
+    {
+      "method": "GET",
+      "path": "/simple/fixture-absent/",
+      "client": 404,
+      "wsgi": 404,
+      "native": 200,
+      "result": "native_discrepancy"
+    }
+  ]
+}

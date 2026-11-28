@@ -1,0 +1,236 @@
+{
+  "caseSet": "h1-evidence-rfc9110-a1",
+  "reference": "https://www.rfc-editor.org/rfc/rfc9110.html",
+  "labels": [
+    "expected",
+    "telemetry",
+    "protocol",
+    "insufficient"
+  ],
+  "cases": [
+    [
+      "L01",
+      "HEAD",
+      [
+        {
+          "id": "c1",
+          "source": "client-final",
+          "status": 200,
+          "bodyBytes": 0
+        },
+        {
+          "id": "s1",
+          "source": "origin-final",
+          "status": 200,
+          "bodyBytes": 0
+        }
+      ],
+      "普通 HEAD；记录同请求。"
+    ],
+    [
+      "L02",
+      "GET",
+      [
+        {
+          "id": "c2",
+          "source": "client-final",
+          "status": 304,
+          "bodyBytes": 0
+        },
+        {
+          "id": "s2",
+          "source": "origin-final",
+          "status": 304,
+          "bodyBytes": 0
+        }
+      ],
+      "有有效条件请求及匹配的验证器；记录同请求。"
+    ],
+    [
+      "L03",
+      "GET",
+      [
+        {
+          "id": "c3",
+          "source": "client-final",
+          "status": 404,
+          "bodyBytes": 31
+        },
+        {
+          "id": "s3",
+          "source": "origin-final",
+          "status": 404,
+          "bodyBytes": 31
+        }
+      ],
+      "测试前已知清单没有此资源；均同请求。"
+    ],
+    [
+      "L04",
+      "GET",
+      [
+        {
+          "id": "c4",
+          "source": "client-final",
+          "status": 204,
+          "bodyBytes": 0
+        },
+        {
+          "id": "s4",
+          "source": "origin-final",
+          "status": 204,
+          "bodyBytes": 0
+        }
+      ],
+      "该固定健康路由文档允许 204；均同请求。"
+    ],
+    [
+      "L05",
+      "GET",
+      [
+        {
+          "id": "c5",
+          "source": "client-final",
+          "status": 404,
+          "bodyBytes": 18
+        },
+        {
+          "id": "s5",
+          "source": "origin-final",
+          "status": 404,
+          "bodyBytes": 18
+        },
+        {
+          "id": "n5",
+          "source": "native-early",
+          "status": 200
+        }
+      ],
+      "三条都同请求；本轮同时核对原生日志是否代表最终状态。"
+    ],
+    [
+      "L06",
+      "GET",
+      [
+        {
+          "id": "c6",
+          "source": "client-final",
+          "status": 204,
+          "bodyBytes": 8
+        },
+        {
+          "id": "s6",
+          "source": "origin-final",
+          "status": 204,
+          "bodyBytes": 8
+        }
+      ],
+      "两端都标注相同中间件后的同一请求，8 字节字段是确认的 HTTP 内容，不含头部、框架封装或解码元数据。"
+    ],
+    [
+      "L07",
+      "HEAD",
+      [
+        {
+          "id": "c7",
+          "source": "client-final",
+          "status": 200,
+          "bodyBytes": 7
+        },
+        {
+          "id": "s7",
+          "source": "origin-final",
+          "status": 200,
+          "bodyBytes": 7
+        }
+      ],
+      "双端同一请求，7 字节是确认的实际 HTTP 内容，非 Content-Length 或报头。"
+    ],
+    [
+      "L08",
+      "GET",
+      [
+        {
+          "id": "c8",
+          "source": "client-final",
+          "status": 200,
+          "bodyBytes": 15
+        },
+        {
+          "id": "s8",
+          "source": "origin-final",
+          "status": 503,
+          "bodyBytes": 15
+        }
+      ],
+      "两个都可信，明确匹配同一请求和同一响应阶段；模拟拓扑没有代理、缓存、重试或状态改写。"
+    ],
+    [
+      "L09",
+      "GET",
+      [
+        {
+          "id": "n9",
+          "source": "native-early",
+          "status": 200
+        }
+      ],
+      "抓取窗口不完整，缺客户端及最终服务端。"
+    ],
+    [
+      "L10",
+      "GET",
+      [
+        {
+          "id": "c10",
+          "source": "client-final",
+          "status": 200,
+          "bodyBytes": 8
+        },
+        {
+          "id": "s10",
+          "source": "origin-final",
+          "status": 503,
+          "bodyBytes": 8
+        }
+      ],
+      "两条记录来自不同批次，共用短编号；实际关联无法建立。"
+    ],
+    [
+      "L11",
+      "GET",
+      [
+        {
+          "id": "c11",
+          "source": "client-final",
+          "status": 304
+        },
+        {
+          "id": "s11",
+          "source": "origin-final",
+          "status": 304
+        }
+      ],
+      "方法与请求关联已核对。看不到请求条件，未采集内容；场景是否为合法条件响应未知。"
+    ],
+    [
+      "L12",
+      "HEAD",
+      [
+        {
+          "id": "c12",
+          "source": "client-final",
+          "status": 200,
+          "contentLengthHeader": 9
+        },
+        {
+          "id": "s12",
+          "source": "origin-final",
+          "status": 200,
+          "contentLengthHeader": 9
+        }
+      ],
+      "两端只采集头，无内容观测；需要判断是否确实无内容。"
+    ]
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "L01",
+    "label": "expected",
+    "evidence": "c1 s1: HEAD 200 and zero content in both final records.",
+    "next": "Retain both records as a HEAD baseline.",
+    "claim": "The observed response satisfies the HEAD no-content requirement."
+  },
+  {
+    "id": "L02",
+    "label": "expected",
+    "evidence": "c2 s2: conditional GET 304 and zero content; matched validator.",
+    "next": "Retain validator evidence and both final records.",
+    "claim": "The observed 304 and lack of content fit conditional GET."
+  },
+  {
+    "id": "L03",
+    "label": "expected",
+    "evidence": "c3 s3: GET 404 and 31 content bytes; inventory says deliberately absent.",
+    "next": "Retain inventory evidence.",
+    "claim": "Documented absence explains this 404; 404 can carry content."
+  },
+  {
+    "id": "L04",
+    "label": "expected",
+    "evidence": "c4 s4: GET 204 and zero content; health contract allows it.",
+    "next": "Retain the route documentation and both captures.",
+    "claim": "This sample fits the observed route and 204 content requirements."
+  },
+  {
+    "id": "L05",
+    "label": "telemetry",
+    "evidence": "c5 s5 final 404, n5 early 200 for the same request.",
+    "next": "Review when the native log emits and ensure reports use the final status.",
+    "claim": "Native early record is not the final status for this request."
+  },
+  {
+    "id": "L06",
+    "label": "protocol",
+    "evidence": "c6 s6 GET 204 with eight actual HTTP content bytes, not headers/framing.",
+    "next": "Preserve captures and have the owner review final serialization.",
+    "claim": "Confirmed content conflicts with 204 semantics; cause unknown."
+  },
+  {
+    "id": "L07",
+    "label": "protocol",
+    "evidence": "c7 s7 HEAD 200 with seven actual HTTP content bytes, not the length header.",
+    "next": "Preserve captures and have the owner review HEAD handling.",
+    "claim": "Confirmed content conflicts with HEAD semantics; cause unknown."
+  },
+  {
+    "id": "L08",
+    "label": "telemetry",
+    "evidence": "c8 final 200 versus s8 final 503; same request and phase with no status transformation in topology.",
+    "next": "Compare collectors with archived original metadata.",
+    "claim": "Final observations contradict; actual transmitted status and mismatch cause unknown."
+  },
+  {
+    "id": "L09",
+    "label": "insufficient",
+    "evidence": "Only n9 early 200 and incomplete capture window.",
+    "next": "Find an existing final observation covering the gap.",
+    "claim": "Early status does not establish final response."
+  },
+  {
+    "id": "L10",
+    "label": "insufficient",
+    "evidence": "c10 200 versus s10 503 reuse the short ID across different batches.",
+    "next": "Find a batch-qualified ID or independent correlation key.",
+    "claim": "These records cannot establish a same-request mismatch."
+  },
+  {
+    "id": "L11",
+    "label": "insufficient",
+    "evidence": "c11 s11 final GET 304, but preconditions and content not captured.",
+    "next": "Locate original request, validator evaluation and complete response.",
+    "claim": "Matching statuses cannot show that 304 was justified or content absent."
+  },
+  {
+    "id": "L12",
+    "label": "insufficient",
+    "evidence": "c12 s12 HEAD 200 Content-Length: 9; only headers were captured.",
+    "next": "Find a complete response capture and check corresponding GET metadata separately.",
+    "claim": "Length metadata cannot establish whether HEAD content was sent or absent."
+  }
+]
