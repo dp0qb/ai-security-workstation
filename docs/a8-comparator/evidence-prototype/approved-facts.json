@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-11-28",
+  "scope": "historical synthetic review only",
+  "advisories": {
+    "CVE-2025-26699": {
+      "component": "pypi:django",
+      "source": "https://www.djangoproject.com/weblog/2025/mar/06/security-releases/",
+      "fact_ref": "Affected supported versions and issued security release for 5.1",
+      "release_lines": {"5.1": "5.1.7"},
+      "comparator": "upstream-final-triplet",
+      "completion": null
+    },
+    "CVE-2026-136716": {
+      "component": "composer:drupal/core",
+      "source": "https://www.drupal.org/sa-core-2026-019",
+      "fact_ref": "Drupal 10.6 fixed version and additional vendor-required update step",
+      "release_lines": {"10.6": "10.6.23"},
+      "comparator": "upstream-final-triplet",
+      "completion": "vendor-update-completion"
+    }
+  },
+  "mappings": {
+    "synthetic-inventory-v1": {
+      "门户框架": "pypi:django",
+      "站点内核": "composer:drupal/core"
+    }
+  }
+}
