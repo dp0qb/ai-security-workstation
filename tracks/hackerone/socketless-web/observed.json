@@ -1,0 +1,137 @@
+{
+  "billing": "unknown; existing tools only",
+  "classification": {
+    "expected_404_false_alert": 1,
+    "expected_business_rejections": 2,
+    "normal": 6
+  },
+  "http": [
+    {
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/inventory",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 409
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 422
+    },
+    {
+      "method": "GET",
+      "route": "/inventory",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/config",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/expected-missing",
+      "status": 404
+    }
+  ],
+  "isolation": {
+    "dir_mode": "0700",
+    "interfaces": [
+      "lo"
+    ],
+    "ipv4_routes": 0,
+    "ipv6_non_loopback_routes": 0,
+    "ipv6_table_present": true,
+    "netns_distinct": true,
+    "parent_canary_from_child": "ENETUNREACH",
+    "parent_canary_positive": true,
+    "pid_namespace_init": true,
+    "scratch_removed": true,
+    "server_exit": 0
+  },
+  "scope": "synthetic-owned-defensive-lab",
+  "server_logs": [
+    {
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/inventory",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 201
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 409
+    },
+    {
+      "method": "POST",
+      "route": "/inventory",
+      "status": 422
+    },
+    {
+      "method": "GET",
+      "route": "/inventory",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/config",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "route": "/expected-missing",
+      "status": 404
+    }
+  ],
+  "source_sha256": "0e2813a6b1524a16f45ef9b7b379c3f6a30e0ecf92fcddeae468577af5b50dff",
+  "sqlite": {
+    "integrity": "ok",
+    "rows_restored": 1
+  },
+  "targeted_ast_controls": {
+    "bound_sql_write": true,
+    "escaped_html_call_present": true,
+    "pipe_serve_has_no_socket_construction": true
+  },
+  "tests": "passed",
+  "tool_versions": {
+    "http_client": "Python http.client",
+    "jq": "jq-1.7",
+    "python": "3.12.14",
+    "sqlite": "3.53.1"
+  },
+  "transport": "HTTP parsing over standard I/O; no listener",
+  "wall_seconds": 0.141872
+}
