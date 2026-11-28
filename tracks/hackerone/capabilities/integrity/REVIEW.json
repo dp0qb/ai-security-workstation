@@ -1,0 +1,17 @@
+{
+  "profile_count": 2,
+  "record_rows": 8,
+  "hash": {
+    "matching": 3,
+    "omitted": 4,
+    "mismatch": 1
+  },
+  "size": {
+    "matching": 6,
+    "omitted": 2
+  },
+  "independent_replay_byte_identical": true,
+  "scope": "synthetic inert local files only",
+  "score": 10,
+  "maximum": 10
+}

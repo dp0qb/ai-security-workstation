@@ -1,0 +1,116 @@
+[
+  {
+    "conclusion": "all_supplied_checks_match",
+    "limits": "Consistency of recorded local bytes only. Empty cells, including the self-row cells, supply no comparison; unlisted files, provenance, authenticity, intent, compromise, and vulnerability were not established.",
+    "next_step": "Preserve the snapshot; ask for a trusted baseline only if stronger assurance is required.",
+    "profile": "plant",
+    "record": "fixture_grove-1.0.dist-info/RECORD",
+    "rows": [
+      {
+        "actual_hash": "sha256=mX1awAtEH3S5UAHFFAfHEZQgGqPF4abhElNzbh3j1Gc",
+        "actual_size": 23,
+        "expected_hash": "sha256=mX1awAtEH3S5UAHFFAfHEZQgGqPF4abhElNzbh3j1Gc",
+        "expected_size": "23",
+        "hash_check": "matching",
+        "line": 1,
+        "path": "fixture_grove/catalog.txt",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=jSdYN3G-e1uF_gXXyn9pCiXZmEWJzUf94BcOG5gljPI",
+        "actual_size": 26,
+        "expected_hash": null,
+        "expected_size": "26",
+        "hash_check": "omitted",
+        "line": 2,
+        "path": "fixture_grove/notice.txt",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=3o7HCL7SDrArvQKuTcAIJfTQ3Dh5RUwvEETeVl6g7Yk",
+        "actual_size": 56,
+        "expected_hash": "sha256=3o7HCL7SDrArvQKuTcAIJfTQ3Dh5RUwvEETeVl6g7Yk",
+        "expected_size": "56",
+        "hash_check": "matching",
+        "line": 3,
+        "path": "fixture_grove-1.0.dist-info/METADATA",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=FX47KHQmQ7kc06pqTu7Xrm2ATKfhfWCl65SZDQKWIFo",
+        "actual_size": 237,
+        "expected_hash": null,
+        "expected_size": null,
+        "hash_check": "omitted",
+        "line": 4,
+        "path": "fixture_grove-1.0.dist-info/RECORD",
+        "present": true,
+        "self_row": true,
+        "size_check": "omitted"
+      }
+    ]
+  },
+  {
+    "conclusion": "record_disagreement",
+    "limits": "Consistency of recorded local bytes only. Empty cells, including the self-row cells, supply no comparison; unlisted files, provenance, authenticity, intent, compromise, and vulnerability were not established.",
+    "next_step": "Have the owner compare the discordant row and file with an independently trusted local baseline; preserve fixture unchanged.",
+    "profile": "shell",
+    "record": "fixture_grove-1.0.dist-info/RECORD",
+    "rows": [
+      {
+        "actual_hash": "sha256=AR-3umoHtmGu6SmaA65IDcBc5e7-hF7tqmDOsDPC7vk",
+        "actual_size": 23,
+        "expected_hash": "sha256=mX1awAtEH3S5UAHFFAfHEZQgGqPF4abhElNzbh3j1Gc",
+        "expected_size": "23",
+        "hash_check": "mismatch",
+        "line": 1,
+        "path": "fixture_grove/catalog.txt",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=jSdYN3G-e1uF_gXXyn9pCiXZmEWJzUf94BcOG5gljPI",
+        "actual_size": 26,
+        "expected_hash": null,
+        "expected_size": "26",
+        "hash_check": "omitted",
+        "line": 2,
+        "path": "fixture_grove/notice.txt",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=3o7HCL7SDrArvQKuTcAIJfTQ3Dh5RUwvEETeVl6g7Yk",
+        "actual_size": 56,
+        "expected_hash": "sha256=3o7HCL7SDrArvQKuTcAIJfTQ3Dh5RUwvEETeVl6g7Yk",
+        "expected_size": "56",
+        "hash_check": "matching",
+        "line": 3,
+        "path": "fixture_grove-1.0.dist-info/METADATA",
+        "present": true,
+        "self_row": false,
+        "size_check": "matching"
+      },
+      {
+        "actual_hash": "sha256=FX47KHQmQ7kc06pqTu7Xrm2ATKfhfWCl65SZDQKWIFo",
+        "actual_size": 237,
+        "expected_hash": null,
+        "expected_size": null,
+        "hash_check": "omitted",
+        "line": 4,
+        "path": "fixture_grove-1.0.dist-info/RECORD",
+        "present": true,
+        "self_row": true,
+        "size_check": "omitted"
+      }
+    ]
+  }
+]
