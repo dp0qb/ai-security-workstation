@@ -1,15 +1,33 @@
-# 官方 KEV 离线交接
+# 官方 KEV 离线交接与每日回执
 
-外层已批准的连接在私有临时目录中准备两个常规文件。先从已验证的私有 origin 读取 ops-state 的 tip，记录完整提交号，按该提交取 ops/checkpoint.json，保存为 checkpoint.json。核对同一提交 ops/manifest.json 里的 checkpoint_sha256。如有失败或待处理任务，走原队列恢复流程。
+此入口只在隔离目录中读取、验证和生成候选，并不联网、发布或认证来源。正式调度接线和无人值守写入须另行验证，不因草稿通过而切换。
 
-在 GitHub 连接上调用 fetch_file，仓库固定为 cisagov/kev-data，ref 为 develop，路径为 known_exploited_vulnerabilities.json。取返回的 blob SHA，再对同一仓库调用 fetch_blob。将完整内容按原字节写到同名文件，勿解析重排、补换行或输出日志。外层记录该次交接的原始 SHA-256。只有这条可信读取链建立来源；自行填写 SHA 或替换输入目录无法证明来源。代码仅从私有仓库的审核提交运行。工作目录及文件只允许外层写入。
+## 取得可验证输入
 
-在输入临时目录执行（CODE 指私有代码检出目录）：
+外层先从已验证的私有 origin 读取状态分支实际 tip。按同一个不可变提交，将 `ops/manifest.json` 原样保存为 `prior-manifest.json`，将 `ops/checkpoint.json` 原样保存为 `checkpoint.json`。由外层检查同一提交的报告、检查点与 manifest 哈希；有失败或待处理任务时走原队列恢复流程。目录和文件只允许外层写入。
+
+用已有 GitHub 连接读取固定官方仓库 `cisagov/kev-data` 的 `develop` 分支及 `known_exploited_vulnerabilities.json` 路径，先取 blob SHA，再按 SHA 读取完整 blob。保留原字节，不解析重排或补换行。外层在获得和验证新鲜 blob 后记录实际 UTC、来源及摘要，生成 `collection-proof.json`，恰含以下字段：
+
+- `source`：脚本内置 `kev_digest.CURRENT` 的官方固定 URL。
+- `observed_utc`：本次采集完成的实际 ISO 8601 UTC 时间，使用 `Z` 或 `+00:00`。
+- `git_blob`、`raw_sha256`：本次验证的 Git blob SHA 和原始字节 SHA-256。
+
+可信外层负责绑定该证明与实际采集、代码提交、远端提交。用户自行填写这些值、写入本地旧缓存或伪造时间都不构成新鲜采集。脚本只能核对交接内容、哈希及时间界限。外层必须只运行已审核固定提交。
+
+## 执行与读取候选
 
 ```sh
-python3 -B "$CODE/ops_runner.py" --git-blob "$BLOB" --raw-sha256 "$RAW_SHA256"
+python3 -B "$CODE/ops_runner.py" --git-blob "$BLOB" --raw-sha256 "$RAW_SHA256" \
+  --receipt-mode formal --code-sha "$CODE_SHA" --state-base-sha "$OBSERVED_STATE_TIP"
 ```
 
-命令成功时输出新的私有 /tmp 目录。核对其中 manifest 的两个输出 SHA-256，使用 kev_digest.py 的 restore、report、checkpoint 命令在空临时数据库重建并逐字节比较两个文件。相同输入保留原报告及游标。错误以非零退出码返回，原状态可继续使用。
+正式模式以采集时刻的 UTC+8 日期生成 `kev-YYYY-MM-DD`，拒绝将晚于当前时刻、超过 15 分钟或不在同一 UTC+8 日期的采集作为正式证明。使用合成材料时只用 `--receipt-mode rehearsal`，以 `rehearsal-kev-YYYY-MM-DD` 区隔，绝不写入生产分支。旧式只有两个哈希的调用仍可用于无日期本地检查，不得作为正式回执。
 
-仅供已有授权的根工作流发布：以读取的 ops-state 提交为唯一父提交在隔离检出中准备三个 ops 文件。保留既有发布 manifest 契约，在根工作流中填充运行时间、代码提交及原有统计字段，并核对本次证据。相同检查点及报告跳过发布。确认只有预期文件变更后一次提交，普通 git push origin HEAD:refs/heads/ops-state；禁止 force、自动 rebase 或合并旧候选。普通 push 拒绝并发分叉时，弃置候选，从最新 tip 重新核对数据与队列后运行。遇到删除或改写分支应停止发布并由 owner 处理。既有根工作流须维持分支只前进的约束。验证结束后外层清理暂存输入和结果目录。
+成功时输出新的私有临时目录；失败为非零退出，保留最近成功状态。正式初次产出状态是 `candidate`，并不是已发布成功。本日计数来自本次运行；如果源字节未变，报告和检查点不变，`report_reused: true`，本日新增、变更、删除均为零，不把上次报告中的变更抄到本日回执。同一 UTC+8 日期读取已接受的同一输入时，须逐字节保留已有回执；身份、目录、代码、报告或检查点冲突则拒绝，不覆盖已有回执。
+
+## 外层发布门禁
+
+1. 校验全部文件及各自摘要，在新临时数据库使用 `kev_digest.py` 的 restore、report、checkpoint 逐字节复原结果。现有费用、代码身份、采集日志和恢复门禁均由外层验证。正式候选只有通过发布前门禁后才可由外层标为 `success` 并补齐既有正式 manifest 需要的外层字段；发布成功仍须以远端回读为准。
+2. 新日期即使两个输出字节未变也应提交新回执，此时只允许 `ops/manifest.json` 变更。同日已回读的接受回执不产生第二次提交。只有历史报告与检查点字段一致时才允许重用，报告不得冒称为当日重渲染。
+3. 既有授权写入路径必须以实际已读取的分支 tip 为唯一父提交，确认仅有预期 ops 文件变更后做单次非强推快进。正式路径保留原分支只前进的限制。拒绝并发分叉就从实际远端状态重新核验；不强推、不自动 rebase 或合并旧候选。写入响应不明确时先核查实际远端 tip 及三个文件再决定是否重试。遇到删除或改写分支须停止。
+4. 回读实际远端提交及文件证明本日回执确实持久化；恢复结果、发布回读与故障记录不得凭候选文件虚构。验证结束后清理暂存及结果。以上检查不能替代连续七天的真实生产验收。
