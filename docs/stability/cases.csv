@@ -1,0 +1,21 @@
+id,cve,source,added,due,vendor,product,asset,asset_vendor,asset_product,installed
+S01,CVE-2002-0367,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2002-0367,2022-03-03,2022-03-24,Microsoft,Windows,LAB-S01,Microsoft,Windows,未知
+S02,CVE-2004-1464,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2004-1464,2023-05-19,2023-06-09,Cisco,IOS,LAB-S02,Cisco,IOS,演练版-1
+S03,CVE-2005-2773,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2005-2773,2022-03-25,2022-04-15,Hewlett Packard (HP),OpenView Network Node Manager,LAB-S03,Hewlett Packard (HP),Synthetic Calendar,未知
+S04,CVE-2006-1547,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2006-1547,2022-01-21,2022-07-21,Apache,Struts 1,LAB-S04,Apache,Struts 1,演练版-1
+S05,CVE-2006-2492,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2006-2492,2022-06-08,2022-06-22,Microsoft,Word,LAB-S05,Fixture Vendor,Word,未知
+S06,CVE-2007-0671,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2007-0671,2025-08-12,2025-09-02,Microsoft,Office,LAB-S06,Microsoft,Office,演练版-1
+S07,CVE-2007-3010,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2007-3010,2022-04-15,2022-05-06,Alcatel,OmniPCX Enterprise,LAB-S07,Alcatel,Synthetic Calendar,未知
+S08,CVE-2007-5659,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2007-5659,2022-06-08,2022-06-22,Adobe,Acrobat and Reader,LAB-S08,Adobe,Acrobat and Reader,演练版-1
+S09,CVE-2008-3431,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2008-3431,2022-03-03,2022-03-24,Oracle,VirtualBox,LAB-S09,Oracle,VirtualBox,未知
+S10,CVE-2009-0927,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-0927,2022-03-25,2022-04-15,Adobe,Reader and Acrobat,LAB-S10,Fixture Vendor,Reader and Acrobat,演练版-1
+S11,CVE-2009-1151,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-1151,2022-03-25,2022-04-15,phpMyAdmin,phpMyAdmin,LAB-S11,phpMyAdmin,Synthetic Calendar,未知
+S12,CVE-2009-1537,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-1537,2026-05-20,2026-06-03,Microsoft,DirectX,LAB-S12,Microsoft,DirectX,演练版-1
+S13,CVE-2009-1862,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-1862,2022-06-08,2022-06-22,Adobe,"Acrobat and Reader, Flash Player",LAB-S13,Adobe,"Acrobat and Reader, Flash Player",未知
+S14,CVE-2009-2055,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-2055,2022-03-25,2022-04-15,Cisco,IOS XR,LAB-S14,Cisco,IOS XR,演练版-1
+S15,CVE-2009-3129,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-3129,2022-03-03,2022-03-24,Microsoft,Excel,LAB-S15,Microsoft,Synthetic Calendar,未知
+S16,CVE-2009-3960,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2009-3960,2022-03-07,2022-09-07,Adobe,BlazeDS,LAB-S16,Adobe,BlazeDS,演练版-1
+S17,CVE-2010-0249,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2010-0249,2026-05-20,2026-06-03,Microsoft,Internet Explorer,LAB-S17,Microsoft,Internet Explorer,未知
+S18,CVE-2010-0738,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2010-0738,2022-05-25,2022-06-15,Red Hat,JBoss,LAB-S18,Red Hat,JBoss,演练版-1
+S19,CVE-2010-0840,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2010-0840,2022-05-25,2022-06-15,Oracle,Java Runtime Environment (JRE),LAB-S19,Oracle,Synthetic Calendar,未知
+S20,CVE-2010-1297,https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2010-1297,2022-06-08,2022-06-22,Adobe,Flash Player,LAB-S20,Fixture Vendor,Flash Player,演练版-1
