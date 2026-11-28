@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "attempt": 1,
+    "outcome": "imported",
+    "queue_id": 1,
+    "snapshot": "9ccbf0a3814a872409b6037abc072f7f8a7a492050159c7bd9fd032315dd5b7a",
+    "source": "https://raw.githubusercontent.com/cisagov/kev-data/51e0a777743fa06957afbaeb280f8735d292c1be/known_exploited_vulnerabilities.json"
+  },
+  "checkpoint": "checkpoints/public.json",
+  "comparison": {
+    "attempt": 1,
+    "changes": {
+      "changed": [],
+      "new": [
+        "CVE-2026-120705",
+        "CVE-2026-129243",
+        "CVE-2026-136716"
+      ],
+      "removed": []
+    },
+    "outcome": "imported",
+    "previous": "9ccbf0a3814a872409b6037abc072f7f8a7a492050159c7bd9fd032315dd5b7a",
+    "queue_id": 2,
+    "snapshot": "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89",
+    "source": "https://raw.githubusercontent.com/cisagov/kev-data/2e72167134c741e68926dacbbb632ab543b28f13/known_exploited_vulnerabilities.json"
+  },
+  "counts": {
+    "baseline": 1805,
+    "comparison": 1808
+  },
+  "independent_raw_record_diff": {
+    "changed": [],
+    "new": [
+      "CVE-2026-120705",
+      "CVE-2026-129243",
+      "CVE-2026-136716"
+    ],
+    "removed": []
+  },
+  "queue_cursor": 2,
+  "report": "reports/public-kev-diff.zh-TW.md"
+}
