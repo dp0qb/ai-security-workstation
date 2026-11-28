@@ -1,0 +1,17 @@
+{
+  "repo": "fastapi/fastapi",
+  "release": "0.141.1",
+  "commit": "95f8322ee1dcda7ceace7b1c4f6c9915b36d748f",
+  "source_path": "docs_src/bigger_applications/app_an_py310",
+  "staged_git_blobs_verified": true,
+  "upstream_git_blobs": {
+    "__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "dependencies.py": "5c7612aa09eebba42a11b7a64e5de8c13b3b1b5d",
+    "internal/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "internal/admin.py": "99d3da86b9a9d884ec1660a454b7930852c41c59",
+    "main.py": "ae544a3aac3ed73223b8cbeb40aa16f9d7d1b025",
+    "routers/__init__.py": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+    "routers/items.py": "bde9ff4d55b4554edd6e28f9dfb384ae7d62f054",
+    "routers/users.py": "39b3d7e7cf255d852836ca54d70ec428e4d35425"
+  }
+}
