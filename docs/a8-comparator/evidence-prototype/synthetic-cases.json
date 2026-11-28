@@ -1,0 +1,11 @@
+[
+ {"case":"R01","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.1.6","line":"5.1","channel":"upstream","version_ref":"synthetic-version-r01","completion_ref":null},
+ {"case":"R02","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.1.7","line":"5.1","channel":"upstream","version_ref":"synthetic-version-r02","completion_ref":null},
+ {"case":"R03","advisory":"CVE-2025-26699","label":"门户框架扩展","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.1.6","line":"5.1","channel":"upstream","version_ref":"synthetic-version-r03","completion_ref":null},
+ {"case":"R04","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":null,"line":"5.1","channel":"upstream","version_ref":null,"completion_ref":null},
+ {"case":"R05","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.2.0","line":"5.2","channel":"upstream","version_ref":"synthetic-version-r05","completion_ref":null},
+ {"case":"R06","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.1.6","line":"5.1","channel":"downstream","version_ref":"synthetic-version-r06","completion_ref":null},
+ {"case":"R07","advisory":"CVE-2026-136716","label":"站点内核","component":"composer:drupal/core","mapping_ref":"synthetic-inventory-v1","version":"10.6.23","line":"10.6","channel":"upstream","version_ref":"synthetic-version-r07","completion_ref":null},
+ {"case":"R08","advisory":"CVE-2026-136716","label":"站点内核","component":"composer:drupal/core","mapping_ref":"synthetic-inventory-v1","version":"10.6.23","line":"10.6","channel":"upstream","version_ref":"synthetic-version-r08","completion_ref":"synthetic-completion-r08"},
+ {"case":"R09","advisory":"CVE-2025-26699","label":"门户框架","component":"pypi:django","mapping_ref":"synthetic-inventory-v1","version":"5.1.7rc1","line":"5.1","channel":"upstream","version_ref":"synthetic-version-r09","completion_ref":null}
+]
