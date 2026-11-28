@@ -19,3 +19,10 @@
 - [HackerOne 平台守则](https://www.hackerone.com/policies/code-of-conduct)允许负责地使用 AI，但漏洞披露和赏金提交应由人类专家调查、验证和确认；程序具体规则仍须逐项核对。不要把平台规则泛化为公开 CTF 或任何真实目标授权。
 - 将来如由用户自行参与官方场景：先在官方界面核对当前活动、账户、实例、使用规则和限制；将个人实例和真实目标明确分开。不要共享账户、旗标、凭证或敏感实例数据。若规则不明，仅做文档核对，不自动解题或兑换分数。
 - 将来如准备真实研究：人类确认具体范围和自动化限制、亲自参与验证，评审影响与最小化后的证据，手动决定是否提交。当前只准备证据表、版本记录、判定类型和可复核交接，无待用户批准的外部操作。
+
+## 本轮第三方结果更新
+
+- **ASVS 16.2.4：部分覆盖，原生状态不通过本轮对账。** 完整 [pypiserver 固定测试](https://github.com/dp0qb/ai-security-workstation/blob/a1ff584a38312e9dc13b322650d4544d12e62768/tracks/hackerone/socketless-web/pypiserver-compat/COMPATIBILITY.md) 中最终 WSGI 与客户端 5/5，原生请求 5/5，但原生状态 4/5（预期 404 被记录为 200）；下游以最终状态为准且保留分歧。另有 [FastAPI 教程](https://github.com/dp0qb/ai-security-workstation/blob/1fd8ba940d4e904f8794135693243073e0fbd6a3/tracks/hackerone/socketless-web/upstream-compat/COMPATIBILITY.md) 的边界日志 5/5，不是上游原生日志。
+- **ASVS 16.2.5：只覆盖最小化的合成日志字段，仍无凭证或支付数据证据。** 两个实例均在独立 PID / 网络命名空间内使用进程内 ASGI/WSGI，不代表实际监听部署、真实身份鉴权、浏览器或 TLS 通过；pypiserver 上传、更新认证与下载未测。
+- **离线响应头 v5 对照：只覆盖文档与样例判定。** [独立 Codex 固定结果](https://github.com/dp0qb/ai-security-workstation/blob/f48b915fe9f5db6d441837d074a9d7495c038fc3/reviews/b89384dd/results.json) 与冻结答案 12/13 严格一致，唯一分歧为 B-25 上下文不充分；不能当作安全漏报或通用准确率，不能把 OWASP Secure Headers 推荐等同于 ASVS 整体验收。
+- **任务恢复：有一次跨会话实证。** 前一轮结束后收到平台通知，经独立新一轮只读恢复上述相同提交；输入与输出原始字节哈希、13 个唯一 ID 一致，退出 0，无重跑或重复发布。这不是无限无人值守或其他服务可用性证明。
