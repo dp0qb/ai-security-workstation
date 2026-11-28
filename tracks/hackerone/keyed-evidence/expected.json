@@ -1,0 +1,10 @@
+{
+  "K01": "complete; three identities, both batch-scoped 01 separate",
+  "K02": "missing a/02 everywhere; no total success",
+  "K03": "missing a/02 and unexpected a/xx everywhere; unchanged counts; no total success",
+  "K04": "explicit exact replay collapsed, one replay reported; three identities",
+  "K05": "conflicting copies of origin event a-01-origin; abstain on a/01, cite both conflicting status observations via ID and raw value",
+  "K06": "unkeyed origin evidence; abstain on a/02; quarantine invalid row",
+  "K07": "telemetry discrepancy a/01, early native 404 vs canonical 200, no status protocol violation inferred",
+  "K08": "event ID reused with different request identity, quarantine both claims for ID and abstain from definitive auto pairing"
+}

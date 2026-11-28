@@ -1,0 +1,642 @@
+{
+  "schema": 1,
+  "synthetic": true,
+  "roster": [
+    {
+      "batch": "a",
+      "request": "01"
+    },
+    {
+      "batch": "a",
+      "request": "02"
+    },
+    {
+      "batch": "b",
+      "request": "01"
+    }
+  ],
+  "expectedStreamRoles": [
+    [
+      "client",
+      "final"
+    ],
+    [
+      "origin",
+      "final"
+    ],
+    [
+      "native",
+      "early"
+    ]
+  ],
+  "cases": [
+    {
+      "caseId": "K01",
+      "observations": [
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K02",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K03",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "xx",
+          "source": "client",
+          "phase": "final",
+          "event": "a-xx-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "xx",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-xx-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "xx",
+          "source": "native",
+          "phase": "early",
+          "event": "a-xx-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K04",
+      "observations": [
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K05",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 503
+        }
+      ]
+    },
+    {
+      "caseId": "K06",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": null,
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K07",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-01-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 404
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "caseId": "K08",
+      "observations": [
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "a-01-native",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "client",
+          "phase": "final",
+          "event": "a-02-client",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "origin",
+          "phase": "final",
+          "event": "a-02-origin",
+          "status": 200
+        },
+        {
+          "batch": "a",
+          "request": "02",
+          "source": "native",
+          "phase": "early",
+          "event": "a-02-native",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "client",
+          "phase": "final",
+          "event": "b-01-client",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "origin",
+          "phase": "final",
+          "event": "b-01-origin",
+          "status": 200
+        },
+        {
+          "batch": "b",
+          "request": "01",
+          "source": "native",
+          "phase": "early",
+          "event": "b-01-native",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

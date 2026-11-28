@@ -1,0 +1,751 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "caseId": "K01",
+      "overallClean": true,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ],
+            [
+              "a-02-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K02",
+      "overallClean": false,
+      "missingRequestIdentities": [
+        {
+          "batch": "a",
+          "request": "02"
+        }
+      ],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "missing_final"
+          ],
+          "evidence": []
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K03",
+      "overallClean": false,
+      "missingRequestIdentities": [
+        {
+          "batch": "a",
+          "request": "02"
+        }
+      ],
+      "unexpectedRequestIdentities": [
+        {
+          "batch": "a",
+          "request": "xx"
+        }
+      ],
+      "quarantined": [
+        {
+          "caseId": "K03",
+          "event": "a-xx-client",
+          "identity": {
+            "batch": "a",
+            "request": "xx"
+          },
+          "reasons": [
+            "unexpected_identity"
+          ]
+        },
+        {
+          "caseId": "K03",
+          "event": "a-xx-native",
+          "identity": {
+            "batch": "a",
+            "request": "xx"
+          },
+          "reasons": [
+            "unexpected_identity"
+          ]
+        },
+        {
+          "caseId": "K03",
+          "event": "a-xx-origin",
+          "identity": {
+            "batch": "a",
+            "request": "xx"
+          },
+          "reasons": [
+            "unexpected_identity"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "missing_final"
+          ],
+          "evidence": []
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K04",
+      "overallClean": true,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              1
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ],
+            [
+              "a-02-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K05",
+      "overallClean": false,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "conflict"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              503,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ],
+            [
+              "a-02-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K06",
+      "overallClean": false,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [
+        {
+          "caseId": "K06",
+          "event": "a-02-origin",
+          "identity": null,
+          "reasons": [
+            "invalid_identity"
+          ]
+        }
+      ],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "missing_final"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K07",
+      "overallClean": false,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "discrepancy",
+          "reasons": [
+            "early_final_status_mismatch"
+          ],
+          "evidence": [
+            [
+              "a-01-client",
+              200,
+              0
+            ],
+            [
+              "a-01-native",
+              404,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ],
+            [
+              "a-02-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "caseId": "K08",
+      "overallClean": false,
+      "missingRequestIdentities": [],
+      "unexpectedRequestIdentities": [],
+      "quarantined": [],
+      "requests": [
+        {
+          "identity": {
+            "batch": "a",
+            "request": "01"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "conflict"
+          ],
+          "evidence": [
+            [
+              "a-01-native",
+              200,
+              0
+            ],
+            [
+              "a-01-origin",
+              200,
+              0
+            ],
+            [
+              "a-02-client",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "a",
+            "request": "02"
+          },
+          "label": "insufficient",
+          "reasons": [
+            "conflict"
+          ],
+          "evidence": [
+            [
+              "a-02-client",
+              200,
+              0
+            ],
+            [
+              "a-02-native",
+              200,
+              0
+            ],
+            [
+              "a-02-origin",
+              200,
+              0
+            ]
+          ]
+        },
+        {
+          "identity": {
+            "batch": "b",
+            "request": "01"
+          },
+          "label": "clean",
+          "reasons": [
+            "statuses_agree"
+          ],
+          "evidence": [
+            [
+              "b-01-client",
+              200,
+              0
+            ],
+            [
+              "b-01-native",
+              200,
+              0
+            ],
+            [
+              "b-01-origin",
+              200,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
