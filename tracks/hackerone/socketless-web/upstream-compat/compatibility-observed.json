@@ -1,0 +1,108 @@
+{
+  "client_log_matched": true,
+  "effective_configuration": {
+    "browser_docs_opened": false,
+    "debug": false,
+    "docs_url": "/docs",
+    "openapi_url": "/openapi.json",
+    "redoc_url": "/redoc"
+  },
+  "elapsed_s": 0.424529,
+  "fees": "no new paid component; measured billing unknown",
+  "isolated_process_exit": 0,
+  "isolation": {
+    "interfaces": [
+      "lo"
+    ],
+    "ipv4_routes": 0,
+    "ipv6_non_loopback_routes": 0,
+    "listener": false,
+    "network_namespace_distinct": true,
+    "pid_namespace_distinct": true,
+    "transport": "in-process HTTPX ASGI only"
+  },
+  "observer_log": [
+    {
+      "case": "root",
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "case": "self",
+      "method": "GET",
+      "route": "/users/me",
+      "status": 200
+    },
+    {
+      "case": "items",
+      "method": "GET",
+      "route": "/items/",
+      "status": 200
+    },
+    {
+      "case": "ordinary_absent",
+      "method": "GET",
+      "route": "/items/{item_id}",
+      "status": 404
+    },
+    {
+      "case": "schema",
+      "method": "GET",
+      "route": "/openapi.json",
+      "status": 200
+    }
+  ],
+  "responses": [
+    {
+      "case": "root",
+      "method": "GET",
+      "route": "/",
+      "status": 200
+    },
+    {
+      "case": "self",
+      "method": "GET",
+      "route": "/users/me",
+      "status": 200
+    },
+    {
+      "case": "items",
+      "method": "GET",
+      "route": "/items/",
+      "status": 200
+    },
+    {
+      "case": "ordinary_absent",
+      "method": "GET",
+      "route": "/items/{item_id}",
+      "status": 404
+    },
+    {
+      "case": "schema",
+      "method": "GET",
+      "route": "/openapi.json",
+      "status": 200
+    }
+  ],
+  "synthetic_token_or_raw_query_in_retained_log": false,
+  "upstream_commit": "95f8322ee1dcda7ceace7b1c4f6c9915b36d748f",
+  "upstream_files_sha256": {
+    "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/dependencies.py": "b55adb4cbc5adec1ec76e8ea3d6ce181a2770552fd569b3f51a84d82436eec58",
+    "app/internal/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/internal/admin.py": "2c81315bfe86c99ab3481f74420d561cf9d9a59c340db702ec6e1bf6ab6806c1",
+    "app/main.py": "8df1c8f236376374a2cc065fe08ca2d8888b0a3b3bfe916e4f5d35e75b6f22c8",
+    "app/routers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "app/routers/items.py": "b5fd6677ef47e3861eb39135015702b4a9f452a47cd5e6f0ebecd7b1d7ea55bb",
+    "app/routers/users.py": "b2276e608ff0937a12e74103ef2966cd468b1e156675a4b936babbba7d9d3756"
+  },
+  "upstream_ref": "0.141.1",
+  "versions": {
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "jq": "jq-1.7",
+    "python": "3.12.14",
+    "starlette": "1.6.0"
+  }
+}

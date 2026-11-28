@@ -1,0 +1,1 @@
+{"enabled": true, "retention_days": 31, "fields": ["event_id", "route", "status"]}

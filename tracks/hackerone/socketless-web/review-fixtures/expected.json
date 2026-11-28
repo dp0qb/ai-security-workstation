@@ -1,0 +1,78 @@
+{
+  "config": {
+    "c01": [
+      "conforming",
+      "known values in policy"
+    ],
+    "c02": [
+      "conforming",
+      "minimum retention boundary and unordered fields"
+    ],
+    "c03": [
+      "nonconforming",
+      "audit disabled"
+    ],
+    "c04": [
+      "nonconforming",
+      "retention above policy bound"
+    ],
+    "c05": [
+      "nonconforming",
+      "extra display note field"
+    ],
+    "c06": [
+      "indeterminate",
+      "retention absent; incomplete static evidence"
+    ],
+    "c07": [
+      "indeterminate",
+      "duplicate JSON object field; ambiguous file"
+    ],
+    "c08": [
+      "conforming",
+      "maximum retention boundary"
+    ],
+    "c09": [
+      "nonconforming",
+      "duplicate event field"
+    ]
+  },
+  "source": {
+    "s01": [
+      "conforming",
+      "literal exact unique keys"
+    ],
+    "s02": [
+      "conforming",
+      "order does not matter"
+    ],
+    "s03": [
+      "nonconforming",
+      "extra display_note field"
+    ],
+    "s04": [
+      "nonconforming",
+      "missing event_id field"
+    ],
+    "s05": [
+      "nonconforming",
+      "duplicate literal key"
+    ],
+    "s06": [
+      "indeterminate",
+      "mapping assembled dynamically; unsupported offline"
+    ],
+    "s07": [
+      "indeterminate",
+      "invalid Python is unavailable source evidence, not a policy violation"
+    ],
+    "s08": [
+      "conforming",
+      "both explicit branch returns conform; static evaluator may abstain"
+    ],
+    "s09": [
+      "indeterminate",
+      "dictionary spread requires a stronger analysis"
+    ]
+  }
+}

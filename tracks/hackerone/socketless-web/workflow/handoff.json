@@ -1,0 +1,33 @@
+{
+  "approval_kind": "simulation_for_owned_fixtures",
+  "bounded_impact": {
+    "if_applied": "audit events would not be recorded under the reviewed fixture policy",
+    "live_target": false,
+    "observed_runtime_impact": false,
+    "vulnerability_established": false
+  },
+  "case": "approved-owned-case",
+  "handoff": {
+    "external_submission": false,
+    "human_authorization_for_live_work": false,
+    "recipient": "internal defensive reviewer",
+    "status": "review_ready_not_submittable"
+  },
+  "offline_evaluation": {
+    "evaluator_sha256": "3843597f678fa13deab93c955bf0ba88ec695d67ecb012d9bdce29cc19bde5fb",
+    "exit": 0,
+    "fixture_sha256": "e1606f0c75854512abb2fef6ef33bfa5aae487f46eda04ad64a01171332b36dd",
+    "pinned_commit": "abe78e491a9deee9baed4e7e3e4a95b0019f7e8d",
+    "reason": "audit_disabled",
+    "verdict": "nonconforming"
+  },
+  "runtime_reuse": {
+    "app_sha256": "32a3630ed126d26996b294e1ff62e593a7579f3a068dfe025a6e2f47d2818d72",
+    "artifact_sha256": "b726029984370222d7dda1714d4ae7a23711bf4cb19aa4146f26bcb4cd4b9d4d",
+    "fresh_http_requests_in_this_stage": 0,
+    "gate": "measured:owned-html-text-only",
+    "key": "asvs-5.0.0-1.2.1-inventory-html-text",
+    "pinned_commit": "be0a64965bc188492b98d03fe512fa0630bd9626"
+  },
+  "scope": "owned-synthetic-defensive"
+}

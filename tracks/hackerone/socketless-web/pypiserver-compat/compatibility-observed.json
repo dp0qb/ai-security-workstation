@@ -1,0 +1,212 @@
+{
+  "applicable_required_versions": {
+    "defusedxml": {
+      "actual": "0.7.1",
+      "requirement": ">=0.7.1"
+    },
+    "packaging": {
+      "actual": "26.4",
+      "requirement": ">=26.0"
+    },
+    "pip": {
+      "actual": "26.2.2",
+      "requirement": ">=26.0.1"
+    }
+  },
+  "billing": "no new service or installation; exact usage unknown",
+  "boundary": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/simple/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/packages/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/simple/fixture-absent/",
+      "status": 404
+    }
+  ],
+  "client": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/simple/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/packages/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/simple/fixture-absent/",
+      "status": 404
+    }
+  ],
+  "client_boundary_all_match": true,
+  "configuration": {
+    "configured_host": "127.0.0.1",
+    "empty_package_catalog": true,
+    "fallback_disabled": true,
+    "health_path": "/health",
+    "overwrite_disabled": true,
+    "password_file_configured": false,
+    "update_auth_configured": true,
+    "wrapper_has_exact_read_allowlist": true,
+    "write_or_upload_requests": 0
+  },
+  "elapsed_s": 0.266241,
+  "isolation": {
+    "ipv4_routes": 0,
+    "ipv6_non_loopback_routes": 0,
+    "no_listener": true,
+    "only_lo": true,
+    "pid_and_network_namespaces_distinct": true,
+    "transport": "HTTPX WSGI direct"
+  },
+  "native_discarded_nonallowlisted_lines": 0,
+  "native_log": [
+    {
+      "log": "request",
+      "method": "GET",
+      "path": "/"
+    },
+    {
+      "log": "response",
+      "status": 200
+    },
+    {
+      "log": "request",
+      "method": "GET",
+      "path": "/health"
+    },
+    {
+      "log": "response",
+      "status": 200
+    },
+    {
+      "log": "request",
+      "method": "GET",
+      "path": "/simple/"
+    },
+    {
+      "log": "response",
+      "status": 200
+    },
+    {
+      "log": "request",
+      "method": "GET",
+      "path": "/packages/"
+    },
+    {
+      "log": "response",
+      "status": 200
+    },
+    {
+      "log": "request",
+      "method": "GET",
+      "path": "/simple/fixture-absent/"
+    },
+    {
+      "log": "response",
+      "status": 200
+    }
+  ],
+  "native_requests_matching": 5,
+  "native_responses_matching": 4,
+  "native_vs_boundary": [
+    {
+      "native_error_events": 0,
+      "native_statuses": [
+        200
+      ],
+      "path": "/",
+      "request_match": true,
+      "response_match": true,
+      "wsgi_status": 200
+    },
+    {
+      "native_error_events": 0,
+      "native_statuses": [
+        200
+      ],
+      "path": "/health",
+      "request_match": true,
+      "response_match": true,
+      "wsgi_status": 200
+    },
+    {
+      "native_error_events": 0,
+      "native_statuses": [
+        200
+      ],
+      "path": "/simple/",
+      "request_match": true,
+      "response_match": true,
+      "wsgi_status": 200
+    },
+    {
+      "native_error_events": 0,
+      "native_statuses": [
+        200
+      ],
+      "path": "/packages/",
+      "request_match": true,
+      "response_match": true,
+      "wsgi_status": 200
+    },
+    {
+      "native_error_events": 0,
+      "native_statuses": [
+        200
+      ],
+      "path": "/simple/fixture-absent/",
+      "request_match": true,
+      "response_match": false,
+      "wsgi_status": 404
+    }
+  ],
+  "pinned_sources": {
+    "defusedxml": "ebff1b493751e2f0775314bdd4188d64f07ea184",
+    "manifest_sha256": "c86040c21d5698df438c9bfeb192a54b6ae082b2e3dfe2c6ec67b8b13295d35f",
+    "pypiserver": "14d1e994dc4160ffb1cd36191a72dc5005cb9aef",
+    "verified_files": 25
+  },
+  "private_catalog_removed": true,
+  "subprocess_exit": 0,
+  "versions": {
+    "bottle_vendored": "0.12.25",
+    "defusedxml": "0.7.1",
+    "httpx": "0.28.1",
+    "jq": "jq-1.7",
+    "packaging": "26.4",
+    "pip": "26.2.2",
+    "pypiserver": "2.4.3",
+    "python": "3.12.14"
+  }
+}

@@ -1,0 +1,4 @@
+def record(event):
+    if event.ready:
+        return dict(event.approved_items)
+    return {"status": event.status, "event_id": event.id, "route": event.route}

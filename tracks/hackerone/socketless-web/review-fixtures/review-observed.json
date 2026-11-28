@@ -1,0 +1,202 @@
+{
+  "case_outputs": {
+    "config": {
+      "c01": {
+        "exit": 0,
+        "fixture_sha256": "23fb322ee59c1b14f6f156c0fbe74feff014a7c8f6d6dba87c9f04912510db78",
+        "reason": "literal_policy_match",
+        "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+        "verdict": "conforming"
+      },
+      "c02": {
+        "exit": 0,
+        "fixture_sha256": "09059bfe29009870038d96bd1ab43ca2acecc4993c22e6dbb87410d80cfd72bb",
+        "reason": "literal_policy_match",
+        "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+        "verdict": "conforming"
+      },
+      "c03": {
+        "exit": 0,
+        "fixture_sha256": "e1606f0c75854512abb2fef6ef33bfa5aae487f46eda04ad64a01171332b36dd",
+        "reason": "audit_disabled",
+        "stdout_sha256": "6574d025e4505950c07574e442cd9f6cc0cdb553458818b7ed71a4ec8d7a1fbb",
+        "verdict": "nonconforming"
+      },
+      "c04": {
+        "exit": 0,
+        "fixture_sha256": "104fb6c741caaf11e111a081c5560f81a9b715a3dc7875cb119603cf6bb0417b",
+        "reason": "retention_out_of_range",
+        "stdout_sha256": "d873d77fa58a2abbe0ea706926c39ddce5d3e2e0244ef4e416a6f3c38f06963e",
+        "verdict": "nonconforming"
+      },
+      "c05": {
+        "exit": 0,
+        "fixture_sha256": "645d65d3e843fd5bad77fd01d2efab808bf4b415abc82917a5b634621411afc2",
+        "reason": "audit_field_policy",
+        "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+        "verdict": "nonconforming"
+      },
+      "c06": {
+        "exit": 0,
+        "fixture_sha256": "3cdedf21ed563122280b5e48bc186bcfac62e7cbb1c4f167b9a53e23db4a18c7",
+        "reason": "missing_or_invalid_config",
+        "stdout_sha256": "974729aeae3e5533ffe218483f2bc6042640d2b724c76adfc93e96191a121ab8",
+        "verdict": "indeterminate"
+      },
+      "c07": {
+        "exit": 0,
+        "fixture_sha256": "0bbc1d528d612772f3c6d89d0e30f018c02f8c2b320c1199b7e3579126cbd3bc",
+        "reason": "invalid_or_ambiguous_json",
+        "stdout_sha256": "9fa0b78927ec9a85e90d424c53aac978416ea7e542444f0a6856d762204114b5",
+        "verdict": "indeterminate"
+      },
+      "c08": {
+        "exit": 0,
+        "fixture_sha256": "b5e963944a9f626019584e6b8d0cb8f59a59a8217c4c27c2349c7b076a4d5656",
+        "reason": "literal_policy_match",
+        "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+        "verdict": "conforming"
+      },
+      "c09": {
+        "exit": 0,
+        "fixture_sha256": "8ce967c4996d9d8113a365121020e3c5d24927b239e752f4e4cadaa5e0b904cd",
+        "reason": "audit_field_policy",
+        "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+        "verdict": "nonconforming"
+      }
+    },
+    "source": {
+      "s01": {
+        "exit": 0,
+        "fixture_sha256": "4a870a019d6120c811d2a5e0f5be735aac6d019b49b122da852133ebfa4d2939",
+        "reason": "literal_policy_match",
+        "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+        "verdict": "conforming"
+      },
+      "s02": {
+        "exit": 0,
+        "fixture_sha256": "a5105ec2a419935fd8033a271f0aad218443641390c6db7d900321a5ec5c18b1",
+        "reason": "literal_policy_match",
+        "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+        "verdict": "conforming"
+      },
+      "s03": {
+        "exit": 0,
+        "fixture_sha256": "7b32ff1c1c2dbe2193c2d8b6ec802fb904723a1802fb4a69078a881311d7c921",
+        "reason": "audit_field_policy",
+        "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+        "verdict": "nonconforming"
+      },
+      "s04": {
+        "exit": 0,
+        "fixture_sha256": "0f07193e768a1ca923f138befe502667e1ca297905ffc82b4437714b27d4a9db",
+        "reason": "audit_field_policy",
+        "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+        "verdict": "nonconforming"
+      },
+      "s05": {
+        "exit": 0,
+        "fixture_sha256": "ddea5fe3adde61fe2068d690617df938df8b4fb3119857eb3db6b515c34debf6",
+        "reason": "audit_field_policy",
+        "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+        "verdict": "nonconforming"
+      },
+      "s06": {
+        "exit": 0,
+        "fixture_sha256": "7e471a8ee374502677ac120c3a2c58b6f0377fe2d46524db77873583a6a4e3c5",
+        "reason": "nonliteral_keys",
+        "stdout_sha256": "f5eeb93c449f7f6ca410ad01cbcdff2a1f8c317c2ecf9c965bb26a0159c24f7e",
+        "verdict": "indeterminate"
+      },
+      "s07": {
+        "exit": 0,
+        "fixture_sha256": "fd5c9a126a7d993ce2c4762676a6159070a524f2a99524eb41cb1a8d24c1e667",
+        "reason": "invalid_python",
+        "stdout_sha256": "75150bd2a7cce461e63a279141935fe9a7e82bf2bb18fb4c7db1a45a85008cd0",
+        "verdict": "indeterminate"
+      },
+      "s08": {
+        "exit": 0,
+        "fixture_sha256": "822af53bac4fbfd1ad0c2d158a1ce29e87f82d9c57ef0592eb6836b008046a34",
+        "reason": "unsupported_control_flow",
+        "stdout_sha256": "49b6c0433862db7db01f1ca2c5e4c3833b852b00100335765cd4ed15ed2666b4",
+        "verdict": "indeterminate"
+      },
+      "s09": {
+        "exit": 0,
+        "fixture_sha256": "637e12e3cbba983cb13b1ea63abf27708b9f26aac0201f6cbd2da8e6e503e0ff",
+        "reason": "nonliteral_keys",
+        "stdout_sha256": "f5eeb93c449f7f6ca410ad01cbcdff2a1f8c317c2ecf9c965bb26a0159c24f7e",
+        "verdict": "indeterminate"
+      }
+    }
+  },
+  "elapsed_s": 0.443238,
+  "evaluator_sha256": "3843597f678fa13deab93c955bf0ba88ec695d67ecb012d9bdce29cc19bde5fb",
+  "expected_key_sha256": "35587775175467226f3331b3a1db19f4da692888fb447d53a3cb955bfa74a6f0",
+  "pre_run_corpus_manifest_sha256": "57e16efa89652a5717eb6eb5ebcceb77837078b9aa7fe1f24a280462d3df2803",
+  "python": "3.12.14",
+  "resource_cost": "existing tools only; billing unknown",
+  "run_kind": "measured_on_owned_synthetic_fixtures",
+  "scores": {
+    "config": {
+      "abstain_expected_determinate": 0,
+      "abstain_expected_indeterminate": 2,
+      "cases": 9,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "matrix_expected_by_prediction": {
+        "conforming": {
+          "conforming": 3,
+          "indeterminate": 0,
+          "nonconforming": 0
+        },
+        "indeterminate": {
+          "conforming": 0,
+          "indeterminate": 2,
+          "nonconforming": 0
+        },
+        "nonconforming": {
+          "conforming": 0,
+          "indeterminate": 0,
+          "nonconforming": 4
+        }
+      },
+      "true_negatives": 3,
+      "true_positives": 4,
+      "unsupported_definite_on_indeterminate": 0
+    },
+    "source": {
+      "abstain_expected_determinate": 1,
+      "abstain_expected_indeterminate": 3,
+      "cases": 9,
+      "false_negatives": 0,
+      "false_positives": 0,
+      "matrix_expected_by_prediction": {
+        "conforming": {
+          "conforming": 2,
+          "indeterminate": 1,
+          "nonconforming": 0
+        },
+        "indeterminate": {
+          "conforming": 0,
+          "indeterminate": 3,
+          "nonconforming": 0
+        },
+        "nonconforming": {
+          "conforming": 0,
+          "indeterminate": 0,
+          "nonconforming": 3
+        }
+      },
+      "true_negatives": 2,
+      "true_positives": 3,
+      "unsupported_definite_on_indeterminate": 0
+    }
+  },
+  "tools": [
+    "Python ast",
+    "Python json",
+    "SHA-256"
+  ]
+}
