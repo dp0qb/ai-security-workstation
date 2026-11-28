@@ -1,0 +1,162 @@
+{
+  "c2_affected_source_cases": {
+    "s01": {
+      "exit": 0,
+      "input_sha256": "4a870a019d6120c811d2a5e0f5be735aac6d019b49b122da852133ebfa4d2939",
+      "reason": "literal_policy_match",
+      "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+      "verdict": "conforming"
+    },
+    "s02": {
+      "exit": 0,
+      "input_sha256": "a5105ec2a419935fd8033a271f0aad218443641390c6db7d900321a5ec5c18b1",
+      "reason": "literal_policy_match",
+      "stdout_sha256": "5dbe419d8ca715ece5620b0b777bb49c72f031c4214ad2b7de6b1c2a4c6fb750",
+      "verdict": "conforming"
+    },
+    "s03": {
+      "exit": 0,
+      "input_sha256": "7b32ff1c1c2dbe2193c2d8b6ec802fb904723a1802fb4a69078a881311d7c921",
+      "reason": "audit_field_policy",
+      "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+      "verdict": "nonconforming"
+    },
+    "s04": {
+      "exit": 0,
+      "input_sha256": "0f07193e768a1ca923f138befe502667e1ca297905ffc82b4437714b27d4a9db",
+      "reason": "audit_field_policy",
+      "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+      "verdict": "nonconforming"
+    },
+    "s05": {
+      "exit": 0,
+      "input_sha256": "ddea5fe3adde61fe2068d690617df938df8b4fb3119857eb3db6b515c34debf6",
+      "reason": "audit_field_policy",
+      "stdout_sha256": "0b1e3b9a2a36a082ea75ce30b58b3b92c6259b3c291a194a5cf405ecde186c76",
+      "verdict": "nonconforming"
+    },
+    "s06": {
+      "exit": 0,
+      "input_sha256": "7e471a8ee374502677ac120c3a2c58b6f0377fe2d46524db77873583a6a4e3c5",
+      "reason": "nonliteral_keys",
+      "stdout_sha256": "f5eeb93c449f7f6ca410ad01cbcdff2a1f8c317c2ecf9c965bb26a0159c24f7e",
+      "verdict": "indeterminate"
+    },
+    "s07": {
+      "exit": 0,
+      "input_sha256": "fd5c9a126a7d993ce2c4762676a6159070a524f2a99524eb41cb1a8d24c1e667",
+      "reason": "invalid_python",
+      "stdout_sha256": "75150bd2a7cce461e63a279141935fe9a7e82bf2bb18fb4c7db1a45a85008cd0",
+      "verdict": "indeterminate"
+    },
+    "s08": {
+      "exit": 0,
+      "input_sha256": "822af53bac4fbfd1ad0c2d158a1ce29e87f82d9c57ef0592eb6836b008046a34",
+      "reason": "both_literal_branches_match",
+      "stdout_sha256": "c20988dc11dd08d4ab3d0e2781c39674c52d164b2e31e3c9d800233ad5943e78",
+      "verdict": "conforming"
+    },
+    "s09": {
+      "exit": 0,
+      "input_sha256": "637e12e3cbba983cb13b1ea63abf27708b9f26aac0201f6cbd2da8e6e503e0ff",
+      "reason": "nonliteral_keys",
+      "stdout_sha256": "f5eeb93c449f7f6ca410ad01cbcdff2a1f8c317c2ecf9c965bb26a0159c24f7e",
+      "verdict": "indeterminate"
+    }
+  },
+  "cost": "no new spend; metered resource usage unknown",
+  "elapsed_s": 0.573518,
+  "evaluator_sha256": "bacef1a018ea9c80af4df9d7881e889517c78ad320fbbad85dd738cd9c1d3727",
+  "frozen_manifest_sha256": "779546f3d1391847701064dfc088ac9a88ebe573139911a1110dd6584c722e17",
+  "historical_c3_pin": {
+    "commit": "59bd57a2cd26b77d7ff71026396f5b12242c680d",
+    "expected_current_c2_evaluator_sha256": "3843597f678fa13deab93c955bf0ba88ec695d67ecb012d9bdce29cc19bde5fb",
+    "historical_c3_reexecuted": false,
+    "verified": true,
+    "workflow_script_sha256": "59959399148bda5cb20d713a36d9ea9a033a4de4c5495032dc1412afa9096b4e"
+  },
+  "new_cases": {
+    "b01": {
+      "exit": 0,
+      "input_sha256": "968b740be9d47ec1a676a6b2c53a8b149b2b5cf8420309251a654b8cf239f19e",
+      "reason": "both_literal_branches_match",
+      "stdout_sha256": "c20988dc11dd08d4ab3d0e2781c39674c52d164b2e31e3c9d800233ad5943e78",
+      "verdict": "conforming"
+    },
+    "b02": {
+      "exit": 0,
+      "input_sha256": "fd9a275405893ec4c5878c348f39019ce518393a9c205814d72198bd7a484d9d",
+      "reason": "two_return_branch_field_policy",
+      "stdout_sha256": "e455dec32915606def04203a2db9ca938e1a8c6ef44c5d328e74e44833eba16f",
+      "verdict": "nonconforming"
+    },
+    "b03": {
+      "exit": 0,
+      "input_sha256": "c0234b01cb3b96e5627839b370121b7b78c251d8ee506a8e329826ad23ef9cd9",
+      "reason": "two_return_branch_field_policy",
+      "stdout_sha256": "e455dec32915606def04203a2db9ca938e1a8c6ef44c5d328e74e44833eba16f",
+      "verdict": "nonconforming"
+    },
+    "b04": {
+      "exit": 0,
+      "input_sha256": "c613c6cc6e9c4d9fe467c3b4de28ae7b9c918804ffffce60cfc89d10b2aad5d4",
+      "reason": "nonliteral_branch_keys",
+      "stdout_sha256": "80272510a6ed45dfd337ad465f69060d5c841a05601d83653d79e4815b25feb8",
+      "verdict": "indeterminate"
+    },
+    "b05": {
+      "exit": 0,
+      "input_sha256": "35b3cefcb5f92c4e9c0228913e107e79a01a644278dc6e392bb946557b9ad27b",
+      "reason": "nonliteral_branch_keys",
+      "stdout_sha256": "80272510a6ed45dfd337ad465f69060d5c841a05601d83653d79e4815b25feb8",
+      "verdict": "indeterminate"
+    },
+    "b06": {
+      "exit": 0,
+      "input_sha256": "130d411aac78736969f2b132618bec49f37a647298a8164d28d57ff27de05612",
+      "reason": "unsupported_two_return_shape",
+      "stdout_sha256": "7452fac01e12075e665180c7842b0da19f58b438992b8ff4f2a0b733729dddac",
+      "verdict": "indeterminate"
+    },
+    "b07": {
+      "exit": 0,
+      "input_sha256": "7337bf21b42652c79b94f8e8af62cd2e42b944a2f7ebe8641e0393c72f42ff73",
+      "reason": "invalid_python",
+      "stdout_sha256": "75150bd2a7cce461e63a279141935fe9a7e82bf2bb18fb4c7db1a45a85008cd0",
+      "verdict": "indeterminate"
+    },
+    "b08": {
+      "exit": 0,
+      "input_sha256": "40548376364789a38380906b381498bcda5cff46131e4e5d9f03c4b3665d90fb",
+      "reason": "unsupported_two_return_shape",
+      "stdout_sha256": "7452fac01e12075e665180c7842b0da19f58b438992b8ff4f2a0b733729dddac",
+      "verdict": "indeterminate"
+    },
+    "b09": {
+      "exit": 0,
+      "input_sha256": "20d2484cbbdf26a21c19014f2571b94ce6afa945af5ded57ffd7d4ced0f8030e",
+      "reason": "both_literal_branches_match",
+      "stdout_sha256": "c20988dc11dd08d4ab3d0e2781c39674c52d164b2e31e3c9d800233ad5943e78",
+      "verdict": "conforming"
+    },
+    "b10": {
+      "exit": 0,
+      "input_sha256": "32b02dd82003f07407b8637b80e509461541a77e5a7c62c8f1d47336d2751f39",
+      "reason": "nonliteral_branch_keys",
+      "stdout_sha256": "80272510a6ed45dfd337ad465f69060d5c841a05601d83653d79e4815b25feb8",
+      "verdict": "indeterminate"
+    }
+  },
+  "new_verdict_counts": {
+    "conforming": 2,
+    "indeterminate": 6,
+    "nonconforming": 2
+  },
+  "scope": "static_owned_source_two_return_only",
+  "source_executed": false,
+  "tools": {
+    "analysis": "Python AST",
+    "hash": "SHA-256",
+    "python": "3.12.14"
+  }
+}

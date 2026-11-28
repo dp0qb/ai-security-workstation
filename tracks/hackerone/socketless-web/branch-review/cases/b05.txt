@@ -1,0 +1,5 @@
+def record(event):
+    if event.ready:
+        return {"event_id": event.id, "route": event.route, **event.optional}
+    else:
+        return {"event_id": event.id, "status": event.status}
