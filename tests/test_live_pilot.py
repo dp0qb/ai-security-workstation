@@ -39,6 +39,7 @@ class LivePilot(unittest.TestCase):
 
             with closing(kev.connect(restored)) as db:
                 kev.restore(db, saved)
+                saved_report = kev.report(db, saved["run"]["queue_id"])
                 self.assertEqual(queue(db, raw + b" ")["error"], "conflicting_release")
                 for release, field, expected in (
                     ("2020-01-01T00:00:00Z", "Demo", "stale_release"),
@@ -55,6 +56,24 @@ class LivePilot(unittest.TestCase):
                     self.assertEqual(kev.process(db)["error"], "live_source_required")
                 document["dateReleased"] = "2020-01-02T01:00:00Z"
                 document["vulnerabilities"][0]["product"] = "New release"
+                for version, product, expected in (
+                    ("2020.01.02", "Demo", "conflicting_release"),
+                    ("2020.01.02", "New release", "conflicting_release"),
+                    ("2019.12.31", "New release", "stale_release"),
+                    ("2020.02.30", "New release", "invalid_release"),
+                    ("2020.1.3", "New release", "invalid_release"),
+                ):
+                    document.update(catalogVersion=version)
+                    document["vulnerabilities"][0]["product"] = product
+                    result = queue(db, kev.canonical(document).encode("ascii"))
+                    self.assertEqual(result["error"], expected)
+                    checked = kev.checkpoint(db)
+                    self.assertEqual(checked["jobs"][-1]["errors"], [expected])
+                    for field in ("run", "provenance", "snapshots"):
+                        self.assertEqual(checked[field], saved[field])
+                    self.assertEqual(kev.report(db, saved["run"]["queue_id"]), saved_report)
+                self.assertEqual(queue(db, raw)["outcome"], "unchanged")
+                document.update(catalogVersion="2020.02.01", dateReleased="2020-02-01T00:00:00Z")
                 self.assertEqual(queue(db, kev.canonical(document).encode("ascii"))["outcome"], "imported")
 
     def test_new_release_matching_and_tampered_bytes(self):

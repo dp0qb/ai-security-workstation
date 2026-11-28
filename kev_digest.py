@@ -233,13 +233,17 @@ def check_progress(source, previous, key, prior, incoming):
     floor = prior["released_utc"] if prior else PINNED_RELEASES.get(previous)
     if source == CURRENT:
         release = incoming["released_utc"]
-        if floor and (release < floor or (prior and incoming["catalog_version"] < prior["catalog_version"])):
-            raise Invalid("stale_release")
-        if floor == release:
-            if previous != key:
-                raise Invalid("conflicting_release")
-            if prior and incoming["raw_sha256"] != prior["raw_sha256"]:
-                raise Invalid("conflicting_release")
+        if floor:
+            # Both dates use validated, fixed-width YYYY.MM.DD identifiers.
+            version = incoming["catalog_version"]
+            baseline_version = prior["catalog_version"] if prior else floor[:10].replace("-", ".")
+            if release < floor or version < baseline_version:
+                raise Invalid("stale_release")
+            if version == baseline_version or release == floor:
+                if previous != key or (prior and incoming["raw_sha256"] != prior["raw_sha256"]):
+                    raise Invalid("conflicting_release")
+                if prior is None and release != floor:
+                    raise Invalid("conflicting_release")
     elif prior:
         raise Invalid("live_source_required")
     elif previous != key:

@@ -23,7 +23,14 @@ Regression results for this checkpoint are recorded in [verification](verificati
 The network test observed a stable release. Automated offline tests cover actual
 forward advancement, stale and conflicting release rejection, invalid metadata,
 pinned-job rejection after a live release, and restore of the release guard.
-An independent workspace has yet to verify this evidence.
+For a live baseline, an unchanged catalog version must match both the recorded
+raw SHA-256 and the normalized snapshot. A later release timestamp does not
+authorize a same-version revision. A failed job records `conflicting_release`.
+Before retrying a purported official revision, have an operator verify the
+source revision and compare its raw and normalized hashes with the successful
+checkpoint. Preserve that checkpoint and report during review. A retry applies
+the same checks. Accepting a verified same-version replacement requires a
+separate, explicitly approved baseline change.
 
 ## Operator run
 
