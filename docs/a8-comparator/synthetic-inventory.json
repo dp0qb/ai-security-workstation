@@ -1,0 +1,10 @@
+[
+ {"asset":"A1","vendor":"OSGeo","product":"GeoServer","version":"2.28.5"},
+ {"asset":"A2","vendor":"OSGeo","product":"工程地图引擎","component":"geoserver","version":"3.0.2"},
+ {"asset":"A3","vendor":"Synthetic","product":"GeoServer Publisher","component":"map-publisher"},
+ {"asset":"A4","vendor":"Drupal","product":"Core","version":"11.4.14","update_record":"unknown"},
+ {"asset":"B1","vendor":"OSGeo","product":"GeoServer","version":"2.27.6"},
+ {"asset":"B2","vendor":"OSGeo","product":"地图中台","component":"geoserver","version":"2.28.6"},
+ {"asset":"B3","vendor":"Synthetic","product":"Acme Drupal Connector","component":"custom connector only"},
+ {"asset":"B4","vendor":"Drupal","product":"Core","version":"unknown","update_record":"unknown"}
+]
