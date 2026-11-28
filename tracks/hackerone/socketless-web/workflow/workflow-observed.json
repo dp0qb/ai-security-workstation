@@ -1,0 +1,25 @@
+{
+  "actual_child_exits": {
+    "offline_evaluator": 0,
+    "sqlite_restore": 0
+  },
+  "billing": "existing tools only; exact usage unknown",
+  "case_return_codes": {
+    "approved-owned-case": 0,
+    "missing-evidence-case": 11,
+    "unapproved-case": 10,
+    "wrong-evidence-case": 11,
+    "wrong-scope-case": 10
+  },
+  "downstream_evaluator_invocations": 1,
+  "elapsed_s": 0.115729,
+  "exact_restored_ledger_and_bilingual_report": true,
+  "original_sha256": "76cbdab591f5ccba5070761754649f5e79e345743b5720236eec90cedb72593b",
+  "restored_sha256": "76cbdab591f5ccba5070761754649f5e79e345743b5720236eec90cedb72593b",
+  "temporary_removed": true,
+  "tools": {
+    "python": "3.12.14",
+    "sha256": "Python hashlib",
+    "sqlite": "3.53.1"
+  }
+}
