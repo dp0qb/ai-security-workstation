@@ -1,0 +1,2 @@
+Synthetic writable configuration raised a baseline alert.
+Observed planned 404 triggered the generic HTTP-error rule. Incident classification: false positive.

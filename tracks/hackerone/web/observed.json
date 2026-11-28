@@ -1,0 +1,44 @@
+{
+  "bind": [
+    "127.0.0.1",
+    44973
+  ],
+  "observations": [
+    {
+      "path": "/health",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Length": "15"
+      },
+      "body": "{\"status\":\"ok\"}"
+    },
+    {
+      "path": "/config",
+      "status": 200,
+      "headers": {
+        "Content-Type": "application/json",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Length": "20"
+      },
+      "body": "{\"mode\":\"read-only\"}"
+    },
+    {
+      "path": "/expected-missing",
+      "status": 404,
+      "headers": {
+        "Content-Type": "application/json",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+        "Content-Length": "20"
+      },
+      "body": "{\"status\":\"missing\"}"
+    }
+  ],
+  "close_errno": 111,
+  "seconds": 0.507839,
+  "baseline_sha256": "0b6bce59e6a20277413715536069cafc3e3fe59ef40e6f79c34795587a7eb359"
+}
