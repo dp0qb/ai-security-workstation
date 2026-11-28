@@ -115,3 +115,26 @@ python3 -m unittest discover -s tests -v
 
 The tests use synthetic fixtures, subprocess CLI invocations and a mocked
 HTTP failure. They make no network requests.
+
+## A4 live intake and private decision-pack MVP
+
+- [A2–A3 read-only review](docs/a2-a3-review.md)
+- [A4 live evidence, run and recovery instructions](docs/a4-pilot.md)
+- [繁體中文修補決策包試閱](reports/patch-decisions.zh-TW.md) and [offline reproduction](docs/patch-decisions.md)
+- [Private feasibility, validation and ledger](docs/feasibility.zh-TW.md)
+- [Roadmap and work queue](docs/roadmap.md)
+
+`enqueue --public current` uses the single fixed CISA GitHub mirror endpoint.
+The two pinned choices remain available for isolated runs. The transfer
+deadline is checked before and after reads. Network reads use the socket
+timeout, and a blocking network operation can delay the deadline check.
+
+Current intake records the catalog release and version, fetch timestamp,
+source URL, raw SHA-256 and normalized snapshot ID. A version 3 checkpoint
+carries the release watermark and the latest successful report. An identical live release is an
+unchanged replay. Different bytes at the same release time as a verified live
+checkpoint, older release times and regressing version dates fail intake and
+preserve the last good state. An older job cannot
+replace a known newer pinned catalog, and current is the only successful
+source after live provenance is established. Use a separate database for
+offline imports after switching a database to live.

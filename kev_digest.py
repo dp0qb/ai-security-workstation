@@ -20,7 +20,14 @@ BASE = "51e0a777743fa06957afbaeb280f8735d292c1be"
 NEXT = "2e72167134c741e68926dacbbb632ab543b28f13"
 URLS = {
     name: f"https://raw.githubusercontent.com/cisagov/kev-data/{ref}/known_exploited_vulnerabilities.json"
-    for name, ref in (("baseline", BASE), ("comparison", NEXT))
+    for name, ref in (("baseline", BASE), ("comparison", NEXT), ("current", "develop"))
+}
+CURRENT = URLS["current"]
+PINNED_RELEASES = {
+    "9ccbf0a3814a872409b6037abc072f7f8a7a492050159c7bd9fd032315dd5b7a":
+        "2026-11-25T19:48:12.434400+00:00",
+    "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89":
+        "2026-11-27T18:03:12.573300+00:00",
 }
 SOURCES = {*URLS.values(), "offline"}
 LIMIT = 8 * 1024 * 1024
@@ -40,6 +47,7 @@ PUBLIC_ERRORS = {
     "download_failed", "duplicate_json_key", "invalid_json", "invalid_catalog",
     "invalid_catalog_count", "invalid_record", "invalid_cve", "invalid_ransomware_status",
     "invalid_catalog_field", "invalid_cwe", "invalid_date", "conflicting_duplicate_cve",
+    "invalid_release", "stale_release", "conflicting_release", "live_source_required",
 }
 
 
@@ -111,10 +119,14 @@ def download(url):
             length = response.length
             if length is not None and length > LIMIT:
                 raise Invalid("input_too_large")
+            if length is not None and length < 0:
+                raise Invalid("incomplete_download")
             while True:
                 if time.monotonic() >= deadline:
                     raise Invalid("download_timeout")
                 chunk = response.read1(min(65536, LIMIT + 1 - len(data)))
+                if time.monotonic() >= deadline:
+                    raise Invalid("download_timeout")
                 if not chunk:
                     break
                 data.extend(chunk)
@@ -179,6 +191,64 @@ def normalize(document):
     return entries
 
 
+def timestamp(value):
+    if not isinstance(value, str) or not re.fullmatch(
+        r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\.[0-9]{1,6})?(?:Z|\+00:00)", value
+    ):
+        raise Invalid("invalid_release")
+    try:
+        return dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        raise Invalid("invalid_release") from None
+
+
+def evidence(document, raw, key):
+    version = document.get("catalogVersion")
+    if not isinstance(version, str) or not re.fullmatch(r"[0-9]{4}\.[0-9]{2}\.[0-9]{2}", version):
+        raise Invalid("invalid_release")
+    try:
+        valid_date(version.replace(".", "-"))
+    except Invalid:
+        raise Invalid("invalid_release") from None
+    release = timestamp(document.get("dateReleased"))
+    fetched = dt.datetime.now(dt.timezone.utc)
+    if release > fetched:
+        raise Invalid("invalid_release")
+    return {
+        "source": CURRENT, "catalog_version": version, "released_utc": release.isoformat(timespec="microseconds"),
+        "fetched_utc": fetched.isoformat(timespec="microseconds"), "raw_sha256": hashlib.sha256(raw).hexdigest(),
+        "snapshot": key, "source_count": document["count"],
+    }
+
+
+def live_evidence(db, job_id=None):
+    if job_id is None:
+        row = db.execute("SELECT evidence FROM live_release ORDER BY rowid DESC LIMIT 1").fetchone()
+    else:
+        row = db.execute("SELECT evidence FROM live_release WHERE queue_id = ?", (job_id,)).fetchone()
+    return json.loads(row[0]) if row else None
+
+
+def check_progress(source, previous, key, prior, incoming):
+    floor = prior["released_utc"] if prior else PINNED_RELEASES.get(previous)
+    if source == CURRENT:
+        release = incoming["released_utc"]
+        if floor and (release < floor or (prior and incoming["catalog_version"] < prior["catalog_version"])):
+            raise Invalid("stale_release")
+        if floor == release:
+            if previous != key:
+                raise Invalid("conflicting_release")
+            if prior and incoming["raw_sha256"] != prior["raw_sha256"]:
+                raise Invalid("conflicting_release")
+    elif prior:
+        raise Invalid("live_source_required")
+    elif previous != key:
+        if floor and source == "offline":
+            raise Invalid("live_source_required")
+        if floor and PINNED_RELEASES.get(key, "") <= floor:
+            raise Invalid("stale_release")
+
+
 def compare(previous, current):
     return {
         "new": sorted(current.keys() - previous.keys()),
@@ -197,6 +267,9 @@ CREATE TABLE IF NOT EXISTS snapshots (
 );
 CREATE TABLE IF NOT EXISTS current (
  singleton INTEGER PRIMARY KEY CHECK(singleton = 1), snapshot TEXT NOT NULL REFERENCES snapshots(id)
+);
+CREATE TABLE IF NOT EXISTS live_release (
+ queue_id INTEGER NOT NULL UNIQUE, evidence TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS runs (
  queue_id INTEGER NOT NULL, attempt INTEGER NOT NULL, source TEXT NOT NULL,
@@ -240,26 +313,32 @@ def process(db):
             return None
         job_id, source, path, attempts = job
         attempt = attempts + 1
+        row = db.execute("SELECT snapshot FROM current WHERE singleton = 1").fetchone()
+        previous = row[0] if row else None
         try:
             raw = offline(path) if source == "offline" else download(source)
-            entries = normalize(decode(raw))
+            document = decode(raw)
+            entries = normalize(document)
+            key = digest(entries)
+            incoming = evidence(document, raw, key) if source == CURRENT else None
+            check_progress(source, previous, key, live_evidence(db), incoming)
         except Invalid as exc:
             db.execute("INSERT INTO runs VALUES (?, ?, ?, 'failed', ?, NULL, NULL, NULL)",
                        (job_id, attempt, source, str(exc)))
             db.execute("UPDATE queue SET status = 'failed', attempts = ? WHERE id = ?", (attempt, job_id))
             return {"queue_id": job_id, "attempt": attempt, "outcome": "failed", "error": str(exc)}
-        row = db.execute("SELECT snapshot FROM current WHERE singleton = 1").fetchone()
-        previous = row[0] if row else None
-        key = digest(entries)
         changes = compare(snapshot(db, previous), entries)
         outcome = "unchanged" if previous == key else "imported"
         db.execute("INSERT OR IGNORE INTO snapshots VALUES (?, ?)", (key, canonical(entries)))
         db.execute("INSERT OR REPLACE INTO current VALUES (1, ?)", (key,))
+        if incoming:
+            db.execute("INSERT INTO live_release VALUES (?, ?)", (job_id, canonical(incoming)))
         db.execute("INSERT INTO runs VALUES (?, ?, ?, ?, NULL, ?, ?, ?)",
                    (job_id, attempt, source, outcome, key, previous, canonical(changes)))
         db.execute("UPDATE queue SET status = 'done', attempts = ? WHERE id = ?", (attempt, job_id))
         return {"queue_id": job_id, "attempt": attempt, "outcome": outcome, "snapshot": key,
-                "count": len(entries), **{kind: len(ids) for kind, ids in changes.items()}}
+                "count": len(entries), **{kind: len(ids) for kind, ids in changes.items()},
+                **({"provenance": incoming} if incoming else {})}
 
 
 def successful_run(db, job_id):
@@ -312,6 +391,9 @@ def checkpoint(db):
             "version": 2, "queue_cursor": cursor[0] if cursor else 0, "run": run,
             "snapshots": {key: snapshot(db, key) for key in keys}, "jobs": jobs,
         }
+        provenance = live_evidence(db)
+        if provenance is not None:
+            data.update(version=3, provenance=provenance)
         validate_checkpoint(data)
         return data
 
@@ -320,17 +402,21 @@ def validate_checkpoint(data):
     try:
         version = data["version"]
         keys = {"version", "queue_cursor", "run", "snapshots"}
-        if type(version) is not int or version not in (1, 2) or set(data) != (
-            keys | {"jobs"} if version == 2 else keys
-        ):
+        if type(version) is not int or version not in (1, 2, 3):
+            raise Invalid("invalid_checkpoint")
+        if version >= 2:
+            keys.add("jobs")
+        if version == 3:
+            keys.add("provenance")
+        if set(data) != keys:
             raise Invalid("invalid_checkpoint")
         cursor = data["queue_cursor"]
         if type(cursor) is not int or not 0 <= cursor < 2**63 - 1:
             raise Invalid("invalid_checkpoint")
         run = data["run"]
-        if version == 2:
+        if version >= 2:
             validate_jobs(data["jobs"], cursor, run["queue_id"] if run is not None else None)
-            if run is None and data["snapshots"] == {}:
+            if version == 2 and run is None and data["snapshots"] == {}:
                 return
         key, previous = run["snapshot"], run["previous"]
         snapshots = data["snapshots"]
@@ -357,6 +443,26 @@ def validate_checkpoint(data):
                 valid_date(row["due"])
             if digest(entries) != identifier:
                 raise Invalid("invalid_checkpoint")
+        if version == 3:
+            provenance = data["provenance"]
+            expected = {"source", "catalog_version", "released_utc", "fetched_utc",
+                        "raw_sha256", "snapshot", "source_count"}
+            if (run["source"] != CURRENT or set(provenance) != expected
+                    or provenance["source"] != CURRENT or provenance["snapshot"] != key
+                    or not HASH.fullmatch(provenance["raw_sha256"])
+                    or not re.fullmatch(r"[0-9]{4}\.[0-9]{2}\.[0-9]{2}", provenance["catalog_version"])
+                    or type(provenance["source_count"]) is not int
+                    or not len(snapshots[key]) <= provenance["source_count"] <= MAX_ROWS):
+                raise Invalid("invalid_checkpoint")
+            valid_date(provenance["catalog_version"].replace(".", "-"))
+            for field in ("released_utc", "fetched_utc"):
+                stamp = provenance[field]
+                if timestamp(stamp).isoformat(timespec="microseconds") != stamp:
+                    raise Invalid("invalid_checkpoint")
+            if provenance["released_utc"] > provenance["fetched_utc"]:
+                raise Invalid("invalid_checkpoint")
+        elif run["source"] == CURRENT:
+            raise Invalid("invalid_checkpoint")
         if run["changes"] != compare(snapshots.get(previous, {}), snapshots[key]):
             raise Invalid("invalid_checkpoint")
     except (TypeError, KeyError, AttributeError, Invalid):
@@ -392,7 +498,7 @@ def restore(db, data):
     validate_checkpoint(data)
     run = data["run"]
     with transaction(db):
-        for table in ("queue", "runs", "snapshots", "current", "sqlite_sequence"):
+        for table in ("queue", "runs", "snapshots", "current", "live_release", "sqlite_sequence"):
             if db.execute(f"SELECT 1 FROM {table} LIMIT 1").fetchone():
                 raise Invalid("database_not_empty")
         for key, entries in data["snapshots"].items():
@@ -404,6 +510,8 @@ def restore(db, data):
             db.execute("INSERT INTO runs VALUES (?, ?, ?, ?, NULL, ?, ?, ?)",
                        (run["queue_id"], run["attempt"], run["source"], run["outcome"],
                         run["snapshot"], run["previous"], canonical(run["changes"])))
+        if data["version"] == 3:
+            db.execute("INSERT INTO live_release VALUES (?, ?)", (run["queue_id"], canonical(data["provenance"])))
         for job in data.get("jobs", []):
             job_id, source, errors = job["id"], job["source"], job["errors"]
             db.execute("INSERT INTO queue VALUES (?, ?, NULL, ?, ?)",
@@ -431,6 +539,14 @@ def report(db, job_id):
         "", "請由資產管理人員在核准流程內確認適用版本，依供應商指引安排更新或緩解措施，並驗證修補結果。"
         "目錄期限供排程參考。目錄移除僅表示本次資料中無該項目，請先確認修補狀態再結案。",
     ]
+    provenance = live_evidence(db, job_id)
+    if provenance:
+        lines[3:3] = [
+            f"- CISA 目錄版本：{provenance['catalog_version']}",
+            f"- 發布時間（UTC）：{provenance['released_utc']}",
+            f"- 擷取時間（UTC）：{provenance['fetched_utc']}",
+            f"- 來源檔案 SHA-256：`{provenance['raw_sha256']}`",
+        ]
     for kind, title in (("new", "新增"), ("changed", "變更"), ("removed", "移除")):
         lines += ["", f"## {title}", ""]
         if not changes[kind]:
@@ -487,7 +603,9 @@ def main():
     try:
         with closing(connect(args.db)) as db:
             if args.command == "enqueue":
-                path = str(Path(args.file).absolute()) if args.file else None
+                if args.file == "":
+                    raise Invalid("offline_read_failed")
+                path = str(Path(args.file).absolute()) if args.file is not None else None
                 source = "offline" if args.public is None else URLS[args.public]
                 job_id = db.execute("INSERT INTO queue(source, path) VALUES (?, ?)", (source, path)).lastrowid
                 result = {"queue_id": job_id, "outcome": "pending"}

@@ -29,3 +29,11 @@ the failed and pending job IDs and attempt counts, compare the reproduced
 job 2 report byte for byte, then retry job 3 and run both jobs. Confirm
 1,808 unique CVEs with zero changes on each run. Record cross-task
 verification only after that separate task succeeds.
+
+For the A4 live pilot, follow docs/a4-pilot.md. Keep pinned and offline
+experiments in a separate database after a current-feed source is established.
+Expect release metadata and hashes in the version 3 checkpoint and verify
+replay and failure recovery. Keep source bytes in ignored local work only.
+For the private Traditional Chinese decision sample, follow
+docs/patch-decisions.md using the fixed synthetic inventory and the exact
+bytes recorded by the checkpoint.
