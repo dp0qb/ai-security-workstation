@@ -1,0 +1,50 @@
+{
+  "count": 3,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2099-1002",
+      "vendorProject": "Synthetic",
+      "product": "Demo",
+      "vulnerabilityName": "Fixture only",
+      "shortDescription": "Synthetic record",
+      "requiredAction": "Apply the available update",
+      "notes": "https://example.invalid/never-follow",
+      "dateAdded": "2099-01-01",
+      "dueDate": "2099-01-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-20"
+      ]
+    },
+    {
+      "cveID": "CVE-2099-1001",
+      "vendorProject": "Synthetic",
+      "product": "Demo",
+      "vulnerabilityName": "Fixture only",
+      "shortDescription": "Synthetic record",
+      "requiredAction": "Apply the available update",
+      "notes": "https://example.invalid/never-follow",
+      "dateAdded": "2099-01-01",
+      "dueDate": "2099-01-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-20"
+      ]
+    },
+    {
+      "cveID": "CVE-2099-1001",
+      "vendorProject": "Synthetic",
+      "product": " Demo ",
+      "vulnerabilityName": "Fixture only",
+      "shortDescription": "Synthetic record",
+      "requiredAction": "Apply the available update",
+      "notes": "https://example.invalid/never-follow",
+      "dateAdded": "2099-01-01",
+      "dueDate": "2099-01-20",
+      "knownRansomwareCampaignUse": "Unknown",
+      "cwes": [
+        "CWE-20"
+      ]
+    }
+  ]
+}
