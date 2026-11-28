@@ -51,6 +51,49 @@ class OfflineGovernance(unittest.TestCase):
         self.cli("record-submitted", "--user-already-submitted")
         self.assertEqual(self.cli("status")["stage"], "submission_recorded")
 
+    def test_control_history_and_handoff(self):
+        # Only this temporary test database simulates the operator's review.
+        self.assertIn("offline_review_required", self.cli("check-controls", ok=False))
+        self.cli("review", "--human")
+        self.cli("pending")
+        self.assertIn("history_mismatch", self.cli("controls-zh", ok=False))
+        self.assertEqual(self.cli("check-controls"), {"samples": 3, "handoff": "pending"})
+        self.cli("check-controls")
+        def report():
+            return subprocess.check_output([sys.executable, str(self.app / "governance.py"),
+                                            "--db", str(self.db), "controls-en"])
+        original = report()
+        self.assertEqual(original, (self.app / "sample.en.md").read_bytes())
+        chinese = subprocess.check_output([sys.executable, str(self.app / "governance.py"),
+                                           "--db", str(self.db), "controls-zh"])
+        self.assertEqual(chinese, (self.app / "sample.zh.md").read_bytes())
+        self.assertEqual(self.cli("check-controls", "arbitrary", ok=False), "invalid_arguments\n")
+        for outcome in (b"satisfied", b"deviation", b"not_applicable"):
+            self.assertIn(outcome, original)
+        checkpoint = self.root / "checkpoint.sqlite"
+        with sqlite3.connect(self.db) as source, sqlite3.connect(checkpoint) as dest:
+            source.backup(dest)
+        self.db = self.root / "empty" / "restored.sqlite"
+        self.db.parent.mkdir()
+        with sqlite3.connect(checkpoint) as source, sqlite3.connect(self.db) as dest:
+            source.backup(dest)
+        self.assertEqual(report(), original)
+        self.assertEqual(self.cli("status")["stage"], "pending")
+        self.assertEqual(self.cli("status")["ledger"], [])
+        path = self.app / "controls.json"
+        data = path.read_bytes()
+        path.unlink()
+        self.assertIn("evidence_missing", self.cli("check-controls", ok=False))
+        path.write_bytes(data + b" ")
+        self.assertIn("evidence_changed", self.cli("controls-en", ok=False))
+        path.write_bytes(data)
+        with sqlite3.connect(self.db) as db:
+            db.execute("UPDATE control_history SET outcome='invalid'")
+        self.assertIn("history_mismatch", self.cli("check-controls", ok=False))
+        with sqlite3.connect(self.db) as db:
+            db.execute("UPDATE queue SET expiry='2000-01-01'")
+        self.assertIn("offline_review_required", self.cli("controls-en", ok=False))
+
     def test_expiry(self):
         self.cli("review", "--human")
         with sqlite3.connect(self.db) as db:

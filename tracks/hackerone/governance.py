@@ -1,4 +1,6 @@
 """离线合成练习。所有可持久化输入均为受限类型或枚举。"""
+from controls import exercise
+
 import argparse
 from datetime import datetime, timedelta, timezone, date
 from decimal import Decimal
@@ -62,6 +64,10 @@ def run(db, args, now):
         until = min((day + timedelta(days=7)).isoformat(), rule["valid_until"])
         db.execute("UPDATE queue SET expiry=? WHERE id=?", (until, case))
         return dict(offline_review_until=until, live_testing=False)
+    if action in ("check-controls", "controls-zh", "controls-en"):
+        require(approved and stage == "pending", "offline_review_required")
+        require(rule["automation"] == "禁止自动实测" and rule["scope"] == "仅附带配置与日志夹具", "offline_scope_required")
+        return exercise(db, action)
     if action in ("pending", "verify", "record-submitted"):
         require(approved, "离线复核缺失或过期")
         previous, following = {"pending": ("hypothesis", "pending"), "verify": ("pending", "verified"),
@@ -86,12 +92,17 @@ def run(db, args, now):
     return dict(recorded=args.stage)
 
 
+class FixedArgumentParser(argparse.ArgumentParser):
+    def error(self, message):
+        self.exit(2, "invalid_arguments\n")
+
+
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser = FixedArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("--db", required=True, help="仓库外的练习 SQLite 文件")
     parser.add_argument("--case", choices=RULES, default="fictional-A")
     commands = parser.add_subparsers(dest="action", required=True)
-    for name in ("status", "pending", "evidence"):
+    for name in ("status", "pending", "evidence", "check-controls", "controls-zh", "controls-en"):
         commands.add_parser(name)
     for name in ("review", "verify"):
         commands.add_parser(name, allow_abbrev=False).add_argument("--human", action="store_true")
@@ -107,7 +118,7 @@ def main():
         with sqlite3.connect(args.db) as db:
             db.execute("BEGIN IMMEDIATE")
             result = run(db, args, datetime.now(timezone.utc))
-        print(json.dumps(result, ensure_ascii=False))
+        print(result if isinstance(result, str) else json.dumps(result, ensure_ascii=False))
     except (ValueError, sqlite3.Error) as error:
         sys.exit(str(error))
 

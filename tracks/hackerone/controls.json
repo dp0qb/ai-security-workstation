@@ -1,0 +1,5 @@
+[
+  {"sample":"normal","record":"audit_setting","enabled":true},
+  {"sample":"manual_fiction","record":"audit_setting","enabled":false},
+  {"sample":"irrelevant_alert","record":"display_setting","enabled":false}
+]
