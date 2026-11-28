@@ -90,10 +90,10 @@ def decode(raw):
         raise Invalid("invalid_json") from None
 
 
-def offline(path):
+def offline(path, *, nofollow=False):
     try:
         # Open nonblocking so a FIFO cannot stall the queue before fstat rejects it.
-        with os.fdopen(os.open(path, os.O_RDONLY | os.O_NONBLOCK), "rb") as stream:
+        with os.fdopen(os.open(path, os.O_RDONLY | os.O_NONBLOCK | (os.O_NOFOLLOW if nofollow else 0)), "rb") as stream:
             info = os.fstat(stream.fileno())
             if not stat.S_ISREG(info.st_mode):
                 raise Invalid("offline_not_regular")
@@ -308,7 +308,7 @@ def snapshot(db, key):
     return json.loads(db.execute("SELECT entries FROM snapshots WHERE id = ?", (key,)).fetchone()[0])
 
 
-def process(db):
+def process(db, *, current_bytes=None):
     with transaction(db):
         job = db.execute(
             "SELECT id, source, path, attempts FROM queue WHERE status = 'pending' ORDER BY id LIMIT 1"
@@ -320,7 +320,12 @@ def process(db):
         row = db.execute("SELECT snapshot FROM current WHERE singleton = 1").fetchone()
         previous = row[0] if row else None
         try:
-            raw = offline(path) if source == "offline" else download(source)
+            if current_bytes is None:
+                raw = offline(path) if source == "offline" else download(source)
+            elif source == CURRENT and path is None:
+                raw = current_bytes
+            else:
+                raise Invalid("live_source_required")
             document = decode(raw)
             entries = normalize(document)
             key = digest(entries)
