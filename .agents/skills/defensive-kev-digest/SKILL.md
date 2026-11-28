@@ -17,7 +17,15 @@ environment, or patch completion. Do not fetch catalog-embedded URLs or
 include raw advisory mechanics, asset data, or operational targets.
 
 Run the regression tests before saving results. Save only sanitized
-reproducible checkpoints, verification manifests and reports. For a fresh
-task, restore the committed branch checkpoint into an empty local database
-and compare the regenerated report with the committed report. Record
-cross-task verification only after that separate task succeeds.
+reproducible checkpoints, verification manifests and reports. Checkpoints
+carry pending and failed pinned public jobs with safe attempt codes, the
+queue cursor, and the latest successful report state. Export is blocked
+while an offline job is pending or failed. Keep offline inputs and paths in
+the original task.
+
+For fresh-task acceptance, follow the README handoff commands using
+`checkpoints/public-unfinished.json` and an empty local database. Verify
+the failed and pending job IDs and attempt counts, compare the reproduced
+job 2 report byte for byte, then retry job 3 and run both jobs. Confirm
+1,808 unique CVEs with zero changes on each run. Record cross-task
+verification only after that separate task succeeds.

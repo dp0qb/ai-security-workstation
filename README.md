@@ -72,22 +72,40 @@ as `[id, state, attempts]` and attempt rows as
 `[id, attempt, outcome, error, snapshot]`. SQLite stores the local path for
 queued offline files. Keep the database, offline files and logs in `work/`.
 
-A checkpoint exports the latest successful run, the snapshots needed to
-reproduce its report, and the highest assigned queue ID. Export requires all
-jobs to be done. The local SQLite database retains full history and any
-unfinished work. A checkpoint restores the latest successful state only.
-To resume the committed public checkpoint from the branch in a fresh task:
+A version 2 checkpoint carries the highest assigned queue ID, pending and
+failed jobs for the two pinned public sources, and their ordered attempt
+summaries. Each summary uses an allowlisted diagnostic code. The checkpoint
+also carries the latest successful run and the normalized snapshots needed to
+reproduce its report, when a successful run exists. A pending retry retains
+its attempt count, and a failed job at the three-attempt limit stays exhausted.
+Other completed jobs and full history remain in the original SQLite database.
+
+Checkpoint export fails with `active_offline_job` whenever any offline job
+is pending or failed, including exhausted jobs. Keep those jobs in the local
+database. Checkpoints exclude offline paths and inputs, raw errors, credentials,
+and arbitrary URLs. Restore validates the checkpoint before importing it
+into an empty database and also accepts legacy version 1 checkpoints.
+
+To verify the unfinished-work handoff from the branch in a fresh task:
 
 ```sh
 mkdir -p work
-python3 kev_digest.py --db work/resumed.sqlite restore checkpoints/public.json
+python3 kev_digest.py --db work/resumed.sqlite restore checkpoints/public-unfinished.json
 python3 kev_digest.py --db work/resumed.sqlite status
 python3 kev_digest.py --db work/resumed.sqlite report 2 --output work/reproduced.zh-TW.md
 cmp reports/public-kev-diff.zh-TW.md work/reproduced.zh-TW.md
+python3 kev_digest.py --db work/resumed.sqlite retry 3
+python3 kev_digest.py --db work/resumed.sqlite run
+python3 kev_digest.py --db work/resumed.sqlite run
+python3 kev_digest.py --db work/resumed.sqlite status
 ```
 
-The next enqueue receives ID 3. The restore regression uses a separate
-database within the same task. Cross-task restore remains to be verified.
+[The handoff example](checkpoints/public-unfinished.json) starts from
+[the legacy public checkpoint](checkpoints/public.json), with job 3 failed
+after one mocked HTTP 503 and job 4 pending. Both use the pinned comparison
+source. On successful download, jobs 3 and 4 should finish on attempts 2
+and 1 respectively, each with 1,808 unique CVEs and zero changes. The next
+enqueue receives ID 5. A separate fresh-task acceptance run is still needed.
 
 ### Tests
 

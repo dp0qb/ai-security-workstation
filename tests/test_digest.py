@@ -151,6 +151,113 @@ class DigestCLI(unittest.TestCase):
         with self.assertRaisesRegex(kev.Invalid, "redirect_denied"):
             kev.NoRedirect().redirect_request(None, None, None, None, None, "https://example.invalid")
 
+    def run_public(self, *, fail=False, db=None):
+        with patch.object(sys, "argv", ["kev_digest.py", "--db", str(db or self.db), "run"]):
+            with patch.object(kev, "build_opener") as opener, patch("builtins.print") as output:
+                connection = opener.return_value.open
+                if fail:
+                    connection.side_effect = HTTPError(
+                        kev.URLS["comparison"], 503, "secret raw error", {}, None
+                    )
+                else:
+                    raw = (FIXTURES / "comparison.json").read_bytes()
+                    response = connection.return_value.__enter__.return_value
+                    response.status = 200
+                    response.length = len(raw)
+                    response.read1.side_effect = [raw, b""]
+                self.assertEqual(kev.main(), int(fail))
+                connection.assert_called_once_with(kev.URLS["comparison"], timeout=5)
+                return json.loads(output.call_args.args[0])
+
+    def test_unfinished_round_trip_retry_limits_and_latest_report(self):
+        self.enqueue("comparison")
+        snapshot = self.cli("run")["snapshot"]
+        self.cli("enqueue", "--public", "comparison")
+        self.assertEqual(self.run_public(fail=True)["error"], "http_503")
+        self.cli("enqueue", "--public", "comparison")
+        self.run_public(fail=True)
+        self.cli("retry", 3)
+        saved = self.directory / "unfinished.json"
+        self.cli("checkpoint", "--output", saved)
+        self.assertNotIn("secret raw error", saved.read_text())
+        restored = self.directory / "restored.sqlite"
+        self.cli("restore", saved, db=restored)
+        self.assertEqual(self.cli("status", db=restored), self.cli("status"))
+        self.cli("retry", 2, db=restored)
+        self.assertEqual(self.run_public(fail=True, db=restored)["attempt"], 2)
+        self.assertEqual(self.run_public(db=restored), {
+            "queue_id": 3, "attempt": 2, "outcome": "unchanged", "snapshot": snapshot,
+            "count": 2, "new": 0, "changed": 0, "removed": 0,
+        })
+        self.cli("retry", 2, db=restored)
+        self.assertEqual(self.run_public(fail=True, db=restored)["attempt"], 3)
+        self.assertEqual(self.cli("retry", 2, db=restored, code=1)["error"], "retry_unavailable")
+        self.cli("checkpoint", "--output", saved, db=restored)
+        next_db = self.directory / "next.sqlite"
+        self.cli("restore", saved, db=next_db)
+        self.assertEqual(self.cli("status", db=next_db)["queue"], [[2, "failed", 3], [3, "done", 2]])
+        self.assertEqual(self.cli("retry", 2, db=next_db, code=1)["error"], "retry_unavailable")
+        self.assertEqual(self.cli("enqueue", "--public", "comparison", db=next_db)["queue_id"], 4)
+        before, after = self.directory / "before.md", self.directory / "after.md"
+        self.cli("report", 3, "--output", before, db=restored)
+        self.cli("report", 3, "--output", after, db=next_db)
+        self.assertEqual(before.read_bytes(), after.read_bytes())
+        with closing(sqlite3.connect(restored)) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM snapshots").fetchone(), (1,))
+
+    def test_active_offline_blocks_export_and_unsafe_restore_leaves_database_empty(self):
+        self.cli("enqueue", "--file", self.directory / "private.json")
+        saved = self.directory / "checkpoint.json"
+        saved.write_text("existing output")
+        for status in ("pending", "failed"):
+            with self.subTest(status=status):
+                self.assertEqual(self.cli("checkpoint", "--output", saved, code=1)["error"],
+                                 "active_offline_job")
+                self.assertEqual(saved.read_text(), "existing output")
+            if status == "pending":
+                self.cli("run", code=1)
+
+        fresh = self.directory / "fresh.sqlite"
+        self.cli("enqueue", "--public", "comparison", db=fresh)
+        self.cli("checkpoint", "--output", saved, db=fresh)
+        original = saved.read_text()
+        rejected = self.directory / "rejected.sqlite"
+        for changes in (
+            {"id": 2}, {"id": True}, {"source": kev.URLS["comparison"] + "?secret=1"},
+            {"source": "offline"}, {"path": "/private.json"}, {"errors": ["raw error"]},
+            {"errors": ["http_503"] * 3}, {"status": "failed"},
+        ):
+            with self.subTest(changes=changes):
+                data = json.loads(original)
+                data["jobs"][0].update(changes)
+                saved.write_text(json.dumps(data))
+                self.assertEqual(self.cli("restore", saved, db=rejected, code=1)["error"],
+                                 "invalid_checkpoint")
+                self.assertEqual(self.cli("status", db=rejected), {"queue": [], "history": []})
+        saved.write_text(original)
+        self.cli("restore", saved, db=rejected)
+        self.assertEqual(self.cli("status", db=rejected)["queue"], [[1, "pending", 0]])
+        self.assertEqual(self.cli("restore", saved, db=rejected, code=1)["error"], "database_not_empty")
+
+    def test_committed_public_handoff_matches_legacy_report(self):
+        legacy = ROOT / "checkpoints" / "public.json"
+        acceptance = ROOT / "checkpoints" / "public-unfinished.json"
+        self.cli("restore", legacy)
+        self.assertEqual(self.cli("enqueue", "--public", "comparison")["queue_id"], 3)
+        self.run_public(fail=True)
+        self.assertEqual(self.cli("enqueue", "--public", "comparison")["queue_id"], 4)
+        saved = self.directory / "checkpoint.json"
+        self.cli("checkpoint", "--output", saved)
+        self.assertEqual(saved.read_bytes(), acceptance.read_bytes())
+        fresh = self.directory / "restored.sqlite"
+        self.cli("restore", acceptance, db=fresh)
+        self.assertEqual(self.cli("status", db=fresh), self.cli("status"))
+        report = self.directory / "report.md"
+        self.cli("report", 2, "--output", report, db=fresh)
+        self.assertEqual(report.read_bytes(), (ROOT / "reports" / "public-kev-diff.zh-TW.md").read_bytes())
+        data = json.loads(saved.read_text())
+        self.assertEqual(len(data["snapshots"][data["run"]["snapshot"]]), 1808)
+
     def test_killed_worker_rolls_back_and_restarts(self):
         self.enqueue("baseline")
         baseline = self.cli("run")["snapshot"]

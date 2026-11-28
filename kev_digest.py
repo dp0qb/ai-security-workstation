@@ -35,6 +35,12 @@ RECORD_KEYS = {
     "knownRansomwareCampaignUse",
 }
 RANSOMWARE = {"Known", "Unknown"}
+PUBLIC_ERRORS = {
+    "redirect_denied", "input_too_large", "download_timeout", "incomplete_download",
+    "download_failed", "duplicate_json_key", "invalid_json", "invalid_catalog",
+    "invalid_catalog_count", "invalid_record", "invalid_cve", "invalid_ransomware_status",
+    "invalid_catalog_field", "invalid_cwe", "invalid_date", "conflicting_duplicate_cve",
+}
 
 
 class Invalid(ValueError):
@@ -271,34 +277,66 @@ def successful_run(db, job_id):
 
 def checkpoint(db):
     with transaction(db):
-        if db.execute("SELECT 1 FROM queue WHERE status != 'done'").fetchone():
-            raise Invalid("queue_not_settled")
+        if db.execute(
+            "SELECT 1 FROM queue WHERE status != 'done' AND (source = 'offline' OR path IS NOT NULL)"
+        ).fetchone():
+            raise Invalid("active_offline_job")
+        jobs = []
+        for job_id, source, status, attempts in db.execute(
+            "SELECT id, source, status, attempts FROM queue WHERE status != 'done' ORDER BY id"
+        ):
+            failures = db.execute(
+                "SELECT attempt, source, outcome, error, snapshot, previous, changes "
+                "FROM runs WHERE queue_id = ? ORDER BY attempt", (job_id,)
+            ).fetchall()
+            errors = []
+            for attempt, origin, outcome, error, key, previous, changes in failures:
+                if (attempt != len(errors) + 1 or origin != source or outcome != "failed"
+                        or (key, previous, changes) != (None, None, None)):
+                    raise Invalid("invalid_checkpoint")
+                errors.append(error)
+            if len(errors) != attempts:
+                raise Invalid("invalid_checkpoint")
+            jobs.append({"id": job_id, "source": source, "status": status, "errors": errors})
+
+        cursor = db.execute("SELECT seq FROM sqlite_sequence WHERE name = 'queue'").fetchone()
         head = db.execute("SELECT snapshot FROM current").fetchone()
-        if head is None:
-            raise Invalid("successful_run_missing")
-        cursor = db.execute("SELECT seq FROM sqlite_sequence WHERE name = 'queue'").fetchone()[0]
         latest = db.execute(
             "SELECT queue_id FROM runs WHERE outcome IN ('imported', 'unchanged') ORDER BY rowid DESC LIMIT 1"
-        ).fetchone()[0]
-        run = successful_run(db, latest)
-        return {
-            "version": 1, "queue_cursor": cursor, "run": run,
-            "snapshots": {key: snapshot(db, key) for key in sorted({run["snapshot"], run["previous"]} - {None})},
+        ).fetchone()
+        run = successful_run(db, latest[0]) if latest else None
+        if head != ((run["snapshot"],) if run else None):
+            raise Invalid("invalid_checkpoint")
+        keys = {run["snapshot"], run["previous"]} - {None} if run else set()
+        data = {
+            "version": 2, "queue_cursor": cursor[0] if cursor else 0, "run": run,
+            "snapshots": {key: snapshot(db, key) for key in keys}, "jobs": jobs,
         }
+        validate_checkpoint(data)
+        return data
 
 
 def validate_checkpoint(data):
     try:
-        run = data["run"]
+        version = data["version"]
+        keys = {"version", "queue_cursor", "run", "snapshots"}
+        if type(version) is not int or version not in (1, 2) or set(data) != (
+            keys | {"jobs"} if version == 2 else keys
+        ):
+            raise Invalid("invalid_checkpoint")
         cursor = data["queue_cursor"]
+        if type(cursor) is not int or not 0 <= cursor < 2**63 - 1:
+            raise Invalid("invalid_checkpoint")
+        run = data["run"]
+        if version == 2:
+            validate_jobs(data["jobs"], cursor, run["queue_id"] if run is not None else None)
+            if run is None and data["snapshots"] == {}:
+                return
         key, previous = run["snapshot"], run["previous"]
         snapshots = data["snapshots"]
         attempt = run["attempt"]
         if (
-            set(data) != {"version", "queue_cursor", "run", "snapshots"}
-            or type(data["version"]) is not int or data["version"] != 1
-            or type(cursor) is not int or not 0 < cursor < 2**63 - 1
-            or type(run["queue_id"]) is not int or not 0 < run["queue_id"] <= cursor
+            type(run["queue_id"]) is not int or not 0 < run["queue_id"] <= cursor
             or type(attempt) is not int or not 1 <= attempt <= MAX_ATTEMPTS
             or run["source"] not in SOURCES
             or not HASH.fullmatch(key)
@@ -309,7 +347,7 @@ def validate_checkpoint(data):
         ):
             raise Invalid("invalid_checkpoint")
         for identifier, entries in snapshots.items():
-            if not isinstance(entries, dict) or not 0 < len(entries) <= MAX_ROWS or digest(entries) != identifier:
+            if not isinstance(entries, dict) or not 0 < len(entries) <= MAX_ROWS:
                 raise Invalid("invalid_checkpoint")
             for cve, row in entries.items():
                 if (not CVE.fullmatch(cve) or not isinstance(row, dict) or set(row) != {"added", "due", "ransomware", "details_sha256"}
@@ -317,27 +355,65 @@ def validate_checkpoint(data):
                     raise Invalid("invalid_checkpoint")
                 valid_date(row["added"])
                 valid_date(row["due"])
+            if digest(entries) != identifier:
+                raise Invalid("invalid_checkpoint")
         if run["changes"] != compare(snapshots.get(previous, {}), snapshots[key]):
             raise Invalid("invalid_checkpoint")
-    except (TypeError, KeyError, AttributeError):
+    except (TypeError, KeyError, AttributeError, Invalid):
         raise Invalid("invalid_checkpoint") from None
+
+
+def validate_jobs(jobs, cursor, successful_id):
+    if not isinstance(jobs, list):
+        raise Invalid("invalid_checkpoint")
+    seen = {successful_id}
+    for job in jobs:
+        job_id = job["id"]
+        errors = job["errors"]
+        status = job["status"]
+        if (
+            set(job) != {"id", "source", "status", "errors"}
+            or type(job_id) is not int or not 0 < job_id <= cursor or job_id in seen
+            or job["source"] not in URLS.values()
+            or status not in ("pending", "failed")
+            or not isinstance(errors, list)
+            or len(errors) > MAX_ATTEMPTS
+            or (status == "failed" and not errors)
+            or (status == "pending" and len(errors) == MAX_ATTEMPTS)
+            or any(not isinstance(error, str) or (
+                error not in PUBLIC_ERRORS and not re.fullmatch(r"http_[1-5][0-9]{2}", error)
+            ) for error in errors)
+        ):
+            raise Invalid("invalid_checkpoint")
+        seen.add(job_id)
 
 
 def restore(db, data):
     validate_checkpoint(data)
     run = data["run"]
     with transaction(db):
-        if db.execute("SELECT 1 FROM queue").fetchone():
-            raise Invalid("database_not_empty")
+        for table in ("queue", "runs", "snapshots", "current", "sqlite_sequence"):
+            if db.execute(f"SELECT 1 FROM {table} LIMIT 1").fetchone():
+                raise Invalid("database_not_empty")
         for key, entries in data["snapshots"].items():
             db.execute("INSERT INTO snapshots VALUES (?, ?)", (key, canonical(entries)))
-        db.execute("INSERT INTO current VALUES (1, ?)", (run["snapshot"],))
-        db.execute("INSERT INTO queue VALUES (?, ?, NULL, 'done', ?)",
-                   (run["queue_id"], run["source"], run["attempt"]))
-        db.execute("UPDATE sqlite_sequence SET seq = ? WHERE name = 'queue'", (data["queue_cursor"],))
-        db.execute("INSERT INTO runs VALUES (?, ?, ?, ?, NULL, ?, ?, ?)",
-                   (run["queue_id"], run["attempt"], run["source"], run["outcome"],
-                    run["snapshot"], run["previous"], canonical(run["changes"])))
+        if run is not None:
+            db.execute("INSERT INTO current VALUES (1, ?)", (run["snapshot"],))
+            db.execute("INSERT INTO queue VALUES (?, ?, NULL, 'done', ?)",
+                       (run["queue_id"], run["source"], run["attempt"]))
+            db.execute("INSERT INTO runs VALUES (?, ?, ?, ?, NULL, ?, ?, ?)",
+                       (run["queue_id"], run["attempt"], run["source"], run["outcome"],
+                        run["snapshot"], run["previous"], canonical(run["changes"])))
+        for job in data.get("jobs", []):
+            job_id, source, errors = job["id"], job["source"], job["errors"]
+            db.execute("INSERT INTO queue VALUES (?, ?, NULL, ?, ?)",
+                       (job_id, source, job["status"], len(errors)))
+            db.executemany("INSERT INTO runs VALUES (?, ?, ?, 'failed', ?, NULL, NULL, NULL)",
+                           ((job_id, attempt, source, error) for attempt, error in enumerate(errors, 1)))
+        # Explicit job inserts may already have created the sequence row.
+        db.execute("DELETE FROM sqlite_sequence WHERE name = 'queue'")
+        if data["queue_cursor"]:
+            db.execute("INSERT INTO sqlite_sequence VALUES ('queue', ?)", (data["queue_cursor"],))
 
 
 def report(db, job_id):
@@ -437,6 +513,8 @@ def main():
                     raise Invalid("output_is_database")
                 content = (report(db, args.job) if args.command == "report"
                            else canonical(checkpoint(db)) + "\n")
+                if args.command == "checkpoint" and len(content) > LIMIT:
+                    raise Invalid("checkpoint_too_large")
                 write_output(args.output, content)
                 result = {"outcome": "written"}
             else:
