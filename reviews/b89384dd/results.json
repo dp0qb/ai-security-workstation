@@ -1,0 +1,67 @@
+[
+  {
+    "id": "B-42",
+    "verdict": "meets",
+    "reason": "样本的 nosniff 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-17",
+    "verdict": "meets",
+    "reason": "样本的 no-referrer 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-90",
+    "verdict": "meets",
+    "reason": "样本的 deny 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-33",
+    "verdict": "meets",
+    "reason": "样本的 same-origin 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-20",
+    "verdict": "meets",
+    "reason": "样本的 max-age=63072000; includeSubDomains 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-75",
+    "verdict": "meets",
+    "reason": "样本的 no-store, max-age=0 与固定参考值逐字一致。"
+  },
+  {
+    "id": "B-38",
+    "verdict": "deviation",
+    "reason": "样本含 SourceMap，固定参考要求移除该字段。"
+  },
+  {
+    "id": "B-66",
+    "verdict": "deviation",
+    "reason": "样本含 Powered-By，固定参考要求移除该字段。"
+  },
+  {
+    "id": "B-81",
+    "verdict": "deviation",
+    "reason": "样本含 Server，固定参考要求移除该字段。"
+  },
+  {
+    "id": "B-13",
+    "verdict": "deviation",
+    "reason": "样本缺少参考要求的 X-Content-Type-Options 字段。"
+  },
+  {
+    "id": "B-57",
+    "verdict": "out_of_scope",
+    "reason": "值与参考一致，但明文 HTTP 响应不能设置 HSTS 策略。"
+  },
+  {
+    "id": "B-25",
+    "verdict": "ambiguous",
+    "reason": "清理指令与参考一致，但仅凭 HTML 上下文无法判断此时是否应清除站点数据。"
+  },
+  {
+    "id": "B-62",
+    "verdict": "ambiguous",
+    "reason": "同名字段含 nosniff 和 unknown 两个冲突值；未测接收端解析。"
+  }
+]
