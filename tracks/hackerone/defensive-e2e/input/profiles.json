@@ -1,0 +1,12 @@
+{
+  "orchard": {
+    "collection": "synthetic editorial catalog",
+    "cache_policy": "private, max-age=60",
+    "mime_guard": "nosniff"
+  },
+  "harbor": {
+    "collection": "synthetic delivery catalog",
+    "cache_policy": "public, max-age=60",
+    "mime_guard": "nosniff"
+  }
+}

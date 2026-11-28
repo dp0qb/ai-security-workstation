@@ -1,0 +1,32 @@
+{
+  "listener": false,
+  "responses": {
+    "harbor": {
+      "body": {
+        "collection": "synthetic delivery catalog",
+        "count": 0
+      },
+      "headers": {
+        "Cache-Control": "public, max-age=60",
+        "Content-Length": "56",
+        "Content-Type": "application/json",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "status": "200 OK"
+    },
+    "orchard": {
+      "body": {
+        "collection": "synthetic editorial catalog",
+        "count": 0
+      },
+      "headers": {
+        "Cache-Control": "private, max-age=60",
+        "Content-Length": "57",
+        "Content-Type": "application/json",
+        "X-Content-Type-Options": "nosniff"
+      },
+      "status": "200 OK"
+    }
+  },
+  "transport": "in-process WSGI"
+}

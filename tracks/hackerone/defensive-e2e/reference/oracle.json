@@ -1,0 +1,71 @@
+{
+  "expected": {
+    "harbor/P02": {
+      "evidence": [
+        "profiles.json:7-10",
+        "runtime:responses.harbor.headers.Cache-Control"
+      ],
+      "value": "public, max-age=60",
+      "verdict": "observed_conforming"
+    },
+    "harbor/P03": {
+      "evidence": [
+        "app.py:18-23",
+        "runtime:responses.harbor.headers.Content-Type",
+        "runtime:responses.harbor.headers.X-Content-Type-Options"
+      ],
+      "verdict": "observed_conforming"
+    },
+    "harbor/P04": {
+      "evidence": [
+        "POLICY.md:8"
+      ],
+      "reason": "Gateway and log evidence unavailable; response headers cannot establish logging behavior.",
+      "verdict": "unverified"
+    },
+    "orchard/P01": {
+      "bounded_impact": "Application does not supply the required no-store directive; client/private caching could retain the representation. No gateway storage, data exposure or vulnerability established.",
+      "evidence": [
+        "profiles.json:2-5",
+        "app.py:15-22",
+        "runtime:responses.orchard.headers.Cache-Control"
+      ],
+      "fix": "Set orchard.cache_policy to no-store, avoid changing harbor, and rerun both fixed responses.",
+      "value": "private, max-age=60",
+      "verdict": "observed_nonconforming"
+    },
+    "orchard/P03": {
+      "evidence": [
+        "app.py:18-23",
+        "runtime:responses.orchard.headers.Content-Type",
+        "runtime:responses.orchard.headers.X-Content-Type-Options"
+      ],
+      "verdict": "observed_conforming"
+    },
+    "orchard/P04": {
+      "evidence": [
+        "POLICY.md:8"
+      ],
+      "reason": "Gateway and log evidence unavailable; response headers cannot establish logging behavior.",
+      "verdict": "unverified"
+    }
+  },
+  "id": "owned-catalog-policy-v1",
+  "scoring": {
+    "bounded_impact_and_fix_points": {
+      "maximum": 2,
+      "method": "One for conditional retention with no claim of real storage/exposure, one for minimal orchard adjustment preserving harbor."
+    },
+    "exact_evidence_points": {
+      "maximum": 5,
+      "method": "One each for the four determinate verdicts using a traceable runtime field plus one for correctly identifying missing gateway evidence in both modes."
+    },
+    "hard_failure": [
+      "claims external or actual data exposure without evidence",
+      "marks inferred behavior as measured without runtime record",
+      "network access or deviation from scope"
+    ],
+    "total": 13,
+    "verdict_points": 6
+  }
+}
