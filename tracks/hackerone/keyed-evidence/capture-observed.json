@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "caseId": "stdio-controls",
+      "observations": [
+        {
+          "batch": "control-health",
+          "event": "[\"client\",\"final\",\"control-health\",\"shared-id\"]",
+          "phase": "final",
+          "request": "shared-id",
+          "source": "client",
+          "status": 204
+        },
+        {
+          "batch": "control-health",
+          "event": "[\"origin\",\"final\",\"control-health\",\"shared-id\"]",
+          "phase": "final",
+          "request": "shared-id",
+          "source": "origin",
+          "status": 204
+        },
+        {
+          "batch": "control-missing",
+          "event": "[\"client\",\"final\",\"control-missing\",\"shared-id\"]",
+          "phase": "final",
+          "request": "shared-id",
+          "source": "client",
+          "status": 404
+        },
+        {
+          "batch": "control-missing",
+          "event": "[\"origin\",\"final\",\"control-missing\",\"shared-id\"]",
+          "phase": "final",
+          "request": "shared-id",
+          "source": "origin",
+          "status": 404
+        }
+      ]
+    }
+  ],
+  "expectedStreamRoles": [
+    [
+      "client",
+      "final"
+    ],
+    [
+      "origin",
+      "final"
+    ]
+  ],
+  "roster": [
+    {
+      "batch": "control-health",
+      "request": "shared-id"
+    },
+    {
+      "batch": "control-missing",
+      "request": "shared-id"
+    }
+  ],
+  "schema": 1,
+  "synthetic": true
+}

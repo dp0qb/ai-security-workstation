@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "caseId": "stdio-controls",
+      "missingRequestIdentities": [],
+      "overallClean": true,
+      "quarantined": [],
+      "requests": [
+        {
+          "conflicts": [],
+          "evidence": [
+            {
+              "event": "[\"client\",\"final\",\"control-health\",\"shared-id\"]",
+              "phase": "final",
+              "replayCount": 0,
+              "source": "client",
+              "status": 204
+            },
+            {
+              "event": "[\"origin\",\"final\",\"control-health\",\"shared-id\"]",
+              "phase": "final",
+              "replayCount": 0,
+              "source": "origin",
+              "status": 204
+            }
+          ],
+          "identity": {
+            "batch": "control-health",
+            "request": "shared-id"
+          },
+          "label": "clean",
+          "missingStreamRoles": [],
+          "reasons": [
+            "statuses_agree"
+          ]
+        },
+        {
+          "conflicts": [],
+          "evidence": [
+            {
+              "event": "[\"client\",\"final\",\"control-missing\",\"shared-id\"]",
+              "phase": "final",
+              "replayCount": 0,
+              "source": "client",
+              "status": 404
+            },
+            {
+              "event": "[\"origin\",\"final\",\"control-missing\",\"shared-id\"]",
+              "phase": "final",
+              "replayCount": 0,
+              "source": "origin",
+              "status": 404
+            }
+          ],
+          "identity": {
+            "batch": "control-missing",
+            "request": "shared-id"
+          },
+          "label": "clean",
+          "missingStreamRoles": [],
+          "reasons": [
+            "statuses_agree"
+          ]
+        }
+      ],
+      "unexpectedRequestIdentities": []
+    }
+  ],
+  "schema": 1
+}
