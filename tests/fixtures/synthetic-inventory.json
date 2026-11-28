@@ -1,0 +1,6 @@
+[
+  {"asset": "DEMO-郵件閘道", "vendor": "Fortinet", "product": "FortiMail"},
+  {"asset": "DEMO-內部資料庫", "vendor": "Microsoft", "product": "SQL Server"},
+  {"asset": "DEMO-虛擬化主機", "vendor": "VMware", "product": "ESXi"},
+  {"asset": "DEMO-工單系統", "vendor": "Example Fixture", "product": "Synthetic Ticketing"}
+]
