@@ -1,0 +1,24 @@
+{
+  "audit_matches": true,
+  "curl": "8.14.1",
+  "isolated_child": {
+    "network_namespace_distinct": true,
+    "non_loopback_routes": 0,
+    "parent_loopback": "ENETUNREACH",
+    "pid_one": true
+  },
+  "private_directory_removed": true,
+  "served": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/config",
+      "status": 200
+    }
+  ],
+  "teardown_refused": true,
+  "transport": "curl HTTP to parent-owned loopback adapter to isolated socketless app",
+  "wall_seconds": 0.167039
+}
