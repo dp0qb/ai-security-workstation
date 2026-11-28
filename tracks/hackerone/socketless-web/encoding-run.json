@@ -1,0 +1,21 @@
+{
+  "elapsed_s": 0.150065,
+  "evidence_claim": {
+    "key": "asvs-5.0.0-1.2.1-inventory-html-text",
+    "kind": "runtime_observation",
+    "sha256": "b726029984370222d7dda1714d4ae7a23711bf4cb19aa4146f26bcb4cd4b9d4d"
+  },
+  "gate_assertions_passed": 9,
+  "gate_cases": {
+    "ast_only": "withheld:ast",
+    "config_only": "withheld:config",
+    "correct": "measured:owned-html-text-only",
+    "incomplete_checks": "withheld:incomplete-checks",
+    "malformed_environment": "withheld:incomplete-checks",
+    "missing": "withheld:missing-artifact",
+    "simulation": "withheld:simulated",
+    "wrong_key": "withheld:key-mismatch",
+    "wrong_sha": "withheld:hash-mismatch"
+  },
+  "runtime_exit": 0
+}
