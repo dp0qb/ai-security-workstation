@@ -1,0 +1,40 @@
+BOUNDARY {"interface": ["lo"], "routes_out": 0, "effective_caps": 0, "ordinary_uid": true, "socket_selftest_denied": true}
+..OBSERVED_CHECKOUT {"after": {"allocated": 1, "basket": "Submitted", "currency": "GBP", "item_total": "12.00", "line_quantity": 1, "order_lines": 1, "orders": 1, "payment_sources": 0, "physical": 10, "shipping": "0.00", "surcharge": "22.00", "thank_you_status": 200, "total": "34.00"}, "before": {"allocated": 0, "basket": "Open", "line_quantity": 1, "order_lines": 0, "orders": 0, "payment_sources": 0}}
+.
+=============================== warnings summary ===============================
+../vendor/webob/compat.py:5
+  <vendor>/webob/compat.py:5: DeprecationWarning: 'cgi' is deprecated and slated for removal in Python 3.13
+    from cgi import parse_header
+
+tests/functional/checkout/test_customer_checkout.py::TestPaymentDetailsPreviewView::test_allows_order_to_be_placed
+tests/functional/checkout/test_customer_checkout.py::TestPaymentDetailsPreviewView::test_allows_order_to_be_placed
+tests/functional/checkout/test_guest_checkout.py::TestPaymentDetailsPreviewView::test_placing_order_saves_guest_email_with_order
+tests/functional/checkout/test_guest_checkout.py::TestPaymentDetailsPreviewView::test_placing_order_saves_guest_email_with_order
+tests/functional/checkout/test_owned_checkout.py::TestOwnedCheckout::test_native_customer_checkout_sql_rows
+  <vendor>/factory/django.py:182: DeprecationWarning: PartnerFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the PartnerFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/checkout/test_customer_checkout.py::TestPaymentDetailsPreviewView::test_allows_order_to_be_placed
+tests/functional/checkout/test_guest_checkout.py::TestPaymentDetailsPreviewView::test_placing_order_saves_guest_email_with_order
+tests/functional/checkout/test_owned_checkout.py::TestOwnedCheckout::test_native_customer_checkout_sql_rows
+  <source>/src/oscar/apps/catalogue/abstract_models.py:260: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    self.get_descendants_and_self().update(
+
+tests/functional/checkout/test_customer_checkout.py::TestPaymentDetailsPreviewView::test_allows_order_to_be_placed
+tests/functional/checkout/test_guest_checkout.py::TestPaymentDetailsPreviewView::test_placing_order_saves_guest_email_with_order
+tests/functional/checkout/test_owned_checkout.py::TestOwnedCheckout::test_native_customer_checkout_sql_rows
+  <vendor>/factory/django.py:182: DeprecationWarning: ProductFactory._after_postgeneration will stop saving the instance after postgeneration hooks in the next major release.
+  If the save call is extraneous, set skip_postgeneration_save=True in the ProductFactory.Meta.
+  To keep saving the instance, move the save call to your postgeneration hooks or override _after_postgeneration.
+    warnings.warn(
+
+tests/functional/checkout/test_customer_checkout.py::TestPaymentDetailsPreviewView::test_allows_order_to_be_placed
+tests/functional/checkout/test_guest_checkout.py::TestPaymentDetailsPreviewView::test_placing_order_saves_guest_email_with_order
+tests/functional/checkout/test_owned_checkout.py::TestOwnedCheckout::test_native_customer_checkout_sql_rows
+  <vendor>/django/template/library.py:321: RemovedInTreebeard8Warning: Using Category.get_tree() is deprecated. Use Category.objects.get_tree() instead.
+    output = self.func(*resolved_args, **resolved_kwargs)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+3 passed, 15 warnings in 12.51s

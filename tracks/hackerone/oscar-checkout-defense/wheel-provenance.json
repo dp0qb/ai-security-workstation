@@ -1,0 +1,248 @@
+[
+  {
+    "name": "Whoosh-2.7.4-py2.py3-none-any.whl",
+    "sha256": "aa39c3c3426e3fd107dcb4bde64ca1e276a65a889d9085a6e4b54ba82420a852",
+    "size": 468790,
+    "url": "https://files.pythonhosted.org/packages/ba/19/24d0f1f454a2c1eb689ca28d2f178db81e5024f42d82729a4ff6771155cf/Whoosh-2.7.4-py2.py3-none-any.whl"
+  },
+  {
+    "name": "asgiref-3.13.0-py3-none-any.whl",
+    "sha256": "f9596a2434512686473d50f96ff6207fbba49ae1a785dfac614df4aeb085674d",
+    "size": 27593,
+    "url": "https://files.pythonhosted.org/packages/2e/b0/ec211e1f7966247cb6469158d856bac9aa4c2fe13621bd6a352e4f850453/asgiref-3.13.0-py3-none-any.whl"
+  },
+  {
+    "name": "babel-2.19.0-py3-none-any.whl",
+    "sha256": "6d49734aed1d595b2c065d012174df8c83964692f26fc461702281634dd7555b",
+    "size": 10983582,
+    "url": "https://files.pythonhosted.org/packages/71/3b/ddf4b07be846bfa361683729b5948c9c61a87fbdf09e69540d8e586bb7c5/babel-2.19.0-py3-none-any.whl"
+  },
+  {
+    "name": "beautifulsoup4-4.15.0-py3-none-any.whl",
+    "sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+    "size": 109924,
+    "url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl"
+  },
+  {
+    "name": "django-5.2.8-py3-none-any.whl",
+    "sha256": "37e687f7bd73ddf043e2b6b97cfe02fcbb11f2dbb3adccc6a2b18c6daa054d7f",
+    "size": 8289692,
+    "url": "https://files.pythonhosted.org/packages/5e/3d/a035a4ee9b1d4d4beee2ae6e8e12fe6dee5514b21f62504e22efcbd9fb46/django-5.2.8-py3-none-any.whl"
+  },
+  {
+    "name": "django_environ-0.14.0-py3-none-any.whl",
+    "sha256": "8dbe8a57f0a540ab8abd6f54f230de5e99e3a2c9d797cb9caecb037bca3d47d8",
+    "size": 20934,
+    "url": "https://files.pythonhosted.org/packages/1a/fe/67b423fc30f16d10259e901320fbc121746bf168aaaad9043e6ebb0110c1/django_environ-0.14.0-py3-none-any.whl"
+  },
+  {
+    "name": "django_extra_views-0.16.0-py2.py3-none-any.whl",
+    "sha256": "af990d1779813b728231e94bcc703614fef60015c4c31d53185c5f4f898a37be",
+    "size": 15344,
+    "url": "https://files.pythonhosted.org/packages/10/6a/511cf7ad5ac8d0890eb7ec374668759e9fbb263af98abb516fdc14be2633/django_extra_views-0.16.0-py2.py3-none-any.whl"
+  },
+  {
+    "name": "django_haystack-3.2.dev0-py3-none-any.whl",
+    "sha256": "14e6a83c540daac96cbaf639744d9782d561b483665f9cfb5f2c8b8f5fddaf29",
+    "size": 141705,
+    "url": "https://files.pythonhosted.org/packages/c4/94/4b61a09d9590c70190f15319b13e86d5cb565fc93c2aecce84a961cba839/django_haystack-3.2.dev0-py3-none-any.whl"
+  },
+  {
+    "name": "django_oscar-4.2.1-py3-none-any.whl",
+    "sha256": "adbb95ea0130859c204cc6fb221052d6d437ecbaa90800e8418a809f72645e9c",
+    "size": 8984805,
+    "url": "https://files.pythonhosted.org/packages/2d/03/ba3a8079226f146ac522599f72d01cbddb1bb87b84026dc5da04d2d22ce8/django_oscar-4.2.1-py3-none-any.whl"
+  },
+  {
+    "name": "django_phonenumber_field-8.5.0-py3-none-any.whl",
+    "sha256": "a6dd71250f7fd0724aad995df01bdb4ac457a65622f120d0d623792fe8283798",
+    "size": 69514,
+    "url": "https://files.pythonhosted.org/packages/77/14/4e33f4055afbf517ac3223371334f6f3226beecc92b781131a6eb6eeda1c/django_phonenumber_field-8.5.0-py3-none-any.whl"
+  },
+  {
+    "name": "django_tables2-2.7.0-py2.py3-none-any.whl",
+    "sha256": "99e06d966ca8ac69fd74092eb45c79a280dd5ca0ccb81395d96261f62128e1af",
+    "size": 95226,
+    "url": "https://files.pythonhosted.org/packages/54/96/6c722b5f148212351c38b56dc97d76b3c3efe16211fbc09542155b576a8d/django_tables2-2.7.0-py2.py3-none-any.whl"
+  },
+  {
+    "name": "django_treebeard-7.0.3-py3-none-any.whl",
+    "sha256": "7f1ddcad9cc4ee214c708d9496d574d9d92c155e59c1f335807ef5b0a83aad55",
+    "size": 81571,
+    "url": "https://files.pythonhosted.org/packages/ea/8f/8f1e02f1da570cd4fb11dbec986b55ef5a9f0310bbe6240296d8766e045d/django_treebeard-7.0.3-py3-none-any.whl"
+  },
+  {
+    "name": "django_webtest-1.9.15-py3-none-any.whl",
+    "sha256": "28bfc40def80db9d72ff75aa3ee9b77044f5d0f23d063707671cd67139f86f31",
+    "size": 16817,
+    "url": "https://files.pythonhosted.org/packages/24/91/ef9223a3195f8ffe8d8ffd46dc205beba469026ab87c136d057998b3ae1f/django_webtest-1.9.15-py3-none-any.whl"
+  },
+  {
+    "name": "django_widget_tweaks-1.6.0-py3-none-any.whl",
+    "sha256": "4c53824ae0b44f89c0a0011eada8d656647384c0dd34ba96663e47b4bd6dadbd",
+    "size": 9658,
+    "url": "https://files.pythonhosted.org/packages/7d/3b/99133c3f6b3d18559dd450c5053616737502199a8c0bffeaae6ce8d93c6d/django_widget_tweaks-1.6.0-py3-none-any.whl"
+  },
+  {
+    "name": "easy_thumbnails-2.10.1-py3-none-any.whl",
+    "sha256": "24462d63dd31543ef1585538b2bfefe0db96d3409bb431c70b81548fb2cfc5be",
+    "size": 79695,
+    "url": "https://files.pythonhosted.org/packages/b0/90/be137d0592501ec08d4a00c8430121e95dfe6c8114a1d4436b5cdd6b9803/easy_thumbnails-2.10.1-py3-none-any.whl"
+  },
+  {
+    "name": "factory_boy-3.3.3-py2.py3-none-any.whl",
+    "sha256": "1c39e3289f7e667c4285433f305f8d506efc2fe9c73aaea4151ebd5cdea394fc",
+    "size": 37036,
+    "url": "https://files.pythonhosted.org/packages/27/8d/2bc5f5546ff2ccb3f7de06742853483ab75bf74f36a92254702f8baecc79/factory_boy-3.3.3-py2.py3-none-any.whl"
+  },
+  {
+    "name": "faker-40.63.0-py3-none-any.whl",
+    "sha256": "36627c20b575b4138f54b6c21f8703e9ab122fd487aca11319beec2aa6ca7232",
+    "size": 2074417,
+    "url": "https://files.pythonhosted.org/packages/76/54/f1a9cf45b52014d221d8ef4b29f13df8e11fbd8dba854a075ac3f3b16dcf/faker-40.63.0-py3-none-any.whl"
+  },
+  {
+    "name": "freezegun-1.5.5-py3-none-any.whl",
+    "sha256": "cd557f4a75cf074e84bc374249b9dd491eaeacd61376b9eb3c423282211619d2",
+    "size": 19266,
+    "url": "https://files.pythonhosted.org/packages/5e/2e/b41d8a1a917d6581fc27a35d05561037b048e47df50f27f8ac9c7e27a710/freezegun-1.5.5-py3-none-any.whl"
+  },
+  {
+    "name": "iniconfig-2.3.1-py3-none-any.whl",
+    "sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "size": 7552,
+    "url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl"
+  },
+  {
+    "name": "packaging-26.4-py3-none-any.whl",
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "size": 140049,
+    "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl"
+  },
+  {
+    "name": "phonenumbers-9.0.44-py2.py3-none-any.whl",
+    "sha256": "8fddbbf98e6b7c4be02f96c132df6b9b1ff6a6976e6a338155bc79c04e5a509e",
+    "size": 2596212,
+    "url": "https://files.pythonhosted.org/packages/d2/90/84558cf9f1be59a04f3e76788d65e2c68c980ac0895ec9438fae2ebf2c6c/phonenumbers-9.0.44-py2.py3-none-any.whl"
+  },
+  {
+    "name": "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+    "size": 7144542,
+    "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl"
+  },
+  {
+    "name": "pluggy-1.7.0-py3-none-any.whl",
+    "sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "size": 27082,
+    "url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl"
+  },
+  {
+    "name": "purl-1.6-py2.py3-none-any.whl",
+    "sha256": "41be5f8eff8688d0046edf47f5307aee00272bcbb2678e93808939c94773d4d1",
+    "size": 10405,
+    "url": "https://files.pythonhosted.org/packages/53/8b/88c5b02c8985d43cb0e0bee0a8d2a5bf1e1b787145c76a47bcbd55511d8f/purl-1.6-py2.py3-none-any.whl"
+  },
+  {
+    "name": "pycountry-26.2.16-py3-none-any.whl",
+    "sha256": "115c4baf7cceaa30f59a4694d79483c9167dbce7a9de4d3d571c5f3ea77c305a",
+    "size": 8044600,
+    "url": "https://files.pythonhosted.org/packages/9c/42/7703bd45b62fecd44cd7d3495423097e2f7d28bc2e99e7c1af68892ab157/pycountry-26.2.16-py3-none-any.whl"
+  },
+  {
+    "name": "pygments-2.21.0-py3-none-any.whl",
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "size": 1250147,
+    "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl"
+  },
+  {
+    "name": "pytest-9.2.0-py3-none-any.whl",
+    "sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+    "size": 411776,
+    "url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl"
+  },
+  {
+    "name": "pytest_django-4.14.0-py3-none-any.whl",
+    "sha256": "c533b08d89cc675efcd5398eea270b34547e35f9a3608e2c9748dd88428ea187",
+    "size": 27067,
+    "url": "https://files.pythonhosted.org/packages/9c/03/850bffad2b581c440ca51c039d74504d5a422c94bda0bdb8a8ba5068d48b/pytest_django-4.14.0-py3-none-any.whl"
+  },
+  {
+    "name": "python_dateutil-4.0.0-py3-none-any.whl",
+    "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+    "size": 92853,
+    "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl"
+  },
+  {
+    "name": "pytz-2026.6-py2.py3-none-any.whl",
+    "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+    "size": 506321,
+    "url": "https://files.pythonhosted.org/packages/b6/25/564f3fc5b70c1398d706c51f2b1470d0ea0b1b2f96fee67877b6f5bdf3b6/pytz-2026.6-py2.py3-none-any.whl"
+  },
+  {
+    "name": "setuptools-80.9.0-py3-none-any.whl",
+    "sha256": "062d34222ad13e0cc312a4c02d73f059e86a4acbfbdea8f8f76b28c99f306922",
+    "size": 1201486,
+    "url": "https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl"
+  },
+  {
+    "name": "six-1.17.0-py2.py3-none-any.whl",
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274",
+    "size": 11050,
+    "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl"
+  },
+  {
+    "name": "sorl_thumbnail-13.5.0-py3-none-any.whl",
+    "sha256": "e8965d2f64bd1ee363951641b0fa2b0dd3535de380561171f8fe03c9ccc24b6a",
+    "size": 47472,
+    "url": "https://files.pythonhosted.org/packages/cc/75/d519cd33ea7aa3bcc70d8cee8f3a9b1ade280d9366de2efa679b94ffd220/sorl_thumbnail-13.5.0-py3-none-any.whl"
+  },
+  {
+    "name": "soupsieve-4.1.3-py3-none-any.whl",
+    "sha256": "7a390d1a57d1ab7bb228531e9b8a750a5ebf87db774e0ef6faeeac057d22a5bf",
+    "size": 59792,
+    "url": "https://files.pythonhosted.org/packages/f6/f7/be207468cac6ad79389f36cf1fce4f2836960df91659979ec486c727bb2e/soupsieve-4.1.3-py3-none-any.whl"
+  },
+  {
+    "name": "sqlparse-0.6.1-py3-none-any.whl",
+    "sha256": "3be5a72d04c873d690d7c6dedd33d6fae2ef82759881ceec02fc2efd0cba564f",
+    "size": 51200,
+    "url": "https://files.pythonhosted.org/packages/df/ff/2fee788e82e75be8f210c65c5d103bf44c880e3769c884652a4cd911b8ba/sqlparse-0.6.1-py3-none-any.whl"
+  },
+  {
+    "name": "typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "size": 45571,
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl"
+  },
+  {
+    "name": "tzdata-2026.6-py2.py3-none-any.whl",
+    "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+    "size": 348210,
+    "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl"
+  },
+  {
+    "name": "waitress-3.0.2-py3-none-any.whl",
+    "sha256": "c56d67fd6e87c2ee598b76abdd4e96cfad1f24cacdea5078d382b1f9d7b5ed2e",
+    "size": 56232,
+    "url": "https://files.pythonhosted.org/packages/8d/57/a27182528c90ef38d82b636a11f606b0cbb0e17588ed205435f8affe3368/waitress-3.0.2-py3-none-any.whl"
+  },
+  {
+    "name": "webob-1.8.11-py2.py3-none-any.whl",
+    "sha256": "4addd1d38d6a7fbe0eda22d45f25a40d74c8b290f3a99c0ac3d4023cf21f2da2",
+    "size": 118319,
+    "url": "https://files.pythonhosted.org/packages/c1/71/370a65bc7726a1cbf478445c898c7affe907aa42e2e9e5bb38319db74115/webob-1.8.11-py2.py3-none-any.whl"
+  },
+  {
+    "name": "webtest-3.0.7-py3-none-any.whl",
+    "sha256": "2f51a0844f3a8beaef89bc23d225fe05ad816f7e429ffcc655a13013a799ac6c",
+    "size": 32393,
+    "url": "https://files.pythonhosted.org/packages/73/74/cb337bb1758254589b6fdc0aeeb91fa987ac1e6877a79b75edbd214fc0a9/webtest-3.0.7-py3-none-any.whl"
+  },
+  {
+    "name": "whitenoise-6.12.0-py3-none-any.whl",
+    "sha256": "fc5e8c572e33ebf24795b47b6a7da8da3c00cff2349f5b04c02f28d0cc5a3cc2",
+    "size": 20302,
+    "url": "https://files.pythonhosted.org/packages/db/eb/d5583a11486211f3ebd4b385545ae787f32363d453c19fffd81106c9c138/whitenoise-6.12.0-py3-none-any.whl"
+  }
+]

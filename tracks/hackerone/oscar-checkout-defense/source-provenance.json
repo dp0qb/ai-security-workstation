@@ -1,0 +1,22 @@
+{
+  "approved_commit": "d0a70850abf8e4229d4971aa7e8f4643326ec9f3",
+  "sha256_official_tests_and_surcharge_fixture": {
+    "tests/_site/apps/checkout/applicator.py": "c1f0d45fa5dce9ec71664bf1d1a5c502d12af31a911d46fe85ef88de1b742a30",
+    "tests/functional/checkout/__init__.py": "6e72d5f0cadbd2d13bed233a5202a2cb2ede23a74dc70ddd303949826eba33e3",
+    "tests/functional/checkout/test_customer_checkout.py": "a23f1d882ccd6075d4f1f898412053880162e003765896815e864d27d99e81bd",
+    "tests/functional/checkout/test_guest_checkout.py": "6420e99d80ccd7e12bbcb4383f52c94398bd3b27ecdac7bfb88388738482aae8"
+  },
+  "sha256_source_matches_pypi_wheel": {
+    "apps/basket/abstract_models.py": "16fa0a729acb38bed65fbc6080b4c3c8f8da17508bec4b29a6c827e3641b5f8a",
+    "apps/basket/middleware.py": "b4bfe46c6a7137cc29af95fbe379a9b312924a903070aac16b1508cad61b9c2f",
+    "apps/basket/views.py": "cef803a5dc8cf3d7b519a112bc73db483ab3ce5656102c2b948aac2a4620870f",
+    "apps/checkout/mixins.py": "ab8692dc5f8b961ab3a19b9ece792d554ddc150af9657c451e8af1336fef2715",
+    "apps/checkout/session.py": "cda2bd2844f4b6de71eeccd09d49becdbf22920cdf9336ddba1e1471e326da52",
+    "apps/checkout/views.py": "8f84ea715f8c0e957919dfbccdb90a4a3d85ad3834ca17552a9cf8bd00f67798",
+    "apps/order/abstract_models.py": "f3be073508ea5dee0fc463d9ab9e0649c2a1b2815c099ee89ed75f190356f595",
+    "apps/order/utils.py": "5c518e28c52d6127abba7cfa4f65b377a57a4463e80dd13a3956ab502cd807a3",
+    "apps/partner/abstract_models.py": "02a3c3fd08a4c6a6e3d488acecc26ca74f10db61ec817d98d945d51d6e1dd10b"
+  },
+  "source_archive_sha256": "55f1a3801399bc2429604af1ca9886d2bfe3d6dcb517448b277dca65d743b0ed",
+  "source_archive_url": "https://codeload.github.com/django-oscar/django-oscar/tar.gz/d0a70850abf8e4229d4971aa7e8f4643326ec9f3"
+}
