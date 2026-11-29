@@ -1,0 +1,203 @@
+{
+  "boundary": {
+    "effective_capabilities": 0,
+    "network_interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "django": "5.2.8",
+  "elapsed_s": 6.312923,
+  "exit_pg_ctl": 0,
+  "exit_postgres": 0,
+  "exit_redis": 0,
+  "oscar_commit": "d0a70850abf8e4229d4971aa7e8f4643326ec9f3",
+  "postgres": {
+    "default_transaction_isolation": "read committed",
+    "fsync": "on",
+    "listen_addresses": "127.0.0.1",
+    "server_version": "17.12 (Debian 17.12-0+deb13u1)",
+    "synchronous_commit": "on",
+    "unix_socket_directories": ""
+  },
+  "postgres_executable_hashes": {
+    "initdb": "4d3244364a5767e9dfea44907c9ffa796d522688721804b39522a7fcdc177bc8",
+    "pg_ctl": "c1e0e48b8bdba6bcfb9d7ec69968b760eae6ec96805340bc3428416e523d48c0",
+    "postgres": "d017c9d01498f3dcb99a9d8c277cdd727764237ccaf2e1cdb5ee7dca51a2c67f"
+  },
+  "postgres_init_exit": 0,
+  "postgres_listener_closed": true,
+  "psycopg": "2.9.10 (dt dec pq3 ext lo64)",
+  "python": "3.13.5",
+  "redis_listener_closed": true,
+  "redis_server_sha256": "b747f74364ce61350ce4d2cd0e38ca2eacbfa7fe6f3a2560483ab6403a2e8573",
+  "redis_version": "8.0.2",
+  "scenarios": [
+    {
+      "after": {
+        "inventory": [
+          [
+            1,
+            12,
+            2
+          ],
+          [
+            2,
+            12,
+            2
+          ]
+        ],
+        "pending": 0,
+        "receipts": [
+          [
+            "multi-a",
+            2
+          ],
+          [
+            "multi-b",
+            2
+          ]
+        ]
+      },
+      "during": {
+        "inventory": [
+          [
+            1,
+            12,
+            0
+          ],
+          [
+            2,
+            12,
+            0
+          ]
+        ],
+        "pending": 2,
+        "receipts": []
+      },
+      "first": {
+        "incoming": [
+          1,
+          2
+        ],
+        "item": "1795968580888-0",
+        "pid": 53,
+        "stage": "before_stock_lock"
+      },
+      "observed_blocking": [
+        [
+          53
+        ],
+        "Lock",
+        "active"
+      ],
+      "scenario": "oscar_identical_lock_order",
+      "second": {
+        "incoming": [
+          2,
+          1
+        ],
+        "item": "1795968581951-0",
+        "pid": 57,
+        "stage": "before_stock_lock"
+      },
+      "worker_processes": [
+        51,
+        55
+      ],
+      "worker_results": [
+        {
+          "exit": 0,
+          "locks": [
+            1,
+            2
+          ],
+          "stage": "ack_after_commit"
+        },
+        {
+          "exit": 0,
+          "locks": [
+            1,
+            2
+          ],
+          "stage": "ack_after_commit"
+        }
+      ]
+    },
+    {
+      "after": {
+        "counts": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "receipts": [
+          [
+            "retry-a"
+          ],
+          [
+            "retry-b"
+          ]
+        ]
+      },
+      "during": {
+        "counts": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "receipts": []
+      },
+      "first": {
+        "pid": 70,
+        "row": 1,
+        "stage": "holding_first_row",
+        "transaction": 750
+      },
+      "oscar_and_redis_unchanged": true,
+      "scenario": "separate_postgres_retry_fixture",
+      "second": {
+        "pid": 71,
+        "row": 2,
+        "stage": "holding_first_row",
+        "transaction": 751
+      },
+      "worker_processes": [
+        68,
+        69
+      ],
+      "worker_results": [
+        {
+          "attempts": 1,
+          "errors": [],
+          "exit": 0,
+          "stage": "committed",
+          "transaction": 750
+        },
+        {
+          "attempts": 2,
+          "errors": [
+            "40P01"
+          ],
+          "exit": 0,
+          "stage": "committed",
+          "transaction": 752
+        }
+      ]
+    }
+  ],
+  "stock_blob": "e9f8955221b129b5d925a2ac2d51baf59541861f",
+  "stock_source_sha256": "02a3c3fd08a4c6a6e3d488acecc26ca74f10db61ec817d98d945d51d6e1dd10b",
+  "temporary_removed": true
+}

@@ -1,0 +1,42 @@
+{
+  "authenticated_indexes": {
+    "security": {
+      "date": "Sun, 29 Nov 2026 12:42:35 UTC",
+      "index_bytes": 311044,
+      "index_sha256": "73a053d29a99efe57d1594d41638c400e175226fa63636d047228ed2d1d4acae",
+      "release_sha256": "6c58434b9be56230d75d61c331df052e463130cd120ed0002c132f5bd6c1c36f",
+      "signers": [
+        "5E04A1E3223A19A20706E20F9904613D4CCE68C6"
+      ],
+      "valid_until": "Sun, 06 Dec 2026 12:42:35 UTC"
+    },
+    "stable": {
+      "date": "Sat, 21 Nov 2026 09:15:44 UTC",
+      "index_bytes": 9679304,
+      "index_sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412",
+      "release_sha256": "bfacad4ca61899ce20d4a0d439f29339f66541561b67506364efb88e27dee870",
+      "signers": [
+        "04B54C3CDCA79751B16BC6B5225629DF75B188BD",
+        "41587F7DB8C774BCCF131416762F67A0B2C39DE4"
+      ],
+      "valid_until": null
+    }
+  },
+  "packages": [
+    {
+      "bytes": 16760112,
+      "name": "postgresql-17",
+      "sha256": "72443dcedfa0bdfa79dafdf414c18498b89929eeee1555e987c87154f3082fea",
+      "url": "https://deb.debian.org/debian/pool/main/p/postgresql-17/postgresql-17_17.12-0+deb13u1_amd64.deb",
+      "version": "17.12-0+deb13u1"
+    },
+    {
+      "bytes": 2066524,
+      "name": "postgresql-client-17",
+      "sha256": "53466b127f3f6e95c7a30352db7fcdd7b83d2143a03efbdcd005032b5047aa83",
+      "url": "https://deb.debian.org/debian/pool/main/p/postgresql-17/postgresql-client-17_17.12-0+deb13u1_amd64.deb",
+      "version": "17.12-0+deb13u1"
+    }
+  ],
+  "system_install": false
+}
