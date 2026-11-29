@@ -1,0 +1,176 @@
+{
+  "auth_provenance": "real Starlette AuthenticationMiddleware with synthetic cookie identity backend",
+  "boundary": {
+    "effective_capabilities": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "cache_disk_contains_only_public_fixture": true,
+  "cache_disk_contains_profile_fixture": false,
+  "cache_disk_files": 1,
+  "cases": [
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "public, max-age=60",
+      "case": 1,
+      "fictional_identity": "one",
+      "origin_delta": 1,
+      "path": "catalog",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "HIT",
+      "cache_control": "public, max-age=60",
+      "case": 2,
+      "fictional_identity": "two",
+      "origin_delta": 0,
+      "path": "catalog",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "HIT",
+      "cache_control": "public, max-age=60",
+      "case": 3,
+      "fictional_identity": "none",
+      "origin_delta": 0,
+      "path": "catalog",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "private, max-age=60",
+      "case": 4,
+      "fictional_identity": "one",
+      "origin_delta": 1,
+      "path": "summary",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "private, max-age=60",
+      "case": 5,
+      "fictional_identity": "one",
+      "origin_delta": 1,
+      "path": "summary",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "private, max-age=60",
+      "case": 6,
+      "fictional_identity": "two",
+      "origin_delta": 1,
+      "path": "summary",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "private, max-age=60",
+      "case": 7,
+      "fictional_identity": "two",
+      "origin_delta": 1,
+      "path": "summary",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 8,
+      "fictional_identity": "one",
+      "origin_delta": 1,
+      "path": "detail",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 9,
+      "fictional_identity": "one",
+      "origin_delta": 1,
+      "path": "detail",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 10,
+      "fictional_identity": "two",
+      "origin_delta": 1,
+      "path": "detail",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 11,
+      "fictional_identity": "two",
+      "origin_delta": 1,
+      "path": "detail",
+      "status": 200
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 12,
+      "fictional_identity": "none",
+      "origin_delta": 1,
+      "path": "summary",
+      "status": 401
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "MISS",
+      "cache_control": "no-store",
+      "case": 13,
+      "fictional_identity": "none",
+      "origin_delta": 1,
+      "path": "detail",
+      "status": 401
+    },
+    {
+      "body_matches_expected_profile_or_public_scope": true,
+      "cache": "HIT",
+      "cache_control": "public, max-age=60",
+      "case": 14,
+      "fictional_identity": "one",
+      "origin_delta": 0,
+      "path": "catalog",
+      "status": 200
+    }
+  ],
+  "cors_source_sha256": "fce9d679b52dd9670f38216daacdcab159c6995cdb5256ee5162dc58d25a5c4f",
+  "cost": "no new services or installs; metering unknown",
+  "hits": 3,
+  "listeners_removed": true,
+  "misses": 11,
+  "nginx_config_exit": 0,
+  "nginx_exit": 0,
+  "seconds": 0.436842,
+  "temporary_run_removed": true,
+  "upstream_counts": {
+    "/catalog": 1,
+    "/detail": 5,
+    "/summary": 5
+  },
+  "versions": {
+    "python": "3.12.14",
+    "starlette": "1.7.0",
+    "uvicorn": "0.52.1"
+  },
+  "wheel_members_checked": 41
+}
