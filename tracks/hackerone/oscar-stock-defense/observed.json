@@ -1,0 +1,190 @@
+{
+  "boundary": {
+    "effective_capabilities": 0,
+    "network_interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "broker_shutdown_exits": [
+    0,
+    0
+  ],
+  "elapsed_s": 6.474221,
+  "listener_closed": true,
+  "oscar_source_commit": "d0a70850abf8e4229d4971aa7e8f4643326ec9f3",
+  "partner_model_git_blob": "e9f8955221b129b5d925a2ac2d51baf59541861f",
+  "scope": "owned Oscar inventory allocation and Redis Streams; no webshop server",
+  "stages": [
+    {
+      "database": {
+        "actual_stock": 12,
+        "allocated": 0,
+        "available": 12,
+        "integrity_check": "ok",
+        "lab_receipt_count": 0,
+        "lab_receipt_quantities": {}
+      },
+      "stage": "baseline"
+    },
+    {
+      "broker_pending": 1,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 0,
+        "available": 12,
+        "integrity_check": "ok",
+        "lab_receipt_count": 0,
+        "lab_receipt_quantities": {}
+      },
+      "stage": "worker_abrupt_exit_before_commit",
+      "worker": {
+        "action": "oscar_allocated",
+        "allocated": 2,
+        "checkpoint": "inside_sql_transaction_before_commit",
+        "job": "job-A",
+        "phase": "before-commit",
+        "process_exit": 81,
+        "stream_id": "1795967186824-0"
+      }
+    },
+    {
+      "appendonly_persistence": true,
+      "pending_messages": 1,
+      "stage": "same_broker_data_after_graceful_restart"
+    },
+    {
+      "broker_pending": 0,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 2,
+        "available": 10,
+        "integrity_check": "ok",
+        "lab_receipt_count": 1,
+        "lab_receipt_quantities": {
+          "job-A": 2
+        }
+      },
+      "stage": "same_pending_job_claimed_and_committed",
+      "worker": {
+        "ack": 1,
+        "action": "oscar_allocated",
+        "allocated": 2,
+        "checkpoint": "acknowledged",
+        "job": "job-A",
+        "phase": "reclaim",
+        "process_exit": 0,
+        "stream_id": "1795967186824-0"
+      }
+    },
+    {
+      "broker_pending": 1,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 5,
+        "available": 7,
+        "integrity_check": "ok",
+        "lab_receipt_count": 2,
+        "lab_receipt_quantities": {
+          "job-A": 2,
+          "job-B": 3
+        }
+      },
+      "stage": "worker_abrupt_exit_after_commit_before_ack",
+      "worker": {
+        "action": "oscar_allocated",
+        "allocated": 5,
+        "checkpoint": "database_committed_before_ack",
+        "job": "job-B",
+        "phase": "after-commit",
+        "process_exit": 82,
+        "stream_id": "1795967188944-0"
+      }
+    },
+    {
+      "broker_pending": 0,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 5,
+        "available": 7,
+        "integrity_check": "ok",
+        "lab_receipt_count": 2,
+        "lab_receipt_quantities": {
+          "job-A": 2,
+          "job-B": 3
+        }
+      },
+      "stage": "same_pending_delivery_skipped_by_receipt",
+      "worker": {
+        "ack": 1,
+        "action": "lab_receipt_duplicate_skipped",
+        "allocated": 5,
+        "checkpoint": "acknowledged",
+        "job": "job-B",
+        "phase": "reclaim",
+        "process_exit": 0,
+        "stream_id": "1795967188944-0"
+      }
+    },
+    {
+      "broker_pending": 0,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 5,
+        "available": 7,
+        "integrity_check": "ok",
+        "lab_receipt_count": 2,
+        "lab_receipt_quantities": {
+          "job-A": 2,
+          "job-B": 3
+        }
+      },
+      "stage": "duplicate_publish_new_stream_id_skipped",
+      "worker": {
+        "ack": 1,
+        "action": "lab_receipt_duplicate_skipped",
+        "allocated": 5,
+        "checkpoint": "acknowledged",
+        "job": "job-A",
+        "phase": "normal",
+        "process_exit": 0,
+        "stream_id": "1795967190868-0"
+      }
+    },
+    {
+      "broker_pending": 0,
+      "database": {
+        "actual_stock": 12,
+        "allocated": 6,
+        "available": 6,
+        "integrity_check": "ok",
+        "lab_receipt_count": 3,
+        "lab_receipt_quantities": {
+          "job-A": 2,
+          "job-B": 3,
+          "job-C": 1
+        }
+      },
+      "stage": "normal_unrelated_job_still_works",
+      "worker": {
+        "ack": 1,
+        "action": "oscar_allocated",
+        "allocated": 6,
+        "checkpoint": "acknowledged",
+        "job": "job-C",
+        "phase": "normal",
+        "process_exit": 0,
+        "stream_id": "1795967191789-0"
+      }
+    }
+  ],
+  "stream_enqueued": 4,
+  "temporary_removed": true,
+  "versions": {
+    "django": "5.2.8",
+    "oscar": "4.2.1",
+    "python": "3.12.14",
+    "sqlite": "3.53.1"
+  }
+}

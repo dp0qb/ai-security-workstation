@@ -1,0 +1,77 @@
+{
+  "assets": [
+    {
+      "kind": "authenticated_https_pypi",
+      "name": "django-oscar",
+      "safe_regular_members": 1071,
+      "sha256": "adbb95ea0130859c204cc6fb221052d6d437ecbaa90800e8418a809f72645e9c",
+      "size": 8984805,
+      "url": "https://files.pythonhosted.org/packages/2d/03/ba3a8079226f146ac522599f72d01cbddb1bb87b84026dc5da04d2d22ce8/django_oscar-4.2.1-py3-none-any.whl",
+      "version": "4.2.1",
+      "wheel": "django_oscar-4.2.1-py3-none-any.whl"
+    },
+    {
+      "kind": "authenticated_https_pypi",
+      "name": "django-treebeard",
+      "safe_regular_members": 61,
+      "sha256": "995c7120153ab999898fe3043bbdcd8a0fc77cc106eb94de7350e9d02c885135",
+      "size": 93210,
+      "url": "https://files.pythonhosted.org/packages/87/79/259966820614746cc4d81762edf97a53bf1e3b8e74797c010d310c6f4a8f/django_treebeard-4.7.1-py3-none-any.whl",
+      "version": "4.7.1",
+      "wheel": "django_treebeard-4.7.1-py3-none-any.whl"
+    },
+    {
+      "kind": "authenticated_https_pypi",
+      "name": "babel",
+      "safe_regular_members": 1103,
+      "sha256": "4d0b53093fdfb4b21c92b5213dba5a1b23885afa8383709427046b21c366e5f2",
+      "size": 10182537,
+      "url": "https://files.pythonhosted.org/packages/b7/b8/3fe70c75fe32afc4bb507f75563d39bc5642255d1d94f1f23604725780bf/babel-2.17.0-py3-none-any.whl",
+      "version": "2.17.0",
+      "wheel": "babel-2.17.0-py3-none-any.whl"
+    },
+    {
+      "kind": "authenticated_https_pypi",
+      "name": "phonenumbers",
+      "safe_regular_members": 620,
+      "sha256": "d3354454ac31c97f8a08121df97a7145b8dca641f734c6f1518a41c2f60c5764",
+      "size": 2584121,
+      "url": "https://files.pythonhosted.org/packages/19/b6/b17cf7488db707fee67022ea7eea6a33e8bbcf4b0cb5c9412878e8b182d3/phonenumbers-9.0.18-py2.py3-none-any.whl",
+      "version": "9.0.18",
+      "wheel": "phonenumbers-9.0.18-py2.py3-none-any.whl"
+    },
+    {
+      "kind": "authenticated_https_pypi",
+      "name": "django-phonenumber-field",
+      "safe_regular_members": 80,
+      "sha256": "afaf8b16693c8d64646acf7693f5a9c4a809e7f1f9b66a84dabbe04a2d6c1513",
+      "size": 69530,
+      "url": "https://files.pythonhosted.org/packages/f1/55/fd4a0976805a05402ca04f3938f5d999f3803471a1eef8b65a9e259e5914/django_phonenumber_field-8.3.0-py3-none-any.whl",
+      "version": "8.3.0",
+      "wheel": "django_phonenumber_field-8.3.0-py3-none-any.whl"
+    },
+    {
+      "kind": "verified_prior_official_wheel",
+      "safe_regular_members": 3667,
+      "sha256": "37e687f7bd73ddf043e2b6b97cfe02fcbb11f2dbb3adccc6a2b18c6daa054d7f",
+      "size": 8289692,
+      "wheel": "django-5.2.8-py3-none-any.whl"
+    },
+    {
+      "kind": "verified_prior_official_wheel",
+      "safe_regular_members": 16,
+      "sha256": "1db9021efadb0d9512ce8ffaf72fcef601c7b73a8807a1bb2ef143dc6b14846d",
+      "size": 24096,
+      "wheel": "asgiref-3.11.0-py3-none-any.whl"
+    },
+    {
+      "kind": "verified_prior_official_wheel",
+      "safe_regular_members": 28,
+      "sha256": "99a9f0314977b76d776a0fcb8554de91b9bb8a18560631d6bc48721d07023dcb",
+      "size": 45933,
+      "wheel": "sqlparse-0.5.4-py3-none-any.whl"
+    }
+  ],
+  "installed_into_system": false,
+  "oscar_partner_model_git_blob": "e9f8955221b129b5d925a2ac2d51baf59541861f"
+}
