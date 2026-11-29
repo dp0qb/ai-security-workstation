@@ -1,0 +1,205 @@
+{
+  "elapsed_seconds": 8.101,
+  "isolation": {
+    "uid": 1000,
+    "effective_caps": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "ipv4_routes": 0,
+    "non_loopback_ipv6_routes": 0
+  },
+  "http": {
+    "anonymous_login_form": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "anonymous_home": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "anonymous_published_post": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "anonymous_dashboard_redirect": {
+      "status": 302,
+      "content_marker": null,
+      "redirect_matches": true
+    },
+    "subscriber_login_form": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "subscriber_login_success": {
+      "status": 302,
+      "content_marker": null,
+      "redirect_matches": true,
+      "session_cookie_http_only": true
+    },
+    "subscriber_profile": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "subscriber_settings_denied": {
+      "status": 403,
+      "content_marker": null,
+      "redirect_matches": null
+    },
+    "administrator_login_form": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "administrator_login_success": {
+      "status": 302,
+      "content_marker": null,
+      "redirect_matches": true,
+      "session_cookie_http_only": true
+    },
+    "administrator_profile": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    },
+    "administrator_settings": {
+      "status": 200,
+      "content_marker": true,
+      "redirect_matches": null
+    }
+  },
+  "reviewed_core_files_archive_matched": 7,
+  "listen_address": "127.0.0.1; ephemeral port",
+  "php_server_log": {
+    "request_status_lines": 12,
+    "php_error_lines": 0
+  },
+  "policy": {
+    "wordpress_version": "7.0.9",
+    "php_version": "8.4.28",
+    "file_mods_baseline": {
+      "install_plugins": true,
+      "update_plugins": true,
+      "manage_options": true
+    },
+    "rows": {
+      "anonymous": {
+        "observed": {
+          "read": false,
+          "edit_own_author_draft": false,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "expected": {
+          "read": false,
+          "edit_own_author_draft": false,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "pass": true
+      },
+      "subscriber": {
+        "observed": {
+          "read": true,
+          "edit_own_author_draft": false,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "expected": {
+          "read": true,
+          "edit_own_author_draft": false,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "pass": true
+      },
+      "author": {
+        "observed": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "expected": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": false,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "pass": true
+      },
+      "editor": {
+        "observed": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": true,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "expected": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": true,
+          "manage_options": false,
+          "edit_plugins": false
+        },
+        "pass": true
+      },
+      "administrator": {
+        "observed": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": true,
+          "manage_options": true,
+          "edit_plugins": false
+        },
+        "expected": {
+          "read": true,
+          "edit_own_author_draft": true,
+          "edit_others_posts": true,
+          "manage_options": true,
+          "edit_plugins": false
+        },
+        "pass": true
+      }
+    },
+    "config": {
+      "disable_wp_cron": true,
+      "external_http_block_policy": true,
+      "disable_automatic_updater": true,
+      "disable_dashboard_file_edit": true
+    },
+    "public_post_id": 5,
+    "file_mods_hardened": {
+      "install_plugins": false,
+      "update_plugins": false,
+      "manage_options": true
+    }
+  },
+  "files": {
+    "db_outside_root": true,
+    "database_mode": "0o600",
+    "database_dir_mode": "0o700",
+    "config_mode": "0o600",
+    "fixture_secret_outside_root": true
+  },
+  "sqlite": {
+    "quick_check": "ok",
+    "published_rows": 1
+  },
+  "cleanup": {
+    "server_stopped": true,
+    "temporary_fixture_removed": true
+  }
+}
