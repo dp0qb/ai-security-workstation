@@ -1,0 +1,34 @@
+{
+  "tool_version": "v8.30.1",
+  "offline_socket_denial": true,
+  "first_pass": {
+    "exit_status": 37,
+    "elapsed_ms": 87.49,
+    "scoped_files": 5,
+    "distinct_report_rows": 2,
+    "rules": [
+      "generic-api-key",
+      "github-pat"
+    ],
+    "TP": 2,
+    "TN": 3,
+    "FP": 0,
+    "FN": 0,
+    "full_canary_absence_in_captures": true
+  },
+  "export_gate_closed_on_finding": true,
+  "action": "quarantined known synthetic positive files; no suppression",
+  "rescan": {
+    "exit_status": 0,
+    "elapsed_ms": 62.89,
+    "scoped_files": 3,
+    "distinct_report_rows": 0,
+    "rules": [],
+    "TP": 0,
+    "TN": 3,
+    "FP": 0,
+    "FN": 0,
+    "full_canary_absence_in_captures": true
+  },
+  "retained_raw_or_fixture_values": false
+}

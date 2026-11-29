@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/gitleaks/gitleaks/pkgs/container/gitleaks",
+  "registry": "ghcr.io/gitleaks/gitleaks",
+  "version": "v8.30.1",
+  "platform": "linux/amd64",
+  "official_package_manifest": "sha256:b109bc5f8f76a38196a3e413704fc5b9e3c32360bce4e4b603bd6f45b3721dbb",
+  "verified_binary_layer": "sha256:61fdfd7c017596d0815635bb8ae7dff0221723c481f12f265c9a9c91a3fe03ad",
+  "binary_sha256": "09d435057df51b800201bc3bbe0820554b1cac3cd98162e9e02b20c8b441b5bd",
+  "binary_size_bytes": 23294237,
+  "method": "Read official pinned linux/amd64 OCI artifact; matched retrieved manifest hash, config architecture and manifest-bound layer digest and size before extracting the sole named regular binary. Checked executable digest again before running. No signature/attestation claim."
+}

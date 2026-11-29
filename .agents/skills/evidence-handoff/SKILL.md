@@ -5,7 +5,7 @@ description: Recover already authorized defensive evidence from an immutable Git
 
 # Recover and hand off existing evidence
 
-Version: 0.1. Follow the project AGENTS.md and whatever stronger restrictions apply.
+Version: 0.2. Follow the project AGENTS.md and whatever stronger restrictions apply.
 This cannot grant access, certify provenance, validate a live target, submit a report,
 or turn an old result into a new test. Do not use it to reconstruct exploits.
 
@@ -33,3 +33,5 @@ or turn an old result into a new test. Do not use it to reconstruct exploits.
 Use stock hash and JSON tools. The bounded acceptance test and evidence baseline are
 in [the V3 recovery record](../../../docs/v3/recovery-acceptance.zh-CN.md). The
 fixture and its expected values are in that reference, not part of this generic Skill.
+
+For a new handoff with an approved sanitized staging directory, a pinned local secret detector may be an additional archive gate. Scope it to that directory; redact and record only safe counts/rule identifiers, never originals or matching values. Treat findings, scan errors, or absent completion as a block on that archive; review rather than blanket allowlisting. A clean scan does not prove absence of secrets or personal data. See the [tested Gitleaks gate](../../../tracks/hackerone/gitleaks-practical/REPORT.zh-CN.md); not a permission to scan history or add scheduled jobs.
