@@ -1,0 +1,2 @@
+{"package": "php8.4-common", "sha256": "63eddb32417e655e405b62fb5bc95dad5180814e2c7ece2e245d98a899652347", "version": "8.4.28-1~deb13u1", "bytes": 794932, "filename": "pool/updates/main/p/php8.4/php8.4-common_8.4.28-1~deb13u1_amd64.deb", "archive": "debian-security"}
+{"package": "php8.4-sqlite3", "sha256": "8b8ab11a81ff24f4aac41b6d369dbb604a30fabe17ab526b89bbde6de351c70c", "version": "8.4.28-1~deb13u1", "bytes": 35444, "filename": "pool/updates/main/p/php8.4/php8.4-sqlite3_8.4.28-1~deb13u1_amd64.deb", "archive": "debian-security"}

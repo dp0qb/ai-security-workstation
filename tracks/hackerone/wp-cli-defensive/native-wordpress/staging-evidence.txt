@@ -1,0 +1,3 @@
+wp_cli_signer=63AF7AA15067C05616FDDD88A3A2E8F226F0BC06
+core_archive_regular_entries=4401
+plugin_files_sha256=41
