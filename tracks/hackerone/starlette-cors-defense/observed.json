@@ -1,0 +1,69 @@
+{
+  "archive_members_verified": 41,
+  "billing": "no new service or install; exact metering unknown",
+  "case_count": 4,
+  "cases": {
+    "allow_get": {
+      "http_status": 200,
+      "origin_explicitly_allowed": true,
+      "synthetic_handler_called": true,
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    "allow_preflight": {
+      "http_status": 200,
+      "origin_explicitly_allowed": true,
+      "synthetic_handler_called": false,
+      "vary": [
+        "access-control-request-headers",
+        "access-control-request-method",
+        "access-control-request-private-network",
+        "origin"
+      ]
+    },
+    "deny_unlisted_origin": {
+      "http_status": 400,
+      "origin_explicitly_allowed": false,
+      "synthetic_handler_called": false,
+      "vary": [
+        "access-control-request-headers",
+        "access-control-request-method",
+        "access-control-request-private-network",
+        "origin"
+      ]
+    },
+    "plain": {
+      "http_status": 200,
+      "origin_explicitly_allowed": false,
+      "synthetic_handler_called": true,
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    }
+  },
+  "cors_git_blob": "fe4c234950d8906be6f58326ec8877d0d3057115",
+  "cors_sha256": "fce9d679b52dd9670f38216daacdcab159c6995cdb5256ee5162dc58d25a5c4f",
+  "elapsed_seconds": 0.198321,
+  "environment": {
+    "effective_capabilities": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "pre_fix_executed": false,
+  "pypi_wheel_sha256": "67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e",
+  "source_commit": "2269e9a08c1edd3dfdea865710f40f84c857b623",
+  "temporary_files_removed": true,
+  "transport": "HTTPX ASGI in memory; no listener, browser, DNS or proxy",
+  "versions": {
+    "anyio": "4.14.2",
+    "httpx": "0.28.1",
+    "python": "3.12.14",
+    "starlette": "1.7.0"
+  }
+}

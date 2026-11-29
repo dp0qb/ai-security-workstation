@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "profiles": {
     "source": [
       "defensive-source-review",
@@ -30,6 +30,10 @@
     ],
     "wp-baseline": [
       "wp-cli-offline-baseline"
+    ],
+    "report": [
+      "security-report-writing",
+      "evidence-handoff"
     ]
   },
   "managed_directory": ".agents/skills"
