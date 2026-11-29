@@ -1,0 +1,25 @@
+--- a/kombu/transport/filesystem.py
++++ b/kombu/transport/filesystem.py
+@@ -211,16 +211,18 @@
+                                          uuid.uuid4(), queue)
+         filename = os.path.join(self.data_folder_out, filename)
+ 
++        f = None
+         try:
+             f = open(filename, 'wb', buffering=0)
+             lock(f, LOCK_EX)
+             f.write(str_to_bytes(dumps(payload)))
+-        except OSError:
++        except OSError as exc:
+             raise ChannelError(
+-                f'Cannot add file {filename!r} to directory')
++                f'Cannot add file {filename!r} to directory') from exc
+         finally:
+-            unlock(f)
+-            f.close()
++            if f is not None:
++                unlock(f)
++                f.close()
+ 
+     def _get(self, queue):
+         """Get next message from `queue`."""

@@ -1,0 +1,58 @@
+{
+  "versions": {
+    "django": "5.2.8",
+    "celery": "5.6.2",
+    "kombu": "5.6.2",
+    "sqlite": "3.53.1"
+  },
+  "denied_http": 403,
+  "nonstaff_http": 403,
+  "normal_http": 202,
+  "failed_publish_http": 202,
+  "queued_before_commit": 0,
+  "external_sqlite_reader_before_commit": 0,
+  "queued_after_commit": 1,
+  "savepoint_cancelled": true,
+  "outer_rollback_cancelled": true,
+  "pending_after_publish_error": 1,
+  "transport_error_chain": [
+    [
+      "OperationalError",
+      "ChannelError",
+      "FileNotFoundError"
+    ]
+  ],
+  "queued_before_worker": 3,
+  "normal": {
+    "state": "published",
+    "intents": 0,
+    "receipts": 1,
+    "deliveries": 2
+  },
+  "recovery": {
+    "state": "published",
+    "intents": 0,
+    "receipts": 1,
+    "deliveries": 1
+  },
+  "queue_after": 0,
+  "intents_after": 0,
+  "worker_exit": 0,
+  "worker_transaction_failed_with": "IntegrityError",
+  "failed_worker_state": {
+    "state": "pending",
+    "intents": 1,
+    "receipts": 0,
+    "deliveries": 0
+  },
+  "worker_restart_state": {
+    "state": "published",
+    "intents": 0,
+    "receipts": 1,
+    "deliveries": 1
+  },
+  "failure_worker_exit": 0,
+  "restarted_worker_exit": 0,
+  "seconds": 13.945
+}
+workspace_removed=true

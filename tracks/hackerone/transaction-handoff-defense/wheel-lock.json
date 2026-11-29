@@ -1,0 +1,154 @@
+[
+  {
+    "name": "Django",
+    "version": "5.2.8",
+    "wheel": "django-5.2.8-py3-none-any.whl",
+    "bytes": 8289692,
+    "url": "https://files.pythonhosted.org/packages/5e/3d/a035a4ee9b1d4d4beee2ae6e8e12fe6dee5514b21f62504e22efcbd9fb46/django-5.2.8-py3-none-any.whl",
+    "sha256": "37e687f7bd73ddf043e2b6b97cfe02fcbb11f2dbb3adccc6a2b18c6daa054d7f"
+  },
+  {
+    "name": "asgiref",
+    "version": "3.11.0",
+    "wheel": "asgiref-3.11.0-py3-none-any.whl",
+    "bytes": 24096,
+    "url": "https://files.pythonhosted.org/packages/91/be/317c2c55b8bbec407257d45f5c8d1b6867abc76d12043f2d3d58c538a4ea/asgiref-3.11.0-py3-none-any.whl",
+    "sha256": "1db9021efadb0d9512ce8ffaf72fcef601c7b73a8807a1bb2ef143dc6b14846d"
+  },
+  {
+    "name": "sqlparse",
+    "version": "0.5.4",
+    "wheel": "sqlparse-0.5.4-py3-none-any.whl",
+    "bytes": 45933,
+    "url": "https://files.pythonhosted.org/packages/25/70/001ee337f7aa888fb2e3f5fd7592a6afc5283adb1ed44ce8df5764070f22/sqlparse-0.5.4-py3-none-any.whl",
+    "sha256": "99a9f0314977b76d776a0fcb8554de91b9bb8a18560631d6bc48721d07023dcb"
+  },
+  {
+    "name": "celery",
+    "version": "5.6.2",
+    "wheel": "celery-5.6.2-py3-none-any.whl",
+    "bytes": 445502,
+    "url": "https://files.pythonhosted.org/packages/dd/bd/9ecd619e456ae4ba73b6583cc313f26152afae13e9a82ac4fe7f8856bfd1/celery-5.6.2-py3-none-any.whl",
+    "sha256": "3ffafacbe056951b629c7abcf9064c4a2366de0bdfc9fdba421b97ebb68619a5"
+  },
+  {
+    "name": "kombu",
+    "version": "5.6.2",
+    "wheel": "kombu-5.6.2-py3-none-any.whl",
+    "bytes": 214219,
+    "url": "https://files.pythonhosted.org/packages/fb/0f/834427d8c03ff1d7e867d3db3d176470c64871753252b21b4f4897d1fa45/kombu-5.6.2-py3-none-any.whl",
+    "sha256": "efcfc559da324d41d61ca311b0c64965ea35b4c55cc04ee36e55386145dace93"
+  },
+  {
+    "name": "amqp",
+    "version": "5.3.1",
+    "wheel": "amqp-5.3.1-py3-none-any.whl",
+    "bytes": 50944,
+    "url": "https://files.pythonhosted.org/packages/26/99/fc813cd978842c26c82534010ea849eee9ab3a13ea2b74e95cb9c99e747b/amqp-5.3.1-py3-none-any.whl",
+    "sha256": "43b3319e1b4e7d1251833a93d672b4af1e40f3d632d479b98661a95f117880a2"
+  },
+  {
+    "name": "vine",
+    "version": "5.1.0",
+    "wheel": "vine-5.1.0-py3-none-any.whl",
+    "bytes": 9636,
+    "url": "https://files.pythonhosted.org/packages/03/ff/7c0c86c43b3cbb927e0ccc0255cb4057ceba4799cd44ae95174ce8e8b5b2/vine-5.1.0-py3-none-any.whl",
+    "sha256": "40fdf3c48b2cfe1c38a49e9ae2da6fda88e4794c810050a728bd7413811fb1dc"
+  },
+  {
+    "name": "billiard",
+    "version": "4.2.4",
+    "wheel": "billiard-4.2.4-py3-none-any.whl",
+    "bytes": 87070,
+    "url": "https://files.pythonhosted.org/packages/cb/87/8bab77b323f16d67be364031220069f79159117dd5e43eeb4be2fef1ac9b/billiard-4.2.4-py3-none-any.whl",
+    "sha256": "525b42bdec68d2b983347ac312f892db930858495db601b5836ac24e6477cde5"
+  },
+  {
+    "name": "click",
+    "version": "8.3.1",
+    "wheel": "click-8.3.1-py3-none-any.whl",
+    "bytes": 108274,
+    "url": "https://files.pythonhosted.org/packages/98/78/01c019cdb5d6498122777c1a43056ebb3ebfeef2076d9d026bfe15583b2b/click-8.3.1-py3-none-any.whl",
+    "sha256": "981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6"
+  },
+  {
+    "name": "click_didyoumean",
+    "version": "0.3.1",
+    "wheel": "click_didyoumean-0.3.1-py3-none-any.whl",
+    "bytes": 3631,
+    "url": "https://files.pythonhosted.org/packages/1b/5b/974430b5ffdb7a4f1941d13d83c64a0395114503cc357c6b9ae4ce5047ed/click_didyoumean-0.3.1-py3-none-any.whl",
+    "sha256": "5c4bb6007cfea5f2fd6583a2fb6701a22a41eb98957e63d0fac41c10e7c3117c"
+  },
+  {
+    "name": "click_plugins",
+    "version": "1.1.1.2",
+    "wheel": "click_plugins-1.1.1.2-py2.py3-none-any.whl",
+    "bytes": 11051,
+    "url": "https://files.pythonhosted.org/packages/3d/9a/2abecb28ae875e39c8cad711eb1186d8d14eab564705325e77e4e6ab9ae5/click_plugins-1.1.1.2-py2.py3-none-any.whl",
+    "sha256": "008d65743833ffc1f5417bf0e78e8d2c23aab04d9745ba817bd3e71b0feb6aa6"
+  },
+  {
+    "name": "click_repl",
+    "version": "0.3.0",
+    "wheel": "click_repl-0.3.0-py3-none-any.whl",
+    "bytes": 10289,
+    "url": "https://files.pythonhosted.org/packages/52/40/9d857001228658f0d59e97ebd4c346fe73e138c6de1bce61dc568a57c7f8/click_repl-0.3.0-py3-none-any.whl",
+    "sha256": "fb7e06deb8da8de86180a33a9da97ac316751c094c6899382da7feeeeb51b812"
+  },
+  {
+    "name": "prompt_toolkit",
+    "version": "3.0.52",
+    "wheel": "prompt_toolkit-3.0.52-py3-none-any.whl",
+    "bytes": 391431,
+    "url": "https://files.pythonhosted.org/packages/84/03/0d3ce49e2505ae70cf43bc5bb3033955d2fc9f932163e84dc0779cc47f48/prompt_toolkit-3.0.52-py3-none-any.whl",
+    "sha256": "9aac639a3bbd33284347de5ad8d68ecc044b91a762dc39b7c21095fcd6a19955"
+  },
+  {
+    "name": "wcwidth",
+    "version": "0.2.14",
+    "wheel": "wcwidth-0.2.14-py2.py3-none-any.whl",
+    "bytes": 37286,
+    "url": "https://files.pythonhosted.org/packages/af/b5/123f13c975e9f27ab9c0770f514345bd406d0e8d3b7a0723af9d43f710af/wcwidth-0.2.14-py2.py3-none-any.whl",
+    "sha256": "a7bb560c8aee30f9957e5f9895805edd20602f2d7f720186dfd906e82b4982e1"
+  },
+  {
+    "name": "python_dateutil",
+    "version": "2.9.0.post0",
+    "wheel": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "bytes": 229892,
+    "url": "https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+    "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+  },
+  {
+    "name": "six",
+    "version": "1.17.0",
+    "wheel": "six-1.17.0-py2.py3-none-any.whl",
+    "bytes": 11050,
+    "url": "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl",
+    "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+  },
+  {
+    "name": "tzlocal",
+    "version": "5.3.1",
+    "wheel": "tzlocal-5.3.1-py3-none-any.whl",
+    "bytes": 18026,
+    "url": "https://files.pythonhosted.org/packages/c2/14/e2a54fabd4f08cd7af1c07030603c3356b74da07f7cc056e600436edfa17/tzlocal-5.3.1-py3-none-any.whl",
+    "sha256": "eb1a66c3ef5847adf7a834f1be0800581b683b5608e74f86ecbcef8ab91bb85d"
+  },
+  {
+    "name": "tzdata",
+    "version": "2025.3",
+    "wheel": "tzdata-2025.3-py2.py3-none-any.whl",
+    "bytes": 348521,
+    "url": "https://files.pythonhosted.org/packages/c7/b0/003792df09decd6849a5e39c28b513c06e84436a54440380862b5aeff25d/tzdata-2025.3-py2.py3-none-any.whl",
+    "sha256": "06a47e5700f3081aab02b2e513160914ff0694bce9947d6b76ebd6bf57cfc5d1"
+  },
+  {
+    "name": "packaging",
+    "version": "25.0",
+    "wheel": "packaging-25.0-py3-none-any.whl",
+    "bytes": 66469,
+    "url": "https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl",
+    "sha256": "29572ef2b1f17581046b3a2227d5c611fb25ec70ca1ba8554b24b0e69331a484"
+  }
+]

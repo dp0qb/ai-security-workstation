@@ -1,0 +1,22 @@
+{
+  "upstream_commit": "e66220cd06fa2330bf7087a5ddb4d819be11669e",
+  "backport_scope": "_put only; not all changes in upstream #2683",
+  "clean_module_sha256": "29f3af6f23e9cd37252751c3965dff13fdbe8782a8d99392deb4ffb924f6cbab",
+  "patched_module_sha256": "8d023683665ba3bb0a14304bca0be8da2c753ef4ddc9c9ef9bfe6c3a5f678658",
+  "baseline_results": [
+    {
+      "exit": 1,
+      "finding": "task fixture initially used generic task base; no apply_async_on_commit available; explicit DjangoTask configured"
+    },
+    {
+      "exit": 1,
+      "chain": [
+        "FileNotFoundError",
+        "ChannelError",
+        "UnboundLocalError"
+      ],
+      "deepest_handler": "kombu filesystem Channel._put finally unlock(f)",
+      "finding": "expected publish error masked during cleanup; successful pre-fault assertions ran, not a passed regression"
+    }
+  ]
+}
