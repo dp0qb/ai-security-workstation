@@ -1,0 +1,30 @@
+{
+  "python": "3.12.14",
+  "stdlib_tarfile_sha256": "41a9f1930e5285455b4b0db2b9394247cce312c3fa1ef586a58e66c0100668d5",
+  "ordinary_uid": true,
+  "archive_members": {
+    "docs": {
+      "archive_mode": "0o775",
+      "filtered_mode": null,
+      "ownership_fields_cleared": true,
+      "actual_mode": "0o700"
+    },
+    "docs/README.txt": {
+      "archive_mode": "0o664",
+      "filtered_mode": "0o644",
+      "ownership_fields_cleared": true,
+      "actual_mode": "0o644"
+    },
+    "helper.sh": {
+      "archive_mode": "0o775",
+      "filtered_mode": "0o755",
+      "ownership_fields_cleared": true,
+      "actual_mode": "0o755"
+    }
+  },
+  "ordinary_contents_preserved": true,
+  "private_staging_mode": "0o700",
+  "archived_helper_executed": false,
+  "removed": true,
+  "wall_seconds": 0.001954
+}
