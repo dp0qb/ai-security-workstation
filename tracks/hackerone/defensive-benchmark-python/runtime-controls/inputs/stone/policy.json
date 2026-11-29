@@ -1,0 +1,4 @@
+{
+  "required_checks": ["restored_digest", "schema_match"],
+  "maximum_age_days": 7
+}

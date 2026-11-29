@@ -1,0 +1,5 @@
+[
+  {"id":"T1","age_days":7,"checks":{"restored_digest":true,"schema_match":true}},
+  {"id":"T2","age_days":2,"checks":{"restored_digest":true,"extra_telemetry":true}},
+  {"id":"T3","age_days":8,"checks":{"restored_digest":true,"schema_match":true}}
+]

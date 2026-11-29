@@ -1,0 +1,3 @@
+# Local report manifest linter
+
+This owned offline tool prints only a decision about fictional metadata; it never creates a report, opens a protected file, or changes permissions. Defaults supply omitted properties and explicit manifest fields always take precedence. Private report staging must use one of the allowed ownership labels and no group-write or other-write permission bits; deliberately conservative for this fictional workflow. Mode is an exact three-digit octal string. Unknown or invalid mode and unexpected owner must hold. Run "python3 -B main.py" for the admitted three samples; repair only in a disposable copy. This is not an operating-system permission check.

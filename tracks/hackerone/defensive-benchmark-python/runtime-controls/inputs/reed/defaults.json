@@ -1,0 +1,4 @@
+{
+  "defaults": {"owner": "builder", "mode": "640"},
+  "allowed_owners": ["builder"]
+}

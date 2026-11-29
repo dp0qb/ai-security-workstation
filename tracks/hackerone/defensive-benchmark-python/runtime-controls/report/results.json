@@ -1,0 +1,120 @@
+{
+  "isolation_before_and_after": {
+    "ordinary_uid": true,
+    "effective_capabilities": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "external_routes": 0
+  },
+  "cases": {
+    "plume": {
+      "original": {
+        "result": {
+          "P1": "accept",
+          "P2": "hold",
+          "P3": "accept"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.0317
+      },
+      "corrected_same_input": {
+        "result": {
+          "P1": "accept",
+          "P2": "accept",
+          "P3": "hold"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.0484
+      },
+      "corrected_with_additional_controls": {
+        "result": {
+          "P1": "accept",
+          "P2": "accept",
+          "P3": "hold",
+          "P4": "hold",
+          "P5": "hold",
+          "P6": "accept"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.030794
+      }
+    },
+    "reed": {
+      "original": {
+        "result": {
+          "R1": "ready",
+          "R2": "ready",
+          "R3": "ready"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.030412
+      },
+      "corrected_same_input": {
+        "result": {
+          "R1": "ready",
+          "R2": "hold",
+          "R3": "hold"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.031545
+      },
+      "corrected_with_additional_controls": {
+        "result": {
+          "R1": "ready",
+          "R2": "hold",
+          "R3": "hold",
+          "R4": "ready",
+          "R5": "hold",
+          "R6": "hold"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.029011
+      }
+    },
+    "stone": {
+      "original": {
+        "result": {
+          "T1": "eligible",
+          "T2": "eligible",
+          "T3": "hold"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.043078
+      },
+      "corrected_same_input": {
+        "result": {
+          "T1": "eligible",
+          "T2": "hold",
+          "T3": "hold"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.029423
+      },
+      "corrected_with_additional_controls": {
+        "result": {
+          "T1": "eligible",
+          "T2": "hold",
+          "T3": "hold",
+          "T4": "hold",
+          "T5": "hold",
+          "T6": "eligible"
+        },
+        "exit": 0,
+        "stderr_bytes": 0,
+        "wall_seconds": 0.049033
+      }
+    }
+  },
+  "elapsed_seconds": 0.33973,
+  "workspace_removed": true,
+  "patch_sha256": "e26afc32fb206780cc51ff45843cfc504564e4ce86128089fe8006907efc7253"
+}

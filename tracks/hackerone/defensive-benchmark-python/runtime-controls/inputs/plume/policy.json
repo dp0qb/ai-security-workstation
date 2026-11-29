@@ -1,0 +1,4 @@
+{
+  "allowed_fields": ["type", "observed_at", "review_cutoff"],
+  "allowed_types": ["summary_created"]
+}

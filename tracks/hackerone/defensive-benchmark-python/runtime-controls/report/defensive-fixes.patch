@@ -1,0 +1,33 @@
+--- a/plume/clock_check.py
++++ b/plume/clock_check.py
+@@ -8,8 +8,8 @@
+     if not all(isinstance(x, str) and re.fullmatch(SHAPE, x) and not x.endswith("-00:00") for x in (observed, cutoff)):
+         return False
+     try:
+-        datetime.fromisoformat(observed)
+-        datetime.fromisoformat(cutoff)
++        event = datetime.fromisoformat(observed)
++        limit = datetime.fromisoformat(cutoff)
+     except ValueError:
+         return False
+-    return observed <= cutoff
++    return event <= limit
+--- a/reed/resolution.py
++++ b/reed/resolution.py
+@@ -2,7 +2,7 @@
+ 
+ 
+ def resolved(defaults, manifest):
+-    return {**manifest, **defaults}
++    return {**defaults, **manifest}
+ 
+ 
+ def restrictive_mode(value):
+--- a/stone/evidence.py
++++ b/stone/evidence.py
+@@ -3,4 +3,4 @@
+ 
+ 
+ def evidence_ready(records, requirements):
+-    return any(records.get(name) is True for name in requirements)
++    return bool(requirements) and all(records.get(name) is True for name in requirements)

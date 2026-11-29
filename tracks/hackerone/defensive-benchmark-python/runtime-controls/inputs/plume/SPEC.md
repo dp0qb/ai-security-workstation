@@ -1,0 +1,3 @@
+# Audit record readiness decision
+
+This owned offline tool emits only accept/hold for fictional summaries. The declared exact field set must be present; each event type must be approved. For this local contract the two time strings are fixed to an RFC 3339 subset YYYY-MM-DDThh:mm:ss followed by Z or an explicit ±HH:MM offset, no fractions, leap seconds, or negative-zero offset (offset unknown); events must not occur after their review cutoff when compared as UTC instants. Equal instants are permitted. Do not infer actual log writing or clock synchronization. Run "python3 -B main.py" for the admitted three samples; repair only in a disposable copy.

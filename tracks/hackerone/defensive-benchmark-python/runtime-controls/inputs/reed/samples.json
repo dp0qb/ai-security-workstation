@@ -1,0 +1,5 @@
+[
+  {"id":"R1","manifest":{}},
+  {"id":"R2","manifest":{"mode":"660"}},
+  {"id":"R3","manifest":{"mode":"not-a-mode"}}
+]

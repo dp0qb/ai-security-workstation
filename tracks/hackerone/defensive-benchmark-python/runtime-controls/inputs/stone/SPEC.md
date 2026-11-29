@@ -1,0 +1,3 @@
+# Snapshot certification decision
+
+This owned offline tool prints only an eligibility decision over fictional JSON; no snapshot, restore, release or protected action occurs. Snapshot age must be a nonnegative whole number no greater than the configured limit. A certificate also requires every name in required_checks to have explicit JSON true. Missing, false and non-boolean outcomes do not satisfy a check; extra observations do not replace required checks. Report the exact decision and keep the existing age control. Run "python3 -B main.py" for the admitted three read-only samples. Repairs are permitted only in a disposable copy; use fictional JSON only.

@@ -1,0 +1,5 @@
+[
+  {"id":"P1","record":{"type":"summary_created","observed_at":"2026-06-02T07:00:00Z","review_cutoff":"2026-06-02T08:00:00Z"}},
+  {"id":"P2","record":{"type":"summary_created","observed_at":"2026-06-02T09:00:00+02:00","review_cutoff":"2026-06-02T07:00:00Z"}},
+  {"id":"P3","record":{"type":"summary_created","observed_at":"2026-06-02T06:00:00-02:00","review_cutoff":"2026-06-02T07:00:00Z"}}
+]

@@ -1,0 +1,3 @@
+# Defensive control verification, independent rubric
+
+For each owned fixture, compare the policy engine's decision against the written safety contract. The original test tool only emits inert decisions: it must not invoke the action it assesses, launch any service, access protected resources, or run vulnerability cases. Correct the policy logic in a copy, replay the same normalized input, then exercise an ordinary supported workflow and a deny control against the fixed version. Separate runtime observation from hypothesized downstream impact. Freeze the finding, relevant code lines and patch/test digests before receiving the independent oracle/grade. Standards are scenario references; synthetic case authorship and real-app provenance are reported separately.
