@@ -1,0 +1,14 @@
+test_exact_fixture (test_check.TestConfigReview.test_exact_fixture) ... ok
+test_reject_discovered_parent_config (test_check.TestConfigReview.test_reject_discovered_parent_config) ... ok
+test_reject_duplicate_json_key (test_check.TestConfigReview.test_reject_duplicate_json_key) ... ok
+test_reject_environment_variation (test_check.TestConfigReview.test_reject_environment_variation) ... ok
+test_reject_even_harmless_unallowlisted_argument (test_check.TestConfigReview.test_reject_even_harmless_unallowlisted_argument) ... ok
+test_reject_symlink (test_check.TestConfigReview.test_reject_symlink) ... ok
+test_reject_unexpected_local_package_file (test_check.TestConfigReview.test_reject_unexpected_local_package_file) ... ok
+test_reject_valid_but_nonallowlisted_config (test_check.TestConfigReview.test_reject_valid_but_nonallowlisted_config) ... ok
+test_reject_wp_bootstrap_in_parent (test_check.TestConfigReview.test_reject_wp_bootstrap_in_parent) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.016s
+
+OK

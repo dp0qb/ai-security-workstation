@@ -1,0 +1,16 @@
+{
+  "checked_wp_cli_pin": "03d30d4138d12b4bffd8b507b82e56e129e0523f",
+  "global_config_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+  "network_isolation_verified": false,
+  "plan_sha256": "f986db2eff6ed09a31b89ed1d57007d593eb27a1837cbe7df4e66cf524fcc1b2",
+  "runtime_or_source_binary_verified": false,
+  "source_keys": [
+    "global_empty_mapping",
+    "empty_home_work_packages_cache",
+    "no_upward_project_or_wp_files",
+    "fixed_readonly_argv",
+    "exact_replacement_environment"
+  ],
+  "status": "static_plan_matches_owned_offline_policy",
+  "wp_cli_executed": false
+}

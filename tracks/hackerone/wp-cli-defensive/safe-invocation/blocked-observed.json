@@ -1,0 +1,5 @@
+{
+  "reason": "unexpected_ancestor_wp_config_or_bootstrap",
+  "status": "blocked",
+  "wp_cli_executed": false
+}
