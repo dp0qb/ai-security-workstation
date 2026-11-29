@@ -1,9 +1,9 @@
 # CISA KEV 公告修補摘要
 
-- 佇列編號：5
+- 佇列編號：6
 - CISA 目錄版本：2026.11.27
 - 發布時間（UTC）：2026-11-27T18:03:12.573300+00:00
-- 擷取時間（UTC）：2026-11-28T11:14:51.047013+00:00
+- 擷取時間（UTC）：2026-11-29T00:06:41.641959+00:00
 - 來源檔案 SHA-256：`05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d`
 - 資料來源：https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json
 - 前次目錄：`af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89`（1808 筆）

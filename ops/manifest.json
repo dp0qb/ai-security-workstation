@@ -1,7 +1,7 @@
 {
-  "run_id": "rehearsal-e0fd1fe4-547b-4aad-be83-a10c1d2a21f5",
-  "local_date_utc8": "2026-11-28",
-  "at_utc": "2026-11-28T11:14:51.047013+00:00",
+  "run_id": "kev-2026-11-29",
+  "local_date_utc8": "2026-11-29",
+  "at_utc": "2026-11-29T00:06:41.641959+00:00",
   "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
   "release": {
     "version": "2026.11.27",
@@ -16,9 +16,81 @@
   "status": "success",
   "raw_sha256": "05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d",
   "snapshot_sha256": "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89",
-  "checkpoint_sha256": "f7f0c363474d7450ab39b1e6e123d0ef81a72e5d999743fa8e6a7a0ee48df1c6",
-  "report_sha256": "f1750a411824ab43dcd691dc4d5b64c3ab23a0052707ed1d2e5c3e6927c69178",
-  "code_sha": "f040b4deb0b0d4c071cb8785ee8c1ab4ab36cb59",
-  "job_id": 5,
-  "error_code": null
+  "checkpoint_sha256": "de8eabda8a96573b60cd3924499914c81c0bd7075e48614b0d47223ff45bf083",
+  "report_sha256": "b39ed8a4ec37363cadd2b330ccee22dee56ded51e1bdc620e50b65e5b2d1c86e",
+  "code_sha": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+  "job_id": 6,
+  "error_code": null,
+  "git_blob": "605bab62c4453834e61965b3695e774f1ad7a898",
+  "state_base": "703b3911abe2446cf7bff5ea75049fd5dbe8cfd6",
+  "commands": {
+    "enqueue": {
+      "exit": 0,
+      "seconds": 0.0904,
+      "stderr_bytes": 0,
+      "stdout_sha256": "eb03798e0824ea73af60114dc1bd667ea8589de6c0a44e031fdf281b867a8b3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run": {
+      "exit": 0,
+      "seconds": 0.7176,
+      "stderr_bytes": 0,
+      "stdout_sha256": "b6bcc502247197df2121d730ebe9cc85ce8b8d2948fe25236a2422556c0ec067",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "status": {
+      "exit": 0,
+      "seconds": 0.1062,
+      "stderr_bytes": 0,
+      "stdout_sha256": "64a17bde7351ea3c31a41450ddd1e7fa7d52c3d8fd37f69894d51a7cb463b02c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checkpoint": {
+      "exit": 0,
+      "seconds": 0.0853,
+      "stderr_bytes": 0,
+      "stdout_sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "report": {
+      "exit": 0,
+      "seconds": 0.0712,
+      "stderr_bytes": 0,
+      "stdout_sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "restore2": {
+      "exit": 0,
+      "seconds": 0.0985,
+      "stderr_bytes": 0,
+      "stdout_sha256": "9fd987ec4a48fa35074901977c30a2e78a614f401426795501b7cf665f287bee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "report2": {
+      "exit": 0,
+      "seconds": 0.0772,
+      "stderr_bytes": 0,
+      "stdout_sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checkpoint2": {
+      "exit": 0,
+      "seconds": 0.0967,
+      "stderr_bytes": 0,
+      "stdout_sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "collection_outcome": "unchanged",
+  "attempt": 1,
+  "local_restore_byte_verified": true,
+  "quota_guard": {
+    "source": "root account usage page",
+    "observed_utc_approx": "2026-11-29T00:03Z",
+    "plan": "ChatGPT Pro 100",
+    "weekly_percent_left": 96,
+    "remaining_credits": 0,
+    "auto_reload": false,
+    "credit_usage_recorded": false
+  }
 }
