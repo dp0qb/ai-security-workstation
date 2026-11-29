@@ -1,0 +1,75 @@
+{
+  "observer_pid": 22,
+  "phase": "status",
+  "read_only": true,
+  "sql": {
+    "actor_note": [
+      [
+        "owned-cancel",
+        "System",
+        "owned-staff"
+      ]
+    ],
+    "integrity": "ok",
+    "order_line": [
+      [
+        "owned-cancel",
+        "Cancelled",
+        "Cancelled",
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        "owned-control",
+        "Placed",
+        "Reserved",
+        3,
+        3,
+        0,
+        1
+      ]
+    ],
+    "payment_activity": [
+      0,
+      0
+    ],
+    "status_audit": [
+      [
+        "owned-cancel",
+        "Placed",
+        "Cancelled"
+      ]
+    ],
+    "stock": [
+      [
+        1,
+        10,
+        5
+      ]
+    ]
+  },
+  "sqlite": "3.53.1",
+  "verified": true,
+  "writer": {
+    "fixture_permissions": [
+      "is_staff",
+      "order.view_order",
+      "order.change_order"
+    ],
+    "network": {
+      "effective_caps": 0,
+      "interfaces": [
+        "lo"
+      ],
+      "routes_out": 0,
+      "socket_selftest_denied": true,
+      "uid_nonroot": true
+    },
+    "status_form_get": 200,
+    "status_form_submit": 302,
+    "writer_pid": 21
+  },
+  "writer_absent": true
+}

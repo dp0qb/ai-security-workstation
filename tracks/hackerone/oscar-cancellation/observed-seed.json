@@ -1,0 +1,56 @@
+{
+  "observer_pid": 20,
+  "phase": "seed",
+  "read_only": true,
+  "sql": {
+    "actor_note": [],
+    "integrity": "ok",
+    "order_line": [
+      [
+        "owned-cancel",
+        "Placed",
+        "Reserved",
+        2,
+        2,
+        0,
+        1
+      ],
+      [
+        "owned-control",
+        "Placed",
+        "Reserved",
+        3,
+        3,
+        0,
+        1
+      ]
+    ],
+    "payment_activity": [
+      0,
+      0
+    ],
+    "status_audit": [],
+    "stock": [
+      [
+        1,
+        10,
+        5
+      ]
+    ]
+  },
+  "sqlite": "3.53.1",
+  "verified": true,
+  "writer": {
+    "network": {
+      "effective_caps": 0,
+      "interfaces": [
+        "lo"
+      ],
+      "routes_out": 0,
+      "socket_selftest_denied": true,
+      "uid_nonroot": true
+    },
+    "writer_pid": 19
+  },
+  "writer_absent": true
+}
