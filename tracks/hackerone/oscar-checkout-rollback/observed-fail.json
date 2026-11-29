@@ -1,0 +1,35 @@
+{
+  "database_mode": "read-only/query-only",
+  "observer_pid": 16,
+  "phase": "fail",
+  "read_only_observation": {
+    "allocated": 0,
+    "basket": "Open",
+    "basket_quantity": 1,
+    "lines": 0,
+    "orders": 0,
+    "payment_sources": 0,
+    "physical": 10,
+    "quick_check": "ok"
+  },
+  "sqlite": "3.53.1",
+  "verified": true,
+  "writer": {
+    "atomic_order_creates": 1,
+    "basket_pk": 1,
+    "commit_callbacks": 0,
+    "fault": [
+      "IntegrityError/order_line/sqlite_temp_trigger"
+    ],
+    "http_status": 200,
+    "network_guard": {
+      "effective_caps": 0,
+      "ordinary_uid": true,
+      "outbound_routes": 0,
+      "socket_selftest_denied": true
+    },
+    "stock_pk": 1,
+    "writer_pid": 15
+  },
+  "writer_process_absent": true
+}

@@ -1,0 +1,7 @@
+fail-writer=0
+fail-observer=0
+retry-writer=0
+retry-observer=0
+execution_ms=15971
+staging_cleanup=0
+source_and_wheel_hashes=42/42
