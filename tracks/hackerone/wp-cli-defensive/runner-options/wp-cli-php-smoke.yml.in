@@ -1,0 +1,44 @@
+name: WP-CLI fixed PHP smoke
+on:
+  push:
+    branches: [wp-cli-php-smoke-ci]
+    paths: ['.github/workflows/wp-cli-php-smoke.yml']
+permissions: {}
+jobs:
+  fixed_csv:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Verify upstream source and run a normal CSV sample
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          d="$(mktemp -d)"
+          trap 'rm -rf -- "$d"' EXIT
+          cd "$d"
+          printf 'runner_image=%s\n' "${ImageVersion:-unknown}"
+          php -n -v
+          upstream='https://raw.githubusercontent.com/wp-cli/wp-cli/03d30d4138d12b4bffd8b507b82e56e129e0523f/php/WP_CLI/Iterators/CSV.php'
+          curl --fail --silent --show-error --proto '=https' --max-time 15 --max-filesize 8192 --output CSV.php "$upstream"
+          printf '%s  CSV.php\n' '8b0b68870b947ac1467bc5a40ab13b567cbc0ee5c8c5b5a0958a5a75a3cc34c9' | sha256sum --strict --check
+          test "$(git hash-object CSV.php)" = 'd6688b5b754402bb32541c5ce6d157d42f123daa'
+          printf 'foo,bar\nbaz,qux\n' > fixture.csv
+          cat > smoke.php <<'PHP'
+          <?php
+          require __DIR__ . '/CSV.php';
+          $rows = iterator_to_array(new \WP_CLI\Iterators\CSV(__DIR__ . '/fixture.csv'));
+          if ($rows !== [['foo' => 'baz', 'bar' => 'qux']]) {
+              fwrite(STDERR, "ordinary CSV check failed\n");
+              exit(1);
+          }
+          echo "ordinary_csv_ok\n";
+          PHP
+          tool="$(command -v php)"
+          env -i PATH=/usr/bin:/bin HOME="$d" TMPDIR="$d" LC_ALL=C timeout 10s "$tool" -n \
+            -d "open_basedir=$d" -d memory_limit=64M -d allow_url_fopen=0 -d allow_url_include=0 \
+            -d disable_functions=exec,shell_exec,system,passthru,proc_open,popen,fsockopen,pfsockopen,stream_socket_client,stream_socket_server,socket_create,curl_exec \
+            smoke.php > stdout.txt 2> stderr.txt
+          test ! -s stderr.txt
+          printf 'ordinary_csv_ok\n' | cmp - stdout.txt
+          cat stdout.txt
