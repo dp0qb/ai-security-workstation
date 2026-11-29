@@ -1,0 +1,10 @@
+{
+  "commit": "03d30d4138d12b4bffd8b507b82e56e129e0523f",
+  "execution": false,
+  "php_test_suite_executed": false,
+  "status": "blocked_php_cli_unavailable",
+  "verified_sources": {
+    "php/WP_CLI/Iterators/CSV.php": "8b0b68870b947ac1467bc5a40ab13b567cbc0ee5c8c5b5a0958a5a75a3cc34c9",
+    "tests/WP_CLI/Iterators/CSVTest.php": "c9c8f5630e6118c1fc87dee37f128693ad2fb4882822c4ac1182b0f7621d40f6"
+  }
+}

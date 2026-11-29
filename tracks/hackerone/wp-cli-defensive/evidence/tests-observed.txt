@@ -1,0 +1,10 @@
+test_child_denies_before_php_when_boundary_unverified (test_runner.TestRunner.test_child_denies_before_php_when_boundary_unverified) ... ok
+test_clean_fixed_child_command_and_fixture (test_runner.TestRunner.test_clean_fixed_child_command_and_fixture) ... ok
+test_hash_mismatch_before_any_execution (test_runner.TestRunner.test_hash_mismatch_before_any_execution) ... ok
+test_missing_php_is_never_pass (test_runner.TestRunner.test_missing_php_is_never_pass) ... ok
+test_symlink_rejected (test_runner.TestRunner.test_symlink_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.006s
+
+OK
