@@ -1,0 +1,18 @@
+{
+  "elapsed_seconds": 1.376,
+  "restore_and_app_check_seconds": 0.252,
+  "clean_destination": true,
+  "disposable_source_removed_before_restore": true,
+  "snapshot_files": 2,
+  "snapshot_bytes": 401446,
+  "verified_snapshot": true,
+  "changed_copy_rejected_before_restore": true,
+  "sqlite_quick_check": "ok",
+  "restored_database_mode": "0o600",
+  "wp_readback": {
+    "draft_restored": true,
+    "attachment_relation_restored": true,
+    "attachment_inside_new_upload_root_and_content_matches": true
+  },
+  "temporary_fixture_removed": true
+}
