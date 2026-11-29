@@ -22,7 +22,7 @@
   never force or merge without approval. Preserve a previous recoverable commit.
 - Docker read-only capacity status remains limited: do not rerun history or enlarge
   workloads without separately verified per-container CPU, memory and process limits.
-- Read [Skill index](docs/v3/skills-index.zh-CN.md) and the current scoped task record.
+- Before each task, consult [long-term maintenance and integration gates](docs/v3/maintenance.zh-CN.md), then read [Skill index](docs/v3/skills-index.zh-CN.md) and the current scoped task record.
   Freeze immutable inputs, select only relevant Skills and stop when criteria are met.
   Check source integrity and reproducibility; do not mistake either for authenticity
   or authorization. Record gaps instead of filling them with inferred evidence.
