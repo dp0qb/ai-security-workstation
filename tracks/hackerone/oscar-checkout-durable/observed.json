@@ -1,0 +1,31 @@
+{
+  "basket_status": "Submitted",
+  "currency": "GBP",
+  "database_mode": "mode=ro/query_only",
+  "inventory_allocated": 1,
+  "inventory_physical": 10,
+  "line_price": "12.00",
+  "observer_pid": 17,
+  "order_count": 1,
+  "order_line_count": 1,
+  "payment_source_count": 0,
+  "sqlite": "3.53.1",
+  "sqlite_quick_check": "ok",
+  "total": "34.00",
+  "writer": {
+    "autocommit_no_outer_txn": true,
+    "basket_pk": 1,
+    "commit_callback_count": 1,
+    "http_status": 200,
+    "network_guard": {
+      "effective_caps": 0,
+      "ordinary_uid": true,
+      "outbound_routes": 0,
+      "socket_selftest_denied": true
+    },
+    "order_pk": 1,
+    "stock_pk": 1,
+    "writer_pid": 16
+  },
+  "writer_process_absent": true
+}

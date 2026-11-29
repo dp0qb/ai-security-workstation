@@ -1,0 +1,5 @@
+writer=0
+observer=0
+execution_ms=13029
+staging_cleanup=0
+source_and_wheel_hashes=42/42
