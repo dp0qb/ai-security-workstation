@@ -1,0 +1,29 @@
+{
+  "node": "v24.22.3",
+  "app_factory": "upstream createApp",
+  "isolation": {
+    "interfaces": [
+      "lo"
+    ],
+    "nonloopback_routes": 0,
+    "uid": 1000
+  },
+  "statuses": {
+    "home": 200,
+    "login": 200,
+    "create": 201,
+    "read": 200,
+    "edit": 200,
+    "same_message": 200,
+    "second_account_login": 200,
+    "nonowner_edit": 404,
+    "missing_login": 401,
+    "read_after_edit": 200
+  },
+  "sqlite_select_one": true,
+  "author_from_authenticated_account": true,
+  "actual_marsdb_after_edit": true,
+  "elapsed_ms": 2691.712,
+  "listener_closed": true,
+  "sqlite_closed": true
+}

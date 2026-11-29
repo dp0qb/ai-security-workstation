@@ -1,0 +1,1 @@
+verified_locations=77 registry_artifacts=77 lifecycle_scripts_executed=0

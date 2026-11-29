@@ -1,0 +1,4 @@
+acquisition_exit=0
+package_lifecycle_scripts=0
+integration_exit=0
+unpatched_executions=0

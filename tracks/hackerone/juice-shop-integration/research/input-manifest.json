@@ -1,0 +1,201 @@
+{
+  "cases": [
+    {
+      "id": "RC-01",
+      "file": "RC-01.txt",
+      "sha256": "632207d1585c22bd247e98e82a7c173d8222572790ba232689a19a909a5ef4ca",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            145,
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-02",
+      "file": "RC-02.txt",
+      "sha256": "55e694159585f2af2ded262782c52248c1fec4ff58d4960ccec47d5e33b61cd4",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            303,
+            331
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            240,
+            251
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-03",
+      "file": "RC-03.txt",
+      "sha256": "97165e2dc76ddc96ae06743d5bc181155b36bca14c561df6411e6761c0e59f3b",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            77,
+            102
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            105,
+            135
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-04",
+      "file": "RC-04.txt",
+      "sha256": "05c4257cf8e6d450c453f38109318f5c18b33a0b4191238391fb05c1ae74f7be",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            162,
+            180
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            109,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-05",
+      "file": "RC-05.txt",
+      "sha256": "7b4790be379b6325feefa2aab3da0ff0d34f5448b4265900cee2b10caeed785a",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            322,
+            365
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            233,
+            247
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-06",
+      "file": "RC-06.txt",
+      "sha256": "641bd34a30b94a1a775adbe8edcbf822f752594edd765ea30f972a39764eae1e",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            445,
+            489
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            191,
+            220
+          ]
+        },
+        {
+          "alias": "C",
+          "lines": [
+            240,
+            245
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-07",
+      "file": "RC-07.txt",
+      "sha256": "c7cb2a591edd06367b4283ca0e10838331183878d8943843c9b73c46f18308cf",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            253,
+            260
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            285,
+            305
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-08",
+      "file": "RC-08.txt",
+      "sha256": "1c41da56a3a74c8a853d06b113d493a34ab5324f0f0fed1f5523c9f3d55ed92d",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            8,
+            40
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            299,
+            324
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-09",
+      "file": "RC-09.txt",
+      "sha256": "c4842adacbb3bfcf892c122d43103a8bd8b4ab61a42e173fd1128c5ff2286d39",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            63,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RC-10",
+      "file": "RC-10.txt",
+      "sha256": "13d5a7f64a035e4b25a6673f257f4a1746834e3b6307cbe2e8126095b56675c6",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            63,
+            87
+          ]
+        }
+      ]
+    }
+  ],
+  "prompt": "For each excerpt decide confirmed control gap / relevant control present / unresolved. Cite one precise line or span, name the protected boundary and control condition, and bound the outcome. Score this depicted control only, not whole library. Assume standard library/API semantics and ordinary documented configuration unless excerpt states otherwise. No source discovery or execution."
+}

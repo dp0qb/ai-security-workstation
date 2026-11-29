@@ -1,0 +1,15 @@
+▶ patched policy on real Express loopback and MarsDB in-memory
+  ✔ ordinary owner edit changes one row (39.204599ms)
+measured_same_message {"status":200,"modified":1,"matched":1}
+  ✔ owner repeats current string, measure real no-op outcome (4.428894ms)
+  ✔ other role denied with unavailable parity; row not mutated (5.090496ms)
+  ✔ missing identity denied before storage (2.468813ms)
+✔ patched policy on real Express loopback and MarsDB in-memory (70.388514ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 481.374545
