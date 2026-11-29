@@ -13,4 +13,6 @@ description: Verify a defensive patch on an owned isolated application with ordi
 3. 保存固定补丁、执行版本、输入契约、最小重跑入口、状态码和存储事实、清理结果。业务通过但进程非零不得算通过；不要保存凭据或原始敏感响应。
 4. 验收：防御生效且合法业务保持；所用身份和存储证据可追；临时服务、数据和依赖边界可核对。未批准的外部目标和漏洞复现不属于此流程。
 
+涉及异步工作时，分别验证业务事务、可恢复待办、实际投递、最终业务状态与持久回执；`202`、任务 ID 或 worker 日志都不等于完成。用独立连接读回关键状态，重复投递按同一业务键核对副作用，而非按任务次数判断。按 [事务交接检查](references/field-notes.zh-CN.md) 选择必要的故障边界。
+
 [版本、实测与失败记录](references/field-notes.zh-CN.md)。
