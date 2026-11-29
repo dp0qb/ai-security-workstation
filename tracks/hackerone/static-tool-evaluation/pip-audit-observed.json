@@ -1,0 +1,24 @@
+{
+  "tool": "pip-audit 2.10.1",
+  "source": "PyPI advisory API",
+  "target": "CVE-2024-45231",
+  "rows": [
+    {
+      "version": "5.1",
+      "seconds": 3.544449,
+      "exit_code": 1,
+      "total_advisories": 41,
+      "target_matches": [
+        "PYSEC-2026-1297",
+        "PYSEC-2026-1297"
+      ]
+    },
+    {
+      "version": "5.1.1",
+      "seconds": 4.030389,
+      "exit_code": 1,
+      "total_advisories": 37,
+      "target_matches": []
+    }
+  ]
+}

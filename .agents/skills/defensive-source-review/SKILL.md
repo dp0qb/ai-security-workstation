@@ -13,4 +13,6 @@ description: Review approved source and public fixed advisories offline; identif
 3. 公开历史案例按固定版本核对厂商结论、修复范围和已披露影响；将修复、严重度与奖励分开；盲测时冻结前不读取参考。
 4. 验收：精确语句可跳转；跨文件链条能解释事实；替代解释和影响前提可复核；建议只针对已证实的控制差异。无需执行漏洞或历史攻击流程。
 
+静态工具可先给短锚点，不能代替目标数据流和实际分支的判断。固定本地规则、范围与版本，只扫描获准文本；按 [辅助复核记录](references/field-notes.zh-CN.md) 区分命中位置、适用条件、误报和漏检。依赖公告另查，不混算源码覆盖率。
+
 [版本、实测与失败记录](references/field-notes.zh-CN.md)。

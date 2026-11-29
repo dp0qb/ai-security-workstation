@@ -1,0 +1,188 @@
+{
+  "boundary": {
+    "effective_capabilities": 0,
+    "network_interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "django": "5.2.8",
+  "elapsed_s": 6.200702,
+  "exit_pg_ctl": 0,
+  "exit_postgres": 0,
+  "exit_redis": 0,
+  "oscar_commit": "d0a70850abf8e4229d4971aa7e8f4643326ec9f3",
+  "postgres": {
+    "default_transaction_isolation": "read committed",
+    "fsync": "on",
+    "listen_addresses": "127.0.0.1",
+    "server_version": "17.12 (Debian 17.12-0+deb13u1)",
+    "synchronous_commit": "on",
+    "unix_socket_directories": ""
+  },
+  "postgres_executable_hashes": {
+    "initdb": "4d3244364a5767e9dfea44907c9ffa796d522688721804b39522a7fcdc177bc8",
+    "pg_ctl": "c1e0e48b8bdba6bcfb9d7ec69968b760eae6ec96805340bc3428416e523d48c0",
+    "postgres": "d017c9d01498f3dcb99a9d8c277cdd727764237ccaf2e1cdb5ee7dca51a2c67f"
+  },
+  "postgres_init_exit": 0,
+  "postgres_listener_closed": true,
+  "psycopg": "2.9.10 (dt dec pq3 ext lo64)",
+  "python": "3.13.5",
+  "redis_listener_closed": true,
+  "redis_server_sha256": "b747f74364ce61350ce4d2cd0e38ca2eacbfa7fe6f3a2560483ab6403a2e8573",
+  "redis_version": "8.0.2",
+  "scenarios": [
+    {
+      "after_db_and_ack": {
+        "inventory": [
+          [
+            12,
+            2
+          ]
+        ],
+        "pending": 0,
+        "receipts": [
+          [
+            "shared-duplicate",
+            2
+          ]
+        ]
+      },
+      "first": {
+        "item": "1795967910954-0",
+        "job": "shared-duplicate",
+        "pid": 53,
+        "stage": "before_stock_lock"
+      },
+      "pg_blocking_pids_wait_type_state": [
+        [
+          53
+        ],
+        "Lock",
+        "active"
+      ],
+      "precommit_worker_view": {
+        "allocated": 2,
+        "stage": "holding_uncommitted"
+      },
+      "read_only_during": {
+        "inventory": [
+          [
+            12,
+            0
+          ]
+        ],
+        "pending": 2,
+        "receipts": []
+      },
+      "scenario": "same_job",
+      "second": {
+        "item": "1795967911973-0",
+        "job": "shared-duplicate",
+        "pid": 57,
+        "stage": "before_stock_lock"
+      },
+      "worker_processes": [
+        51,
+        55
+      ],
+      "worker_results": [
+        {
+          "allocated": 2,
+          "decision": "allocated",
+          "exit": 0,
+          "stage": "ack_after_commit"
+        },
+        {
+          "allocated": 2,
+          "decision": "duplicate",
+          "exit": 0,
+          "stage": "ack_after_commit"
+        }
+      ]
+    },
+    {
+      "after_db_and_ack": {
+        "inventory": [
+          [
+            12,
+            8
+          ]
+        ],
+        "pending": 0,
+        "receipts": [
+          [
+            "normal-first",
+            6
+          ],
+          [
+            "shared-duplicate",
+            2
+          ]
+        ]
+      },
+      "first": {
+        "item": "1795967913100-0",
+        "job": "normal-first",
+        "pid": 70,
+        "stage": "before_stock_lock"
+      },
+      "pg_blocking_pids_wait_type_state": [
+        [
+          70
+        ],
+        "Lock",
+        "active"
+      ],
+      "precommit_worker_view": {
+        "allocated": 8,
+        "stage": "holding_uncommitted"
+      },
+      "read_only_during": {
+        "inventory": [
+          [
+            12,
+            2
+          ]
+        ],
+        "pending": 2,
+        "receipts": [
+          [
+            "shared-duplicate",
+            2
+          ]
+        ]
+      },
+      "scenario": "distinct_jobs_same_finite_stock",
+      "second": {
+        "item": "1795967913963-0",
+        "job": "normal-second",
+        "pid": 74,
+        "stage": "before_stock_lock"
+      },
+      "worker_processes": [
+        68,
+        72
+      ],
+      "worker_results": [
+        {
+          "allocated": 8,
+          "decision": "allocated",
+          "exit": 0,
+          "stage": "ack_after_commit"
+        },
+        {
+          "allocated": 8,
+          "decision": "insufficient",
+          "exit": 0,
+          "stage": "ack_after_commit"
+        }
+      ]
+    }
+  ],
+  "stock_blob": "e9f8955221b129b5d925a2ac2d51baf59541861f",
+  "stock_source_sha256": "02a3c3fd08a4c6a6e3d488acecc26ca74f10db61ec817d98d945d51d6e1dd10b",
+  "temporary_removed": true
+}

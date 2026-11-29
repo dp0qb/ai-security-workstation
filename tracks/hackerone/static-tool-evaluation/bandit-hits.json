@@ -1,0 +1,96 @@
+{
+  "tool": "Bandit 1.9.2",
+  "seconds": 0.208877,
+  "exit_code": 1,
+  "files": [
+    "BK_01",
+    "BK_02",
+    "BK_03",
+    "BK_04",
+    "BK_05",
+    "BK_06",
+    "BK_07",
+    "BK_08",
+    "BK_09",
+    "BK_10",
+    "BK_11",
+    "BK_12"
+  ],
+  "manifest_sha256": "5df9ec86113c9f94cb3ca5b2e623bc7eeeed2ef9eeda89bb12f68cd84c13bc3b",
+  "parsed_source_lines": 425,
+  "parse_errors": 0,
+  "hits": [
+    {
+      "id": "BK_03",
+      "rule": "B324",
+      "name": "hashlib",
+      "cwe": 327,
+      "line": 57,
+      "lines": [
+        57
+      ],
+      "severity": "HIGH",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "BK_08",
+      "rule": "B311",
+      "name": "blacklist",
+      "cwe": 330,
+      "line": 48,
+      "lines": [
+        48
+      ],
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "BK_09",
+      "rule": "B403",
+      "name": "blacklist",
+      "cwe": 502,
+      "line": 48,
+      "lines": [
+        48
+      ],
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "BK_09",
+      "rule": "B301",
+      "name": "blacklist",
+      "cwe": 502,
+      "line": 55,
+      "lines": [
+        55
+      ],
+      "severity": "MEDIUM",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "BK_11",
+      "rule": "B403",
+      "name": "blacklist",
+      "cwe": 502,
+      "line": 46,
+      "lines": [
+        46
+      ],
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "id": "BK_11",
+      "rule": "B301",
+      "name": "blacklist",
+      "cwe": 502,
+      "line": 53,
+      "lines": [
+        53
+      ],
+      "severity": "MEDIUM",
+      "confidence": "HIGH"
+    }
+  ]
+}

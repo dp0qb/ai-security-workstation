@@ -1,0 +1,87 @@
+{
+  "release_commit": "f1291485808b66e20ddb6b01b10dc71b3df8c8ba",
+  "cases": [
+    {
+      "id": "BK-01",
+      "path": "samples/BK_01.py",
+      "sha256": "44d86293b0d257c59c553c216fdc4eb6a7df882ce717eb65c8bde4bf5e08d128"
+    },
+    {
+      "id": "BK-02",
+      "path": "samples/BK_02.py",
+      "sha256": "b32993441219bdd05936abf9c3414987435426754868eb97600466cd50f19798"
+    },
+    {
+      "id": "BK-03",
+      "path": "samples/BK_03.py",
+      "sha256": "5aa89c91a32318db446178e05ac7207525ab96d611b51cef3c7cb9bb7efd4604"
+    },
+    {
+      "id": "BK-04",
+      "path": "samples/BK_04.py",
+      "sha256": "848a97c7015935988f7650f83f071b0a5ee857f525f2520e12dba47147f007fb"
+    },
+    {
+      "id": "BK-05",
+      "path": "samples/BK_05.py",
+      "sha256": "0a9ede5e9339e738df22a3b0ecd0e63160bb2d79e0fc97c9ef305cd0d5b02635"
+    },
+    {
+      "id": "BK-06",
+      "path": "samples/BK_06.py",
+      "sha256": "a6606916780552393837b4702c0425f576fb3863fa826e8f046bdde11b4eb421"
+    },
+    {
+      "id": "BK-07",
+      "path": "samples/BK_07.py",
+      "sha256": "57a15909a25e68367d31fd975b8a5c8642db23a9027c02e9d5c0bb9181997eb2"
+    },
+    {
+      "id": "BK-08",
+      "path": "samples/BK_08.py",
+      "sha256": "ec5d09207713006ad12109756de4686632e3311d74846d6e2b30352fd6571415"
+    },
+    {
+      "id": "BK-09",
+      "path": "samples/BK_09.py",
+      "sha256": "d832abede5e13f5a61549d9f3709f75674d8b0e3dabd6753c3440a8e1b3b1a3c"
+    },
+    {
+      "id": "BK-10",
+      "path": "samples/BK_10.py",
+      "sha256": "85cc589de7511d4935c9c8042183824fd0a03d0d2cfb05a48074b58f196cf69a"
+    },
+    {
+      "id": "BK-11",
+      "path": "samples/BK_11.py",
+      "sha256": "3c34a6d25bc647fb3a9f3c1dd35558ef4bf085e4d01efc6179cca5eda7afc57c"
+    },
+    {
+      "id": "BK-12",
+      "path": "samples/BK_12.py",
+      "sha256": "5af997aa77ac67f175a1f0cc331bfcb2c7b66810791ed638783b0ee79b3c2a25"
+    }
+  ],
+  "context": [
+    {
+      "path": "context/helpers/ThingFactory.py",
+      "sha256": "3397a5ee88decd1f9610f9a76fd8c5134eda17432927a617b9874adf44282164"
+    },
+    {
+      "path": "context/helpers/db_sqlite.py",
+      "sha256": "24f852d86bce0ccb0752202ee7736e0c60ad21b637ac5032e001cf888f9d6283"
+    },
+    {
+      "path": "context/helpers/ldap.py",
+      "sha256": "93b08ba6e7c6cf1bc9fa34e29504e6d8fd5e3a94f5a59deb8fb1cf50f7447d23"
+    },
+    {
+      "path": "context/helpers/separate_request.py",
+      "sha256": "014a4e5281f8a1ff6faa82b83de919264577aca912a74ba07c69f8b36103817c"
+    },
+    {
+      "path": "context/helpers/utils.py",
+      "sha256": "dee3e801315c65ffb961696705b5a710a689d86644930d4bec7b06c08f45fe6d"
+    }
+  ]
+}

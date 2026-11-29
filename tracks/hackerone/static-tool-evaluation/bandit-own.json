@@ -1,0 +1,343 @@
+{
+  "tool": "Bandit 1.9.2",
+  "seconds": 0.221993,
+  "exit_code": 1,
+  "parsed_source_lines": 266,
+  "parse_errors": 0,
+  "files": [
+    "app_setup.py",
+    "broker.py",
+    "run.py",
+    "worker.py"
+  ],
+  "hits": [
+    {
+      "file": "app_setup.py",
+      "line": 25,
+      "rule": "B106",
+      "name": "hardcoded_password_funcarg",
+      "severity": "LOW",
+      "confidence": "MEDIUM"
+    },
+    {
+      "file": "app_setup.py",
+      "line": 42,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 5,
+      "rule": "B404",
+      "name": "blacklist",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 13,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 15,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 16,
+      "rule": "B603",
+      "name": "subprocess_without_shell_equals_true",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 20,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "broker.py",
+      "line": 32,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 10,
+      "rule": "B404",
+      "name": "blacklist",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 32,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 41,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 53,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 55,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 55,
+      "rule": "B324",
+      "name": "hashlib",
+      "severity": "HIGH",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 64,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 79,
+      "rule": "B603",
+      "name": "subprocess_without_shell_equals_true",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 93,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 98,
+      "rule": "B603",
+      "name": "subprocess_without_shell_equals_true",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 107,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 111,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 112,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 115,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 118,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 120,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 124,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 128,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 131,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 134,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 136,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 140,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 143,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 149,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 150,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "run.py",
+      "line": 161,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 16,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 19,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 21,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 28,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 34,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 43,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    },
+    {
+      "file": "worker.py",
+      "line": 49,
+      "rule": "B101",
+      "name": "assert_used",
+      "severity": "LOW",
+      "confidence": "HIGH"
+    }
+  ]
+}
