@@ -1,0 +1,224 @@
+{
+  "elapsed_seconds": 21.827,
+  "isolation": {
+    "uid": 1000,
+    "effective_caps": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "ipv4_routes": 0,
+    "non_loopback_ipv6_routes": 0
+  },
+  "checked_core_files": 6,
+  "http": {
+    "a_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "b_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "b_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "control_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "control_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "a_admin_before": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "b_admin_before": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "control_admin_before": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_settings_after_demotion": {
+      "http_status": 403
+    },
+    "a_profile_after_demotion": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "b_settings_after_demotion": {
+      "http_status": 403
+    },
+    "b_profile_after_demotion": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_profile_for_signout": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_signout": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "a_profile_after_signout": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "b_profile_after_a_signout": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_fresh_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_fresh_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "a_fresh_profile_before_revoke": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "a_fresh_profile_after_revoke": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "b_profile_after_revoke": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "control_admin_after_revoke": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "new_login_after_revoke_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "new_login_after_revoke_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "new_profile_after_revoke": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "old_session_after_password_rotation": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "previous_password_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "previous_password_rejected": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "previous_password_no_session": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "rotated_password_form": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "rotated_password_login": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "rotated_password_profile": {
+      "http_status": 200,
+      "page_matches": true
+    },
+    "rotated_session_after_explicit_revoke": {
+      "http_status": 302,
+      "redirect_path_matches": true
+    },
+    "control_final": {
+      "http_status": 200,
+      "page_matches": true
+    }
+  },
+  "application_session_counts": {
+    "before": {
+      "subject_sessions": 2,
+      "control_sessions": 1,
+      "subject_role": [
+        "administrator"
+      ]
+    },
+    "after_demotion": {
+      "subject_sessions": 2,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_signout": {
+      "subject_sessions": 1,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "before_revoke": {
+      "subject_sessions": 2,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_revoke": {
+      "subject_sessions": 0,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_new_login": {
+      "subject_sessions": 1,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_password_rotation": {
+      "subject_sessions": 1,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_rotated_password_login": {
+      "subject_sessions": 2,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    },
+    "after_explicit_final_revoke": {
+      "subject_sessions": 0,
+      "control_sessions": 1,
+      "subject_role": [
+        "subscriber"
+      ]
+    }
+  },
+  "logs": {
+    "http_status_lines": 35,
+    "php_diagnostic_lines": 0
+  },
+  "server_stopped": true,
+  "fixture_removed": true
+}
