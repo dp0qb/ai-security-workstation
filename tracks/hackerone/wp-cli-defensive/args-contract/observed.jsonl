@@ -1,0 +1,6 @@
+{"mode":"default","case":"late-output-flag","positional":["cli","version"],"command_options":{"format":"json"},"runtime_options":{"color":false}}
+{"mode":"default","case":"early-negation","positional":["cli","version"],"command_options":{"format":"json"},"runtime_options":{"color":false}}
+{"mode":"default","case":"synthetic-unrecognized-leading-option","positional":["cli","version"],"command_options":{"display-mode":"summary","format":"json"},"runtime_options":[]}
+{"mode":"strict","case":"late-output-flag","positional":["cli","version"],"command_options":{"color":false,"format":"json"},"runtime_options":{"color":true}}
+{"mode":"strict","case":"early-negation","positional":["cli","version"],"command_options":{"format":"json"},"runtime_options":{"color":false}}
+{"mode":"strict","case":"synthetic-unrecognized-leading-option","positional":["cli","version"],"command_options":{"format":"json"},"runtime_options":[]}
