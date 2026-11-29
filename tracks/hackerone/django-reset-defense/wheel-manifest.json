@@ -1,0 +1,26 @@
+[
+  {
+    "n": "Django",
+    "version": "5.2.8",
+    "filename": "django-5.2.8-py3-none-any.whl",
+    "sha256": "37e687f7bd73ddf043e2b6b97cfe02fcbb11f2dbb3adccc6a2b18c6daa054d7f",
+    "size": 8289692,
+    "source": "https://files.pythonhosted.org/packages/5e/3d/a035a4ee9b1d4d4beee2ae6e8e12fe6dee5514b21f62504e22efcbd9fb46/django-5.2.8-py3-none-any.whl"
+  },
+  {
+    "n": "asgiref",
+    "version": "3.10.0",
+    "filename": "asgiref-3.10.0-py3-none-any.whl",
+    "sha256": "aef8a81283a34d0ab31630c9b7dfe70c812c95eba78171367ca8745e88124734",
+    "size": 24050,
+    "source": "https://files.pythonhosted.org/packages/17/9c/fc2331f538fbf7eedba64b2052e99ccf9ba9d6888e2f41441ee28847004b/asgiref-3.10.0-py3-none-any.whl"
+  },
+  {
+    "n": "sqlparse",
+    "version": "0.5.3",
+    "filename": "sqlparse-0.5.3-py3-none-any.whl",
+    "sha256": "cf2196ed3418f3ba5de6af7e82c694a9fbdbfecccdfc72e281548517081f16ca",
+    "size": 44415,
+    "source": "https://files.pythonhosted.org/packages/a9/5c/bfd6bd0bf979426d405cc6e71eceb8701b148b16c21d2dc3c261efc61c7b/sqlparse-0.5.3-py3-none-any.whl"
+  }
+]

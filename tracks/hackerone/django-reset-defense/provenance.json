@@ -1,0 +1,40 @@
+{
+  "tag": "5.2.8",
+  "upstream_commit": "47fe39af56ecd0ad73b9c7562511015e96b91b80",
+  "historical_patch": "8c35a0a903fd979e3262fe300ca084ffbfb300d6",
+  "skills_repo_revision": "c62cdd40e26be66de5251d45ce39fae5164612ce",
+  "skills_git_blobs": [
+    [
+      "defensive-source-review",
+      "513d68537beb90fdf8b30da57b818c53cbbf28fd"
+    ],
+    [
+      "evidence-handoff",
+      "e3d88b74942796bc2d5c2f5dbb09a9286ca4d4b0"
+    ],
+    [
+      "defensive-patch-verification",
+      "f35ad20809c5cc9cf064ddb6ec0b5f3f08b557fd"
+    ]
+  ],
+  "reviewed_source_git_blobs": [
+    {
+      "name": "forms",
+      "git_blob_official": "cd028870270ad9c4b6bbdbdb6cd1a040424cd540",
+      "git_blob_runtime": "cd028870270ad9c4b6bbdbdb6cd1a040424cd540",
+      "exact": true
+    },
+    {
+      "name": "views",
+      "git_blob_official": "cd810a1edc72a937eb16296e7a0d984d0e98b58e",
+      "git_blob_runtime": "cd810a1edc72a937eb16296e7a0d984d0e98b58e",
+      "exact": true
+    },
+    {
+      "name": "urls",
+      "git_blob_official": "699ba6179a6bfd14f92af5ab92408a19ac1c8e76",
+      "git_blob_runtime": "699ba6179a6bfd14f92af5ab92408a19ac1c8e76",
+      "exact": true
+    }
+  ]
+}
