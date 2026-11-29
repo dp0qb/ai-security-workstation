@@ -1,0 +1,7 @@
+ZH
+Starlette 1.7.0 修正了跨域响应的缓存标记。普通响应保留已有的 Vary 项并加入 Origin；如果响应会随来源变化，即使请求没带 Origin，也要标记这一点。预检还会按请求的方法、头字段和私有网络请求标记区分响应。这样，遵守 Vary 的共享缓存知道哪些响应不能互用。添加标记不会授予跨域权限。这些结论来自公开发布记录和源码，尚未在浏览器或实际缓存中验证。
+
+EN
+Starlette 1.7.0 changes how its CORS middleware tells shared caches to distinguish responses. PR #3516 adds Origin to Vary without dropping existing values, including for ordinary requests with no Origin when the origin policy varies the response. PR #3517 makes preflight responses vary by Origin, the requested method and headers, and the private-network request flag.
+
+A cache that honors Vary can keep those responses separate rather than treating them as interchangeable. Listing these fields grants no permissions; the middleware's cache metadata is not server-side authorization. This review is based on the public release and source, not a browser or live-cache test.

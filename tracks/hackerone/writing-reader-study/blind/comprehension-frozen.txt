@@ -1,0 +1,25 @@
+Anonymous first-pass comprehension, prior to reference check. Independent model reader, not a human reader study. Reconstructing from each block only.
+
+A ZH:
+1. 一般回應的 Vary 保留已有欄位並增加 Origin，若來源策略會影響變體，普通請求即使沒給 Origin 也包括。
+2. 來源、預檢要求的方法、預檢要求的標頭、及私有網路請求欄位；文中給四項標頭原名。
+3. 只給遵守 Vary 的共享快取分變體，不授予跨域權限，也不負責伺服器驗證或授權。
+4. 只讀公開版本與原始碼，未做瀏覽器或即時快取執行。
+
+A EN:
+1. Ordinary responses keep existing Vary fields and include Origin when the origin policy can vary responses, including a request with none.
+2. Vary names Origin and three request-control fields: method, headers, and private-network request.
+3. Lists cache variation inputs, not permissions or server authentication/authorization.
+4. Public release and source only; no browser run or live-cache evidence.
+
+B ZH:
+1. 普通回應保留原 Vary 並增加 Origin；若回應依來源變，即使無 Origin 請求欄位仍標記。
+2. 明寫方法、頭字段、私有網路請求標記；「還會」可能暗示沿用 Origin，但沒有把 Origin 明列為預檢變體之一。
+3. 合規共享快取將變體分開，這不授予跨域權限；沒有明寫伺服器身份驗證或授權的獨立限制。
+4. 只看公開發佈資訊和源碼，不含瀏覽器或真實快取驗證。
+
+B EN:
+1. Preserve existing Vary and add Origin to ordinary responses, including absent Origin if origin policy gives distinct results.
+2. Origin, requested method, requested headers, private-network request flag. Only short descriptions for the last three, not their field names.
+3. A separating hint for compliant caches, not permission or server-side authorization. Server authentication is not named separately.
+4. Public release and source reading only; no browser or live-cache test.

@@ -1,0 +1,172 @@
+{
+  "cache_proxy_baseline_config_test_exit": 0,
+  "cache_status_source": "Nginx upstream_cache_status plus callee count",
+  "cases": [
+    {
+      "accept_encoding": "identity",
+      "cache_status": "MISS",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 1,
+      "variant": "plain",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 1,
+      "variant": "plain",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "MISS",
+      "gzip": false,
+      "responded_with_origin_allowance": true,
+      "status": 200,
+      "upstream_counter": 2,
+      "variant": "allowed",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": true,
+      "status": 200,
+      "upstream_counter": 2,
+      "variant": "allowed",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "MISS",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 3,
+      "variant": "unlisted",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 3,
+      "variant": "unlisted",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "gzip",
+      "cache_status": "MISS",
+      "gzip": true,
+      "responded_with_origin_allowance": true,
+      "status": 200,
+      "upstream_counter": 4,
+      "variant": "allowed",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "gzip",
+      "cache_status": "HIT",
+      "gzip": true,
+      "responded_with_origin_allowance": true,
+      "status": 200,
+      "upstream_counter": 4,
+      "variant": "allowed",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 1,
+      "variant": "plain",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": true,
+      "status": 200,
+      "upstream_counter": 2,
+      "variant": "allowed",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    },
+    {
+      "accept_encoding": "identity",
+      "cache_status": "HIT",
+      "gzip": false,
+      "responded_with_origin_allowance": false,
+      "status": 200,
+      "upstream_counter": 3,
+      "variant": "unlisted",
+      "vary": [
+        "accept-encoding",
+        "origin"
+      ]
+    }
+  ],
+  "elapsed_s": 0.368001,
+  "fees": "no new services or installs; precise metering unknown",
+  "hits": 7,
+  "listeners_removed": true,
+  "misses": 4,
+  "network_boundary": {
+    "effective_capabilities": 0,
+    "interfaces": [
+      "lo"
+    ],
+    "ordinary_uid": true,
+    "routes_out": 0
+  },
+  "pre_fix_executed": false,
+  "proxy_shutdown_exit": 0,
+  "python": "3.12.14",
+  "scope": "owned loopback public synthetic ordinary GET only",
+  "starlette": "1.7.0",
+  "starlette_cors_sha256": "fce9d679b52dd9670f38216daacdcab159c6995cdb5256ee5162dc58d25a5c4f",
+  "starlette_wheel_members": 41,
+  "temporary_removed": true,
+  "upstream_requests": 4,
+  "uvicorn": "0.52.1"
+}

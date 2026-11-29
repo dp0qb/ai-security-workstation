@@ -1,0 +1,8 @@
+You are writing two short pieces for a security engineering reader. Use only the public facts below. Do not browse, add facts, invent tests or discuss the writing process. Use concrete subject/action/result, lead with what changed, integrate useful limitations only where needed, do not imply an exploit or incidence. First output a Chinese engineering update (about 160–240 Chinese characters). Then output an English engineering review note (about 100–150 words). Label sections ZH and EN. Do not output anything else.
+
+Public facts (F1–F5):
+F1. Starlette 1.7.0 release includes merged PR #3516 and #3517, which adjust cache variation metadata in the CORS middleware.
+F2. PR #3516 adds Origin to Vary for ordinary responses while preserving existing Vary fields; this also applies to ordinary requests without an Origin header when the middleware's origin policy varies responses.
+F3. PR #3517 makes preflight Vary cover Origin, Access-Control-Request-Method, Access-Control-Request-Headers and Access-Control-Request-Private-Network; listing a field does not grant permission.
+F4. Vary tells a compliant shared cache which request fields separate variants. CORS cache metadata is not server authentication or authorization.
+F5. These are public release and source observations; this fact sheet contains no browser run, live cache result, exploit or production incident. Sources: https://github.com/Kludex/starlette/releases/tag/1.7.0 ; https://github.com/Kludex/starlette/pull/3516 ; https://github.com/Kludex/starlette/pull/3517 .
