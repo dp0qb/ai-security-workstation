@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "profiles": {
+    "source": [
+      "defensive-source-review",
+      "evidence-handoff"
+    ],
+    "historical": [
+      "defensive-source-review",
+      "independent-defense-benchmark",
+      "evidence-handoff"
+    ],
+    "application": [
+      "defensive-patch-verification",
+      "defensive-source-review"
+    ],
+    "blind": [
+      "independent-defense-benchmark",
+      "defensive-source-review"
+    ],
+    "session": [
+      "owned-app-session-lifecycle",
+      "defensive-patch-verification"
+    ],
+    "resume": [
+      "evidence-handoff"
+    ],
+    "runtime": [
+      "user-runtime-management"
+    ],
+    "wp-baseline": [
+      "wp-cli-offline-baseline"
+    ]
+  },
+  "managed_directory": ".agents/skills"
+}

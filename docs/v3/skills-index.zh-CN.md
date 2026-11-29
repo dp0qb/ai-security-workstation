@@ -31,3 +31,15 @@
 ## 在使用的研发分支增加
 
 - [user-runtime-management](../../.agents/skills/user-runtime-management/SKILL.md)：普通用户、发行版信任链、最小工具与独立前缀恢复。Dot 显式读取及手工流程复用已观察；新的 Skill 自动发现与无缓存新 VM 恢复未验证。不改正式分支的索引。
+
+## 2026-11-29 研究能力整合 · 1.0
+
+复读 V3 索引和当前研发分支实际内容：另有 [WP-CLI 既有基线](../../.agents/skills/wp-cli-offline-baseline/SKILL.md)、[自有会话生命周期](../../.agents/skills/owned-app-session-lifecycle/SKILL.md)；原隔离 E2E Skill 保留。KEV、配置练习、运行时、会话及证据交接均原样复用。新增范围：
+
+|缺口|路由|保留边界|
+|---|---|---|
+|源码、短语句、跨文件因果及厂商历史修复|[defensive-source-review](../../.agents/skills/defensive-source-review/SKILL.md)|不替代授权或运行事实|
+|自有应用业务控制、防御补丁与真实组件对照|[defensive-patch-verification](../../.agents/skills/defensive-patch-verification/SKILL.md)|既有会话专项和运行时仍单独按需加载|
+|独立选题、冻结评分与错误分析|[independent-defense-benchmark](../../.agents/skills/independent-defense-benchmark/SKILL.md)|已有 E2E 证据与报告工程仍作为例子与交接|
+
+统一入口和有增量才更新的规则见 [研发闭环](research-workflow.zh-CN.md)。此索引属于研发分支；不合并生产分支或改排程。
