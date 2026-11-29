@@ -1,0 +1,11 @@
+Independent Dot cloud task: PASS, 2026-11-29 UTC
+Pinned tooling commit a438102b1ba9bd4b5fb7cfe01899f1703852f8e8
+restore.py Git blob 01e2581f9412f0e7989f778ec881e645c11de55f
+Used --offline-cache with two fixed Debian packages and a new private prefix.
+User ID 1000, restore exit 0.
+PHP 8.4.28 (cli) (built: Nov 18 2026 10:55:31) (NTS)
+Built by Debian
+php executable sha256 17e0140bb4d405893952f4ad016533a1a8fde974ab4197204f003b7561f51d09
+libargon2 sha256 94b5c0be9d7f09f1b4550ff15422d2ac8a6392c3471c88b93ee0370698388097
+Independent temporary prefix removed; no network, installation, or CSV rerun.
+Scope: fresh task and fresh prefix with existing package cache, not a new empty VM with no package cache.
