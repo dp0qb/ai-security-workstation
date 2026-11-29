@@ -1,0 +1,3 @@
+# 中文可粘贴提示词
+
+在官方 Codex Cloud 托管端为 AI Security Workstation 准备一个独立私人 WP-CLI 防御实验环境，不修改既有环境或生产自动化。优先复用已具备 Ubuntu 24.04 / PHP 8.3 的批准模板。仅在当前支持的官方准备阶段，使用现有批准的已签名 Ubuntu noble / noble-updates / noble-security 官方发行源安装 php8.3-cli、php8.3-curl、composer。不安装 PHPUnit，不使用 Docker，不加 PPA，不运行第三方安装脚本。如基础系统不是 Ubuntu 24.04、官方源/候选版本/签名链不能核实、需要额外权限/费用、或无法使新运行任务断网，请停止并指出具体阻塞，不扩大网络或权限。无外部目标、无凭据/VPN/自配代理；不执行 Composer install/update、WP-CLI 功能或 WordPress。准备完成后关闭公共、包管理器与附加域名单；新任务用 verify-runtime.sh 只在本地检查 PHP 8.3 CLI、ext-curl、Composer 和准确包版本，保留来源、版本、退出码和未知费用。准备任务不运行后续实验；另开独立实验任务，用固定 WP-CLI v2.12.0 SHA 和隔离运行器执行唯一良性 CSV 用例。

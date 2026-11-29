@@ -1,0 +1,2 @@
+bash_syntax_exit=0
+local_baseline_exit=69
