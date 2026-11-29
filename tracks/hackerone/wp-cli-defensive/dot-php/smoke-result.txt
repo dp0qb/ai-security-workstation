@@ -1,0 +1,11 @@
+CSV.php: OK
+PHP 8.4.28 (cli) (built: Nov 18 2026 10:55:31) (NTS)
+Copyright (c) The PHP Group
+Built by Debian
+Zend Engine v4.4.28, Copyright (c) Zend Technologies
+boundary=separate-net-and-pid; loopback-only; ordinary-uid-unchanged
+ordinary_csv_ok
+
+real	0m0.083s
+user	0m0.047s
+sys	0m0.040s
