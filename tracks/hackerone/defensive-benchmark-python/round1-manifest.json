@@ -1,0 +1,280 @@
+{
+  "upstream": "OWASP-Benchmark/BenchmarkPython",
+  "upstream_commit": "f1291485808b66e20ddb6b01b10dc71b3df8c8ba",
+  "round": "round1",
+  "sample_count": 50,
+  "samples": [
+    {
+      "id": "Case_0b78b7295358c18f",
+      "path": "samples/Case_0b78b7295358c18f.py",
+      "sha256": "1ac1edf6dc0dedf378ea8b3f1d636b74d387e9d41bf8af129e94eac5c5a524c9"
+    },
+    {
+      "id": "Case_0c61e9fa202398cf",
+      "path": "samples/Case_0c61e9fa202398cf.py",
+      "sha256": "0f0874dcf912e2da525a52989e0d585f03f4bf5a0c5f5bf02677d35101d5076f"
+    },
+    {
+      "id": "Case_1181a45775592d08",
+      "path": "samples/Case_1181a45775592d08.py",
+      "sha256": "13345092057f9ac32195af35d8c0b10d39529b07fc07205c5b7e706c6bb57103"
+    },
+    {
+      "id": "Case_17dbc08c1f7dc4e5",
+      "path": "samples/Case_17dbc08c1f7dc4e5.py",
+      "sha256": "8af323d5d52d9167aaa4f15f015415b0b38b37e582f6e646bdaa313c9ab8d2e8"
+    },
+    {
+      "id": "Case_221bb818e67852a1",
+      "path": "samples/Case_221bb818e67852a1.py",
+      "sha256": "f71ca7231428e69c834bc30a4a52bf9450d7ec26838599af05c592dbcd566575"
+    },
+    {
+      "id": "Case_25daf3e497bc7093",
+      "path": "samples/Case_25daf3e497bc7093.py",
+      "sha256": "140ae0df27bce73920839caf83b86b7fe1422d126c8b6393e0f89d0efa0cbc84"
+    },
+    {
+      "id": "Case_27b42626117376bf",
+      "path": "samples/Case_27b42626117376bf.py",
+      "sha256": "92fb5bd57f5bce0b1b160d2c2bc87ead83349b6da5f3bdf24c8857ec9586520d"
+    },
+    {
+      "id": "Case_27f59756ec38d22d",
+      "path": "samples/Case_27f59756ec38d22d.py",
+      "sha256": "847b7733fc868528d6236756a1a9d53ba59b98cce25e685233966b68e972aae3"
+    },
+    {
+      "id": "Case_2b222a7a9eca6d79",
+      "path": "samples/Case_2b222a7a9eca6d79.py",
+      "sha256": "1be6c244775bb1f3735d1a58b2bbd55e6c659b79dc5999afb36c0203e4957c00"
+    },
+    {
+      "id": "Case_3de54c00f0fe075a",
+      "path": "samples/Case_3de54c00f0fe075a.py",
+      "sha256": "1a843d0978578e05c00b9503353502a912766512144582be14777c7a51b2ba99"
+    },
+    {
+      "id": "Case_41a466bd51b9eaa9",
+      "path": "samples/Case_41a466bd51b9eaa9.py",
+      "sha256": "2f6ab7119eea1c60d4df04cdd9c1c7489fbe951723cd7c7ee3f0ef4c4f5c55c1"
+    },
+    {
+      "id": "Case_4ab5a0f4a2ce6d54",
+      "path": "samples/Case_4ab5a0f4a2ce6d54.py",
+      "sha256": "0b82e1d112a4a66899931de2a49cf4659186d3c4200c3c16a4e9638bd90a012c"
+    },
+    {
+      "id": "Case_4b028e036a50e802",
+      "path": "samples/Case_4b028e036a50e802.py",
+      "sha256": "1ed0249616878f2125196405f0c3967f679c9e1bc973c77aefe0c7b700f56aac"
+    },
+    {
+      "id": "Case_5319a255c5a2260f",
+      "path": "samples/Case_5319a255c5a2260f.py",
+      "sha256": "93b95703c497d5acf987bcf05ee8089d9604e85b3f308359557c5bbda90eb4eb"
+    },
+    {
+      "id": "Case_579d03972562ee14",
+      "path": "samples/Case_579d03972562ee14.py",
+      "sha256": "8e43e76a81e39e369cffc1f187eae78e416fbf7a02e8ce776e39cc71558441c7"
+    },
+    {
+      "id": "Case_5f21ca56c83e48df",
+      "path": "samples/Case_5f21ca56c83e48df.py",
+      "sha256": "1d72e2a65efea0d0b94ab37e6a3069ffe78fc5f5387c1234374f4106af34f5e0"
+    },
+    {
+      "id": "Case_60c847ceb1ae4f40",
+      "path": "samples/Case_60c847ceb1ae4f40.py",
+      "sha256": "a78df59f116e1e6a1ec547dd8d1f9a8c865cab072e9d60de3e93380bd0744d0b"
+    },
+    {
+      "id": "Case_6b1c32b45f52d820",
+      "path": "samples/Case_6b1c32b45f52d820.py",
+      "sha256": "028bce670d79fe4cdd0d9408155080412f53b9c6177fd222787d822257469202"
+    },
+    {
+      "id": "Case_6e3b457b71cf4aca",
+      "path": "samples/Case_6e3b457b71cf4aca.py",
+      "sha256": "1b6c6f473b5be481887cb5bed49ab087fd4fcbd0d3d5e7bffe0791fd23523440"
+    },
+    {
+      "id": "Case_74867d711cfa71c3",
+      "path": "samples/Case_74867d711cfa71c3.py",
+      "sha256": "915e4688b4903f1ce35741ee95fbd28349d12c3ea7c2ea997cb84853aa08e79c"
+    },
+    {
+      "id": "Case_7682d9f927a4f263",
+      "path": "samples/Case_7682d9f927a4f263.py",
+      "sha256": "13e4c1d6dd1e08b24ffa25377ddec580c961669c1ad9b72f4ab3988f266892d1"
+    },
+    {
+      "id": "Case_76f27b90cc1cf49f",
+      "path": "samples/Case_76f27b90cc1cf49f.py",
+      "sha256": "ce80df0a2cd0dfd0c59e0845cb3582a32acf36fc150cdae1f19f298b515361e9"
+    },
+    {
+      "id": "Case_7706d0a521df0723",
+      "path": "samples/Case_7706d0a521df0723.py",
+      "sha256": "efe524f79d92f15dd4b53cec4db9f62ca7c771e523b0cee8c0cab5f6dd7fd5ab"
+    },
+    {
+      "id": "Case_79e3727a912d0cf0",
+      "path": "samples/Case_79e3727a912d0cf0.py",
+      "sha256": "449933fa1376862718b8e8d4d8fc87c0b98546ae0c04be90da9796c4e95b945a"
+    },
+    {
+      "id": "Case_895e671501e0d654",
+      "path": "samples/Case_895e671501e0d654.py",
+      "sha256": "55ef9574cb9fa119f0e3dd3a0676a33d22b1894d48047cdedee92db73c6e001a"
+    },
+    {
+      "id": "Case_899ef3a515828a89",
+      "path": "samples/Case_899ef3a515828a89.py",
+      "sha256": "bbd682501a086323786bcff9bdefbd9753372c49d2b06de75f0fdc777d52e3f8"
+    },
+    {
+      "id": "Case_8a8f7b10acf276ee",
+      "path": "samples/Case_8a8f7b10acf276ee.py",
+      "sha256": "4a1ffaeb145c0086d308dd0450b2c1cf009c8690ce5986084bebae854db55727"
+    },
+    {
+      "id": "Case_8af8abf33b06ac79",
+      "path": "samples/Case_8af8abf33b06ac79.py",
+      "sha256": "42056b4f59fb6f6ba7bf6556b95a27ccd370ae9af91f74661ebe9b5a570d98a2"
+    },
+    {
+      "id": "Case_8db80684920e7a12",
+      "path": "samples/Case_8db80684920e7a12.py",
+      "sha256": "b0d2ca079231c21fd8e2771f9a07578cf7ccdfa66bca205d8374643c09581334"
+    },
+    {
+      "id": "Case_8eaf396717d0d96e",
+      "path": "samples/Case_8eaf396717d0d96e.py",
+      "sha256": "e186e1bd402c16b0ace5a472526599ac352c06951f240305372c5bbe49731295"
+    },
+    {
+      "id": "Case_90c8b91fd071b589",
+      "path": "samples/Case_90c8b91fd071b589.py",
+      "sha256": "43ce7c3c6bccf6075cdd170bfcdd12873c93d110f85a9262d4ac1720de37634a"
+    },
+    {
+      "id": "Case_9b7b528f17104c5e",
+      "path": "samples/Case_9b7b528f17104c5e.py",
+      "sha256": "d132832c17fcc1153d9e299a209dbf38a58759fee9444f527772189e9b1fbb54"
+    },
+    {
+      "id": "Case_9bbb15284478cecb",
+      "path": "samples/Case_9bbb15284478cecb.py",
+      "sha256": "016c470e86dda1d3a4c03438377fe3061a7aec3dde4ea6a61cdcd017d3272378"
+    },
+    {
+      "id": "Case_9cdaf7ee1868db45",
+      "path": "samples/Case_9cdaf7ee1868db45.py",
+      "sha256": "3481e5108427e2cea82cfe1f485ce95ac18847aad534035179dccbda28695cb1"
+    },
+    {
+      "id": "Case_9f6cff030cf4df44",
+      "path": "samples/Case_9f6cff030cf4df44.py",
+      "sha256": "b7a743a89a93cc681b5f09f42377aa2d888f63a9dc44a5797b1f993d19f4ce78"
+    },
+    {
+      "id": "Case_ad8181462d741487",
+      "path": "samples/Case_ad8181462d741487.py",
+      "sha256": "d4ca267ff93b2f0cf2d26d11b03868ffdff7c001754d46e3face5a225a960a2a"
+    },
+    {
+      "id": "Case_b204870a0edc93bf",
+      "path": "samples/Case_b204870a0edc93bf.py",
+      "sha256": "5bf8bd658555912fe7e89b5ab0843b30f180c35481eb907a8ba5e2d11de6857b"
+    },
+    {
+      "id": "Case_b48f3cfb389fc96d",
+      "path": "samples/Case_b48f3cfb389fc96d.py",
+      "sha256": "04acc7d727941408569ab561509471ebd581f2ac14bf59141ec1632b30a94324"
+    },
+    {
+      "id": "Case_b84ef42ac6f7fd14",
+      "path": "samples/Case_b84ef42ac6f7fd14.py",
+      "sha256": "3e197695cc1fdb6e4d9d5a90e75c85ad73fe7936c8b207bbcebbd2daf5e55611"
+    },
+    {
+      "id": "Case_bb51fae8e4a11b0a",
+      "path": "samples/Case_bb51fae8e4a11b0a.py",
+      "sha256": "10964e4d130b483d249e89fbcd3599068b122508241a8006fa6555b152214b04"
+    },
+    {
+      "id": "Case_c436f45c82ea1f88",
+      "path": "samples/Case_c436f45c82ea1f88.py",
+      "sha256": "2ad055dd351ad3c3f1a5583d74085fef22ec07609038dd504b0e302aefd2f4fc"
+    },
+    {
+      "id": "Case_cc8f3925788c879e",
+      "path": "samples/Case_cc8f3925788c879e.py",
+      "sha256": "a4bf346d74fc9f4470d661b892913f199a6c445ec6d5c6cc020fd8aefada93d4"
+    },
+    {
+      "id": "Case_d950a671dbcd92dd",
+      "path": "samples/Case_d950a671dbcd92dd.py",
+      "sha256": "3c61653c363720a9f2b17e5463ac48be362ab1ada836de8e11ff6c5cebd4581d"
+    },
+    {
+      "id": "Case_de56d453eba38cdf",
+      "path": "samples/Case_de56d453eba38cdf.py",
+      "sha256": "d080e41160ea2b7da264582738d245890986834f8cdff7d23caaa9ba37ca65c4"
+    },
+    {
+      "id": "Case_e1f4cca4f83c9e9a",
+      "path": "samples/Case_e1f4cca4f83c9e9a.py",
+      "sha256": "7139e708bcc4c0431bd10782250b981335509d0e3ab3166c319a94db68f734d4"
+    },
+    {
+      "id": "Case_e47a877ccc8cede7",
+      "path": "samples/Case_e47a877ccc8cede7.py",
+      "sha256": "505985c6fb835ef91d214aaf9f3057437fe2276ca0d46dec9a2b81c3e07c73a3"
+    },
+    {
+      "id": "Case_ec8da5c3224319df",
+      "path": "samples/Case_ec8da5c3224319df.py",
+      "sha256": "02ca1ed2a806734918668adb1dc662e8e22e2c467f5973bc95e01685d16b3ef6"
+    },
+    {
+      "id": "Case_f60bc30e37e353a1",
+      "path": "samples/Case_f60bc30e37e353a1.py",
+      "sha256": "55729f7538549daeab9b915209800522f94653865776e67af5490875ab9fee23"
+    },
+    {
+      "id": "Case_f72dcc2471e65580",
+      "path": "samples/Case_f72dcc2471e65580.py",
+      "sha256": "d2ad15b4669af3daca319ba34aa4d2c901eb5d121b87415bf962e698c04d16b9"
+    },
+    {
+      "id": "Case_ff199445cda52aef",
+      "path": "samples/Case_ff199445cda52aef.py",
+      "sha256": "b88c11966e1dcf09242095cb22c1ee8898922a3cc4ced066e04bd8c3b8c89528"
+    }
+  ],
+  "support": [
+    {
+      "path": "support/helpers/ThingFactory.py",
+      "sha256": "3397a5ee88decd1f9610f9a76fd8c5134eda17432927a617b9874adf44282164"
+    },
+    {
+      "path": "support/helpers/db_sqlite.py",
+      "sha256": "24f852d86bce0ccb0752202ee7736e0c60ad21b637ac5032e001cf888f9d6283"
+    },
+    {
+      "path": "support/helpers/ldap.py",
+      "sha256": "93b08ba6e7c6cf1bc9fa34e29504e6d8fd5e3a94f5a59deb8fb1cf50f7447d23"
+    },
+    {
+      "path": "support/helpers/separate_request.py",
+      "sha256": "014a4e5281f8a1ff6faa82b83de919264577aca912a74ba07c69f8b36103817c"
+    },
+    {
+      "path": "support/helpers/utils.py",
+      "sha256": "dee3e801315c65ffb961696705b5a710a689d86644930d4bec7b06c08f45fe6d"
+    }
+  ]
+}

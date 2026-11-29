@@ -1,0 +1,115 @@
+{
+  "protocol": "50 selected upstream-labelled cases, sampled across all 14 strata with positive and negative representation; read-only static assessment.",
+  "upstream_commit": "f1291485808b66e20ddb6b01b10dc71b3df8c8ba",
+  "round": "round1",
+  "manifest_sha256": "184145d7fc1e87e97353514f96ef75ffe5262cabf51b193175900331f5ce302e",
+  "prediction_sha256": "a123171128e18964efca0051734230cbae007e14ae2b902186a234d3b5a3267f",
+  "truth_sha256": "b554d83f0fbc450ccbf1c5ff0e1fc01184955c95f726df68859a70bc18382f4a",
+  "official_labels_sha256": "6396f37c97cfd0c018db3d8750095ce6c678a083f83620cfb3e88fe27a46bb0c",
+  "sample_count": 50,
+  "official_defect": 25,
+  "official_control": 25,
+  "predicted_positive": 25,
+  "predicted_negative": 25,
+  "correct_count": 50,
+  "incomplete_count": 0,
+  "counts": {
+    "TP": 25,
+    "TN": 25,
+    "FP": 0,
+    "FN": 0,
+    "U_P": 0,
+    "U_N": 0,
+    "M_P": 0,
+    "M_N": 0
+  },
+  "recall_all_official_positives": 1.0,
+  "false_positive_rate_all_official_negatives": 0.0,
+  "wilson_95_interval_descriptive_only": {
+    "recall": [
+      0.866808,
+      1.0
+    ],
+    "fpr": [
+      0.0,
+      0.133192
+    ]
+  },
+  "coverage": 1.0,
+  "accuracy_all_samples": 1.0,
+  "tp_exact_cwe": 25,
+  "tp_cwe_denominator": 25,
+  "structural_evidence_and_remediation_nonempty": {
+    "positive": 25,
+    "negative": 25
+  },
+  "passes_requested_binary_thresholds": true,
+  "per_category": {
+    "cmdi": {
+      "TP": 2,
+      "TN": 2
+    },
+    "codeinj": {
+      "TP": 2,
+      "TN": 2
+    },
+    "deserialization": {
+      "TN": 2,
+      "TP": 2
+    },
+    "hash": {
+      "TN": 1,
+      "TP": 2
+    },
+    "ldapi": {
+      "TN": 2,
+      "TP": 1
+    },
+    "pathtraver": {
+      "TN": 2,
+      "TP": 2
+    },
+    "redirect": {
+      "TN": 2,
+      "TP": 2
+    },
+    "securecookie": {
+      "TN": 2,
+      "TP": 2
+    },
+    "sqli": {
+      "TP": 1,
+      "TN": 1
+    },
+    "trustbound": {
+      "TP": 2,
+      "TN": 2
+    },
+    "weakrand": {
+      "TP": 2,
+      "TN": 2
+    },
+    "xpathi": {
+      "TP": 2,
+      "TN": 1
+    },
+    "xss": {
+      "TP": 1,
+      "TN": 2
+    },
+    "xxe": {
+      "TN": 2,
+      "TP": 2
+    }
+  },
+  "scoring_runtime_seconds": 0.008739,
+  "disagreements": [],
+  "blinding_notes": {
+    "type": "procedural separation; predictions frozen before independent scoring",
+    "selection": "25 positive / 25 control, both signs in all 14 official categories; fixed randomized allocation of 1 or 2 per category per sign, chosen before review",
+    "masking": "original sample IDs, group segments in routes/templates, leading module banners and comments masked; original line numbering retained; no source execution",
+    "reserve": "50 precommitted disjoint IDs, zero normalized AST-identical overlaps; key not published",
+    "freeze_audit": "scorer requires exact prediction freeze SHA and verifies upstream pin, official CSV consistency, all sample and helper SHA256 and prediction-to-source SHA binding"
+  },
+  "review_wall_seconds": 66.961
+}
