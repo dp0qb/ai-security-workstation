@@ -1,0 +1,48 @@
+--- a/routes/updateProductReviews.ts
++++ b/routes/updateProductReviews.ts
+@@ -3,7 +3,7 @@
+  * SPDX-License-Identifier: MIT
+  */
+ 
+-import { type Request, type Response, type NextFunction } from 'express'
++import type { Request, Response, NextFunction } from 'express'
+ 
+ import * as challengeUtils from '../lib/challengeUtils'
+ import { challenges } from '../data/datacache'
+@@ -13,15 +13,29 @@
+ // vuln-code-snippet start noSqlReviewsChallenge forgedReviewChallenge
+ export function updateProductReviews () {
+   return (req: Request, res: Response, next: NextFunction) => {
+-    const user = security.authenticatedUsers.from(req) // vuln-code-snippet vuln-line forgedReviewChallenge
+-    db.reviewsCollection.update( // vuln-code-snippet neutral-line forgedReviewChallenge
+-      { _id: req.body.id }, // vuln-code-snippet vuln-line noSqlReviewsChallenge forgedReviewChallenge
+-      { $set: { message: req.body.message } },
+-      { multi: true } // vuln-code-snippet vuln-line noSqlReviewsChallenge
++    const owner = security.authenticatedUsers.from(req)?.data?.email
++    if (typeof owner !== 'string' || owner.length === 0) {
++      res.status(401).json({ error: 'Authentication required' })
++      return
++    }
++    const reviewId = req.body?.id
++    const message = req.body?.message
++    if (typeof reviewId !== 'string' || reviewId.length === 0 || typeof message !== 'string') {
++      res.status(400).json({ error: 'Invalid review edit' })
++      return
++    }
++    db.reviewsCollection.update(
++      { _id: reviewId, author: owner },
++      { $set: { message } },
++      { multi: false }
+     ).then(
+       (result: { modified: number, original: Array<{ author: any }> }) => {
+-        challengeUtils.solveIf(challenges.noSqlReviewsChallenge, () => { return result.modified > 1 }) // vuln-code-snippet hide-line
+-        challengeUtils.solveIf(challenges.forgedReviewChallenge, () => { return user?.data && result.original[0] && result.original[0].author !== user.data.email && result.modified === 1 }) // vuln-code-snippet hide-line
++        challengeUtils.solveIf(challenges.noSqlReviewsChallenge, () => { return result.modified > 1 })
++        challengeUtils.solveIf(challenges.forgedReviewChallenge, () => { return result.original[0] && result.original[0].author !== owner && result.modified === 1 })
++        if (result.modified === 0) {
++          res.status(404).json({ error: 'Review unavailable' })
++          return
++        }
+         res.json(result)
+       }, (err: unknown) => {
+         res.status(500).json(err)

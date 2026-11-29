@@ -1,0 +1,15 @@
+(node:17) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+✔ negative verifier decision: unauthorized without touching account/session/counter state (7.899839ms)
+✔ normal verifier decision: account lookup, saving the counter and issuing a session in order (5.094755ms)
+✔ verifier exception: route rejects promise and does not write state or mint session (3.54642ms)
+✔ normal verifier decision but missing local account: unauthorized with no writes (2.781817ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 309.702599

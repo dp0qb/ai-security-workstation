@@ -1,0 +1,1 @@
+Original blob agrees with local pinned source; diff applied to clean scratch and matched patched.ts byte-for-byte.

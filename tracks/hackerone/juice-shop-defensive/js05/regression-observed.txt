@@ -1,0 +1,12 @@
+✔ authorized owner keeps the ordinary single-record edit (2.443625ms)
+✔ a different authenticated reviewer cannot modify the owned row (0.444948ms)
+✔ no identity is denied before any storage call (0.250946ms)
+✔ an ordinary unavailable review has the same client result as nonownership (0.365861ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.628994

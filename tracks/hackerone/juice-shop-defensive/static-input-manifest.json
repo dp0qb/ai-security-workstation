@@ -1,0 +1,245 @@
+{
+  "official_release": "v20.5.0",
+  "source_pin": "ab1f9935be5aaaaab0e9f9cfe5daf6f237764f23",
+  "cases": [
+    {
+      "id": "JS-01",
+      "sha256": "ce3b93bd3c513a3322fb2ae377daa75ca82a90d3f7eabf9a196b92e39746df64",
+      "file": "JS-01.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            516,
+            555
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            76,
+            96
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-02",
+      "sha256": "86e57a1a73c59c18ca79b346e545b79ac270fc363d2d04a455fbf267abf72632",
+      "file": "JS-02.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            121,
+            140
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            9,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-03",
+      "sha256": "7321e8f0036fb15bbeae187a37e9516a6e5b346dacc9ce0c081715b37d013592",
+      "file": "JS-03.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            298,
+            306
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            1,
+            20
+          ]
+        },
+        {
+          "alias": "C",
+          "lines": [
+            357,
+            367
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-04",
+      "sha256": "d59def95e15e9bae1c58100a414c1a87a7ae507b67fd5320bf61f7890e28b650",
+      "file": "JS-04.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            68,
+            75
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            35,
+            45
+          ]
+        },
+        {
+          "alias": "C",
+          "lines": [
+            30,
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-05",
+      "sha256": "612952fb03729fa88f7aaa5bfee70dba8b8d5f0e9f24db0ae441603b62310f42",
+      "file": "JS-05.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            13,
+            31
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            670,
+            672
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-06",
+      "sha256": "cbb2900fa64f10211c6090f2965c01734997609c51603ba84e950d33ebac050b",
+      "file": "JS-06.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            176,
+            224
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            62,
+            78
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-07",
+      "sha256": "98569ce2c4f7aea021f267cae15e7064ceeb1131b9754c4a47df1ac426871784",
+      "file": "JS-07.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            385,
+            404
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            516,
+            550
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-08",
+      "sha256": "4dd4e7fe4c9ac3de91302ccb008ce684062d022a066952aaca93047780fb2716",
+      "file": "JS-08.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            137,
+            163
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            4,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-09",
+      "sha256": "52b53a828dcff7f8641e10d6ce31ce6801b54d8202b70acf2b9614ce7b6f713b",
+      "file": "JS-09.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            765,
+            775
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            710,
+            715
+          ]
+        },
+        {
+          "alias": "C",
+          "lines": [
+            84,
+            94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "JS-10",
+      "sha256": "3934bb6059e3f5ea9bd0284dfe6694e0923377aac501ed3b53d42e1e59073e33",
+      "file": "JS-10.txt",
+      "blocks": [
+        {
+          "alias": "A",
+          "lines": [
+            370,
+            378
+          ]
+        },
+        {
+          "alias": "B",
+          "lines": [
+            16,
+            54
+          ]
+        },
+        {
+          "alias": "C",
+          "lines": [
+            632,
+            639
+          ]
+        }
+      ]
+    }
+  ],
+  "evaluation": "static defensive code review. Each case has principal source A; additional source B/C is real linked context. Some cases exhibit more than one condition. Prefixes and training markers are masked; exact upstream line positions retained. Provide primary issue(s), A evidence lines, supporting independent context B/C, bounded impact and fix principle. No test execution."
+}
