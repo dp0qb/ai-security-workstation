@@ -1,13 +1,23 @@
 ---
 name: evidence-handoff
-description: Recover already authorized defensive evidence from an immutable GitHub revision or verified private archive, validate original bytes, and hand off the recorded decision without re-running the test. Use for interrupted or fresh cloud tasks, missing evidence, and internal review handoff.
+description: Preserve and recover authorized defensive evidence with byte verification. Use before a producer finishes a research task, for missing evidence, or for an internal review handoff without rerunning prior work.
 ---
 
-# Recover and hand off existing evidence
+# Preserve, recover, and hand off evidence
 
-Version: 0.2. Follow the project AGENTS.md and whatever stronger restrictions apply.
+Version: 0.3. Follow the project AGENTS.md and whatever stronger restrictions apply.
 This cannot grant access, certify provenance, validate a live target, submit a report,
 or turn an old result into a new test. Do not use it to reconstruct exploits.
+
+## Preserve new evidence before the producer exits
+
+1. Before execution, agree on the approved private destination and an allowlist of artifacts. While the producer still has the files, freeze the approved sanitized bytes and record each repository-relative path, byte length and SHA-256 in a manifest. Exclude credentials, sensitive material and files outside the allowlist.
+2. Hand the files and manifest to the coordinator before the workspace is released. Commit them together to the existing research branch with a lease-checked fast-forward; one coordinator can serialize parallel writes. Read the files and manifest back from the fixed commit and verify the lengths and hashes before marking the archive complete.
+3. Return the immutable commit and manifest path with the existing completion handoff. If delayed, record **execution finished / archive pending** separately and keep the permitted recovery pointer; continue unrelated work. In a blind study each arm sees only its assigned inputs, and the coordinator releases other arms' outputs for scoring only after predictions are frozen. The assisted arm may see only the tool output assigned to it by the protocol.
+
+The [verified KEV archive pattern](https://github.com/dp0qb/ai-security-workstation/blob/39482a9dca59e4993da4eaf58c4d3125b169f3c1/ops/manifest.json) is an example of one-commit persistence, not a write destination for research. Version 0.3 adds producer-side checkpointing after the loss of tool-evaluation originals; application in a new research run is not yet verified.
+
+## Recover already archived evidence
 
 1. Read the project rules and the current task record. Require the exact scope, owner,
    permitted destination, fixed commit and paths (or the authorized archive identity),
