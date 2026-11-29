@@ -6,3 +6,9 @@
 - 运行：`python3 -B recovery.py NATIVE_APP VERIFIED_PHP_PREFIX`。使用同目录的 `regression.py` 护栏、`recovery.php` 应用读回和 [结果](recovery-evidence.json)。首次把重复登记附件路径的返回值错误认成失败；改成用 `get_attached_file()` 直接验证 WordPress 已经保存的路径，最终通过。
 - 工程建议：同一时点保存数据库与上传目录，另管理固定的应用版本、配置和密钥，定期在空目录做应用级读回。若将来需要持久备份，先分别决定保留时间、删除责任、加密和密钥保管；清单需保存在不与备份共写的位置或另行验证来源。同目录的 SHA-256 适合检测偶发变更，不能证明对抗共写篡改。
 - 这是本机暂停写入后的合成小样本，未验长期保留、加密、异机恢复、并发写入快照或生产容量，耗时也不能视为生产 RTO。此入口不是生产备份系统。本阶段到此结束，不扩大到真实或敏感数据。
+
+## 恢复后、放行流量前：核对账号与撤销记录
+
+全库恢复会带回快照时点的用户元数据。WordPress 核心的[浏览器会话](https://developer.wordpress.org/reference/classes/wp_user_meta_session_tokens/get_sessions/)和[应用密码](https://developer.wordpress.org/reference/classes/wp_application_passwords/get_user_application_passwords/)分别从用户元数据读取。快照可能早于后续撤销；记录回退不等于旧凭据可用，实际认证还取决于当前密钥、有效期和账号设置。本次未验证回滚后的认证行为，不列为漏洞。
+
+恢复后先保持隔离，用独立保存的变更记录核对快照时点之后的停用、降权、凭据轮换和撤销。按已有授权补做受影响账号的更新，分别确认浏览器会话和应用密码，不以其中一项替代另一项。记录不全或状态无法核对时，不放行流量，交值班负责人处理。仅保存核对结果，不记录凭据。此为人工运维检查，不改变恢复脚本执行行为。
