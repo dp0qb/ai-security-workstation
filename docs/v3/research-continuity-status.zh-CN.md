@@ -97,3 +97,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 16:10 监督接续
 
 [Django → Celery 跨模块交接](../../tracks/hackerone/django-celery-commit-handoff/REPORT.zh-CN.md)：实际两个提交各投递一次，事务回滚无投递；不同数据库连接的 worker 和独立复核进程以同业务键确认两条订单及两条回执。是内存传输的不同线程，不是生产跨进程；正常控制证明，不是已证漏洞。下一项按第三方 Import Export 的独立参考作应用级运行与专业工具协作。CISA 已在 15:10 核验，不再旁查。
+
+## 2026-11-30 · 16:40 监督接续
+
+[Django Import Export](../../tracks/hackerone/django-import-export-confirmation/REPORT.zh-CN.md)：真实 BookAdmin 两步 CSV，预览 0、确认 2、含非法日期不新增。Bandit 扫描 3 文件 2046 LOC，两项同一标记点，固定依赖代码的输出语境复核后未确认漏洞。首次测试架错误一次恢复、原件保留。下一项仍用这个第三方应用，但换到不同的一步管理导入批量边界。CISA 只读当日已查，不重复。

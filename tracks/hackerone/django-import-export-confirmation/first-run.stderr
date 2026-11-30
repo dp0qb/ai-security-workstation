@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/rd1640/archive/check.py", line 44, in <module>
+    assert type(app) is BookAdmin and app.get_import_resource_classes()[0] is BookResource
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: BaseImportMixin.get_import_resource_classes() missing 1 required positional argument: 'request'

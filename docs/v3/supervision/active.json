@@ -736,19 +736,47 @@
       "execution_id": "dot:django-import-export-confirmation-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T08:42:14.765Z",
-      "last_progress_at": "2026-11-30T08:42:14.765Z",
+      "last_progress_at": "2026-11-30T08:45:03.293Z",
       "deadline_at": "2026-11-30T09:08:14.765Z",
-      "state": "running",
-      "stage": "install fixed public packages and execute scoped upstream Book admin CSV flow",
+      "state": "completed",
+      "stage": "upstream Book import runtime and scoped Bandit JSON; first fixture error recovered once",
       "finish_condition": "official version pinned, maintainers' normal preview and confirmation test context, real persisted state after validation failure and business success, raw static tool output with contextual verdict",
+      "checkpoint": {
+        "path": "tracks/hackerone/django-import-export-confirmation/manifest.json"
+      },
+      "next": "one-step admin vs same validation controls in one real batch",
+      "retry_policy": "one ordinary supported reversible recovery",
+      "recovery_attempts": 1,
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T08:40:25+00:00",
+      "result": {
+        "elapsed_seconds": 0.059869,
+        "preview_persisted": 0,
+        "confirmed_rows": 2,
+        "invalid_rows_added": 0,
+        "tool_scanned_loc": 2046,
+        "bandit_hits": 2,
+        "distinct_locations": 1,
+        "observed_defects": 0
+      }
+    },
+    {
+      "task_id": "django-import-export-single-step-batch-20261130",
+      "execution_id": "dot:django-import-export-single-step-batch-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T08:45:03.293Z",
+      "last_progress_at": "2026-11-30T08:45:03.293Z",
+      "deadline_at": "2026-11-30T10:45:03.293Z",
+      "state": "pending_resume",
+      "stage": "one-step path pinned from upstream, no new test running",
+      "finish_condition": "normal two-row batch commits, mixed valid/invalid batch leaves zero new rows with configured transaction and validation rollback; actual admin path and independent SQLite readback",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "fetch approved upstream source and ordinary deps; use no credentials, no external targets",
+      "next": "reuse installed/reconstructible source and hashed deps; no rerun of prior two-step CSV tests",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
-      "notice_required": false,
-      "resume_trigger": "2026-11-30T08:40:25+00:00"
+      "notice_required": false
     }
   ]
 }
