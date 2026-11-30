@@ -1,0 +1,51 @@
+{
+  "spec_version": 1,
+  "task_id": "supervisor-drill-20261130-01",
+  "incident_id": "supervisor-drill-20261130-01-exit17",
+  "source_commit": "6c0abaf2f84c6c52cd2109a8608e2ae7e3bff765",
+  "trigger": {
+    "kind": "scheduled platform wake",
+    "scheduled_utc": "2026-11-30T02:05:00+00:00",
+    "context_version": "5ec40272b1d01577d7d0b38d3a441dddf9adcd485c436dac4a1e93c820ab677d"
+  },
+  "observed_failure": {
+    "process_pid": 7,
+    "observed_at": "2026-11-30T02:02:03.978+00:00",
+    "exit_code": 17,
+    "stderr_bytes": 0,
+    "stdout_bytes": 0,
+    "cause": "synthetic active-checkpoint.txt deliberately absent"
+  },
+  "analysis": "Absent synthetic checkpoint caused the original program to terminate. Supervisor found the terminal entry even though original worker was not running.",
+  "executor": "Dot cloud Python standard library; first connection offline, reattached once successfully to the same cloud",
+  "recovery_attempts": 1,
+  "recovery": {
+    "started_utc": "2026-11-30T02:07:08.017+00:00",
+    "finished_utc": "2026-11-30T02:07:08.054+00:00",
+    "elapsed_seconds": 0.036289,
+    "restored_bytes": 24,
+    "fixture_sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
+    "stdout_sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
+    "exit": 0,
+    "stderr_bytes": 0,
+    "verified": true,
+    "temporary_directory_cleaned": true
+  },
+  "duplicate_concurrent_work_started": false,
+  "other_work": "CISA, separate audit and weekly report unchanged",
+  "human_action": false,
+  "new_paid_service": false,
+  "exact_included_quota": "unknown",
+  "accepted_checks": [
+    "actual scheduled callback",
+    "detected recorded exit without original worker",
+    "normal reattachment after initially unavailable cloud",
+    "one real checkpoint recovery and program execution",
+    "archive read-back before notification"
+  ],
+  "not_verified": [
+    "native task failure/cancellation subscriptions",
+    "identification of missing terminal evidence for every provider",
+    "project-native push notifications"
+  ]
+}

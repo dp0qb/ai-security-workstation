@@ -6,8 +6,8 @@
       "kind": "harmless_supervisor_drill",
       "incident_id": "supervisor-drill-20261130-01-exit17",
       "started_at": "2026-11-30T02:02:03.940+00:00",
-      "last_progress_at": "2026-11-30T02:02:03.978+00:00",
-      "stage": "load synthetic checkpoint",
+      "last_progress_at": "2026-11-30T02:07:08.054+00:00",
+      "stage": "test completed; notification reserved",
       "finish_condition": "exit 0 plus exact restored hash",
       "deadline_at": "2026-11-30T04:02:03+00:00",
       "checkpoint": {
@@ -15,8 +15,8 @@
         "sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
         "bytes": 24
       },
-      "next": "one restore from archived checkpoint in a fresh isolated temp directory",
-      "state": "terminal_unreconciled",
+      "next": "notify once; return supervision to idle cadence if no active work",
+      "state": "recovered",
       "observation": {
         "process_pid": 7,
         "observed_at": "2026-11-30T02:02:03.978+00:00",
@@ -25,10 +25,23 @@
         "stdout_bytes": 0,
         "cause": "synthetic active-checkpoint.txt deliberately absent"
       },
-      "recovery_attempts": 0,
+      "recovery_attempts": 1,
       "retry_policy": "single_fixture_checkpoint_restore",
       "notify_after_drill": true,
-      "notification_state": "not_sent"
+      "notification_state": "send_intent",
+      "recovery_result": {
+        "started_utc": "2026-11-30T02:07:08.017+00:00",
+        "finished_utc": "2026-11-30T02:07:08.054+00:00",
+        "elapsed_seconds": 0.036289,
+        "restored_bytes": 24,
+        "fixture_sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
+        "stdout_sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
+        "exit": 0,
+        "stderr_bytes": 0,
+        "verified": true,
+        "temporary_directory_cleaned": true
+      },
+      "receipt": "docs/v3/supervision/supervisor-drill-20261130-01.json"
     }
   ]
 }
