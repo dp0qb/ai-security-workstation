@@ -1,0 +1,41 @@
+{
+  "click": "8.5.1",
+  "matches": 6,
+  "seconds": 0.004613,
+  "cases": {
+    "all_sources": {
+      "exit": 0,
+      "value": 6,
+      "source": "COMMANDLINE",
+      "type": "int"
+    },
+    "no_arg": {
+      "exit": 0,
+      "value": 4,
+      "source": "ENVIRONMENT",
+      "type": "int"
+    },
+    "no_env": {
+      "exit": 0,
+      "value": 5,
+      "source": "DEFAULT_MAP",
+      "type": "int"
+    },
+    "only_code": {
+      "exit": 0,
+      "value": 3,
+      "source": "DEFAULT",
+      "type": "int"
+    },
+    "same_as_default": {
+      "exit": 0,
+      "value": 3,
+      "source": "COMMANDLINE",
+      "type": "int"
+    },
+    "env_invalid": {
+      "exit": 2,
+      "handler_calls": 0
+    }
+  }
+}

@@ -213,16 +213,40 @@
       "execution_id": "dot:click-source-provenance-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:13:07.120Z",
-      "last_progress_at": "2026-11-30T03:13:07.120Z",
+      "last_progress_at": "2026-11-30T03:14:39.847Z",
       "deadline_at": "2026-11-30T04:13:07.120Z",
-      "state": "running",
-      "stage": "independent documented expectations and fixed local Click study",
+      "state": "completed",
+      "stage": "Click wheel six fixture comparison completed",
       "finish_condition": "verify five benign precedence cases against official source and runtime evidence",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/click-option-provenance/manifest.json"
       },
-      "next": "Symfony vendor context, DRF independent preparation if needed",
+      "next": "Symfony native user-space dependency path",
       "retry_policy": "one ordinarily supported retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "fixed_version": "8.5.1",
+        "matches": 6,
+        "unexpected": 0,
+        "invalid_input_handler_calls": 0
+      }
+    },
+    {
+      "task_id": "symfony-contextual-analysis-20261130",
+      "execution_id": "dot:symfony-contextual-analysis-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T03:14:39.847Z",
+      "last_progress_at": "2026-11-30T03:14:39.847Z",
+      "deadline_at": "2026-11-30T04:49:39.847Z",
+      "state": "running",
+      "stage": "recover official fixed project and assess Composer platform dependencies",
+      "finish_condition": "compare warnings against same public code with actual Symfony vendor and framework context, or document precise missing official prerequisites and advance independent work",
+      "checkpoint": {
+        "path": "tracks/hackerone/symfony-control-review/manifest.json"
+      },
+      "next": "run DRF reference/source prep independently if any dependency is deferred",
+      "retry_policy": "one ordinary supported retry",
       "recovery_attempts": 0,
       "notice_required": false
     }
