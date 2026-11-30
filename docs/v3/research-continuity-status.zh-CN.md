@@ -63,3 +63,8 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - [pip 离线完整性闸门](../../tracks/hackerone/pip-offline-hash-gate/REPORT.zh-CN.md)：匹配摘要落盘 30 文件，不匹配退出 1 且落盘 0。例行成果纳入周报。
 
 没有后台进程正在运行。下一项是独立池归还和再借出，见[滚动队列](rolling-defensive-queue.zh-CN.md)。
+
+
+## 2026-11-30 · 12:40 研发与分支治理并行
+
+[SQLAlchemy 连接池](../../tracks/hackerone/sqlalchemy-pool-reset/REPORT.zh-CN.md)已实跑：同一物理连接借用四次，12 个池事件；未提交行归还时回滚，正式提交独立读回。已提交的连接专属临时表不能靠事务回滚消失，本地用显式清理验证。普通结果纳入周报。本提交是既有研发接续，不是分支归档或治理草稿的一部分。

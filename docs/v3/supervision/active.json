@@ -472,16 +472,43 @@
       "execution_id": "dot:sqlalchemy-pool-reset-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:15:22.361Z",
-      "last_progress_at": "2026-11-30T04:15:22.361Z",
+      "last_progress_at": "2026-11-30T04:42:40.796Z",
       "deadline_at": "2026-11-30T06:00:22.361Z",
-      "state": "pending_resume",
-      "stage": "proposed transfer from restore-domain to ordinary connection reuse; no process",
+      "state": "completed",
+      "stage": "12:40 pool connection study executed and independently verified; archive verified separately from branch cleanup",
       "finish_condition": "same underlying borrowed connection with normal commit and rollback/event observations from local SQLite; no external network",
+      "checkpoint": {
+        "path": "tracks/hackerone/sqlalchemy-pool-reset/manifest.json"
+      },
+      "next": "independent Jinja output contract",
+      "retry_policy": "one ordinary supported retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T04:40:25+00:00",
+      "result": {
+        "leases_on_same_connection": 4,
+        "pool_events": 12,
+        "uncommitted_row_absent_after_return": true,
+        "committed_row_visible": true,
+        "owned_temp_state_requires_explicit_cleanup": true,
+        "elapsed_seconds": 0.003317
+      }
+    },
+    {
+      "task_id": "jinja-output-contract-20261130",
+      "execution_id": "dot:jinja-output-contract-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T04:42:40.796Z",
+      "last_progress_at": "2026-11-30T04:42:40.796Z",
+      "deadline_at": "2026-11-30T05:57:40.796Z",
+      "state": "pending_resume",
+      "stage": "no process running; next independent output boundary fixture",
+      "finish_condition": "constant benign sample round trips under HTML and JSON output contracts without external service",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "verify reference and use real owned pool and isolated database",
-      "retry_policy": "one ordinary supported retry",
+      "next": "directly verify third-party fixed source and documented normal data",
+      "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false
     }

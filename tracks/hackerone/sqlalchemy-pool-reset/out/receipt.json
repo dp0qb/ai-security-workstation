@@ -1,0 +1,93 @@
+{
+  "sqlalchemy": "2.0.58",
+  "sqlite": "3.53.1",
+  "physical_connection_reused": true,
+  "leases": 4,
+  "inside_uncommitted": [
+    "initial",
+    "discarded"
+  ],
+  "independent_read_during": [
+    "initial"
+  ],
+  "independent_read_after_return": [
+    "initial"
+  ],
+  "next_borrow_rows": [
+    "initial"
+  ],
+  "committed_temp_state_survived_rollback_reset": true,
+  "temp_state_absent_after_explicit_cleanup": true,
+  "independent_final_rows": [
+    "initial",
+    "committed"
+  ],
+  "pool_events": [
+    {
+      "event": "checkout",
+      "stage": "setup",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "reset",
+      "stage": "setup",
+      "dbapi_in_transaction": false,
+      "transaction_was_reset": false
+    },
+    {
+      "event": "checkin",
+      "stage": "setup",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "checkout",
+      "stage": "uncommitted",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "reset",
+      "stage": "uncommitted",
+      "dbapi_in_transaction": false,
+      "transaction_was_reset": true
+    },
+    {
+      "event": "checkin",
+      "stage": "uncommitted",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "checkout",
+      "stage": "reborrow",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "reset",
+      "stage": "reborrow",
+      "dbapi_in_transaction": false,
+      "transaction_was_reset": false
+    },
+    {
+      "event": "checkin",
+      "stage": "reborrow",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "checkout",
+      "stage": "confirm",
+      "dbapi_in_transaction": false
+    },
+    {
+      "event": "reset",
+      "stage": "confirm",
+      "dbapi_in_transaction": false,
+      "transaction_was_reset": true
+    },
+    {
+      "event": "checkin",
+      "stage": "confirm",
+      "dbapi_in_transaction": false
+    }
+  ],
+  "fixture_cleanup": true,
+  "seconds": 0.003317
+}
