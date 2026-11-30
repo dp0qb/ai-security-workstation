@@ -545,11 +545,11 @@
       "task_id": "django-streaming-atomic-boundary-20261130",
       "execution_id": "dot:django-streaming-atomic-boundary-20261130",
       "kind": "owned_defensive_reliability_research",
-      "started_at": "2026-11-30T05:13:29.977Z",
-      "last_progress_at": "2026-11-30T05:13:29.977Z",
-      "deadline_at": "2026-11-30T06:53:29.977Z",
-      "state": "pending_resume",
-      "stage": "queued for real Django request and stream readback; no background process",
+      "started_at": "2026-11-30T05:41:35.588Z",
+      "last_progress_at": "2026-11-30T05:41:35.588Z",
+      "deadline_at": "2026-11-30T06:06:35.588Z",
+      "state": "running",
+      "stage": "cloud attached; running dated offline Django test-client and SQLite fixture",
       "finish_condition": "operational phases for transaction ownership, lazy stream execution, and rows independently read; no listener",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
@@ -557,7 +557,8 @@
       "next": "pin official Django source and expected transaction contract",
       "retry_policy": "one ordinary supported retry",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T05:40:25+00:00"
     }
   ]
 }
