@@ -54,6 +54,25 @@
         "verified": true
       },
       "idle_supervision_next": "2026-12-01T10:00:00+08:00"
+    },
+    {
+      "task_id": "django-file-retirement-20261130",
+      "execution_id": "dot:django-file-retirement-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T02:12:00.405Z",
+      "last_progress_at": "2026-11-30T02:12:00.405Z",
+      "deadline_at": "2026-11-30T03:22:00.405Z",
+      "stage": "freeze dependency and application acceptance cases",
+      "state": "in_progress",
+      "finish_condition": "Real Django FileSystemStorage and SQLite, ordinary document retirement and rollback, one interrupted cleanup handoff, independent state check and immutable GitHub evidence",
+      "checkpoint": {
+        "base": "8609f3fc0078390522c447893b8fbcba4ada3f37",
+        "focus": "owned synthetic document retirement; no service access"
+      },
+      "next": "prepare fixed runtime and run real-component lifecycle; preserve before exit",
+      "retry_policy": "one ordinary reversible recovery if needed within existing cost and scope",
+      "recovery_attempts": 0,
+      "notification_state": "not_sent"
     }
   ]
 }
