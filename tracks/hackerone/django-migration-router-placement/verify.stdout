@@ -1,0 +1,1 @@
+{"separate_process": true, "actual": {"default": {"business_table": 0, "migration_rows": 1, "business_rows": []}, "intake": {"business_table": 1, "migration_rows": 1, "business_rows": ["owned-seed"]}}}

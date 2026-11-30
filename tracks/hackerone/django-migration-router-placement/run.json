@@ -1,0 +1,69 @@
+{
+  "django": "5.2.8",
+  "sqlite": "3.53.1",
+  "stdout": {
+    "default": "Operations to perform:\n  Apply all migrations: placement\nRunning migrations:\n  Applying placement.0001_initial... OK\n",
+    "intake": "Operations to perform:\n  Apply all migrations: placement\nRunning migrations:\n  Applying placement.0001_initial... OK\n"
+  },
+  "routes": [
+    {
+      "alias": "default",
+      "model": "intake",
+      "allow": false
+    },
+    {
+      "alias": "intake",
+      "model": "intake",
+      "allow": true
+    }
+  ],
+  "setup": {
+    "default": {
+      "tables": [
+        "django_migrations",
+        "sqlite_sequence"
+      ],
+      "history": [
+        "0001_initial"
+      ],
+      "rows": null
+    },
+    "intake": {
+      "tables": [
+        "django_migrations",
+        "placement_intake",
+        "sqlite_sequence"
+      ],
+      "history": [
+        "0001_initial"
+      ],
+      "rows": []
+    }
+  },
+  "final": {
+    "default": {
+      "tables": [
+        "django_migrations",
+        "sqlite_sequence"
+      ],
+      "history": [
+        "0001_initial"
+      ],
+      "rows": null
+    },
+    "intake": {
+      "tables": [
+        "django_migrations",
+        "placement_intake",
+        "sqlite_sequence"
+      ],
+      "history": [
+        "0001_initial"
+      ],
+      "rows": [
+        "owned-seed"
+      ]
+    }
+  },
+  "elapsed_seconds": 0.013457
+}

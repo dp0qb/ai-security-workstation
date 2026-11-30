@@ -1,0 +1,50 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 939,
+    "sha256": "cc662c2a50570e5c4c1896d75515064e260af9e84006efc05b0d1237196e8029"
+  },
+  "check.py": {
+    "bytes": 2562,
+    "sha256": "e450c86cea712d1b4edc4c9840f9448d82d44d955965b5d9cb4fcb0fb0776398"
+  },
+  "dependency-lock.json": {
+    "bytes": 1313,
+    "sha256": "8c81348b1f45e54289cb7e45d80227227f9425189af0fca19bd7387ef812f939"
+  },
+  "placement/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "placement/migrations/0001_initial.py": {
+    "bytes": 338,
+    "sha256": "7eed9bc303f0e3a5d816c9c8fde2a2767a90580f290ed73645b3ab093a7259d4"
+  },
+  "placement/migrations/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "placement/models.py": {
+    "bytes": 101,
+    "sha256": "e3274a031a99dd4b31a50e5e211995eb2738cb1a19863c11bbfa178982def1c1"
+  },
+  "run.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "run.json": {
+    "bytes": 1376,
+    "sha256": "021193fd038703b95c1510d7f01220a9d754af07ab97e230e543da56c9462d9d"
+  },
+  "run.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "verify.py": {
+    "bytes": 917,
+    "sha256": "505e11dbcf7d885f33c7e5892fb6f20176b9e4ce36883cd42c7d795c82c483cc"
+  },
+  "verify.stdout": {
+    "bytes": 202,
+    "sha256": "d4822ed27a7b0dae87441ebbd9deaef572c21363d6b585d310becfba0023fb0c"
+  }
+}

@@ -77,3 +77,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 13:40 监督接续
 
 [Django 延迟正文](../../tracks/hackerone/django-streaming-atomic-boundary/REPORT.zh-CN.md)：两条路径、十次事务观察，视图提交后才迭代正文，失败视图无残留。 [SQLite 外键](../../tracks/hackerone/sqlite-fk-enforcement/REPORT.zh-CN.md)：分别实测每连接开关、历史关系和新写入；修复后独立进程确认三条关系。本轮均为正常控制边界，不记为漏洞。继续 Django 多数据库迁移放置；只做新的实际控制验证。未修改正式运行和排程。
+
+## 2026-11-30 · 14:10 监督接续
+
+[两库迁移与物理落点](../../tracks/hackerone/django-migration-router-placement/REPORT.zh-CN.md)：两次原生 migrate 均报 OK 且有迁移记录，但业务表和正常测试行只在允许库，另起只读进程实查。属于框架预期行为，纳入周报。下一项核对父进程预初始化、子进程独立建池，不再次研究同一进程的归还回滚。四项排程和正式运行均未修改。
