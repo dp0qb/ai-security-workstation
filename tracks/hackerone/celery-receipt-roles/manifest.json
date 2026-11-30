@@ -1,0 +1,34 @@
+{
+  "REPORT.zh-CN.md": {
+    "sha256": "c7c0ccc3df538cfd0d918fa98260fcb6f326cfa408b86e2e1f57501287a90314",
+    "bytes": 932
+  },
+  "tests.stdout": {
+    "sha256": "d14c65547e0eb923ed28eb3089a832b10356f768d83017058e3194391859b189",
+    "bytes": 1591
+  },
+  "tests.stderr": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "tests.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  "integration.py": {
+    "sha256": "9e4c5dbd4467a59aca099b7f615483264ddbc9815001625138705bbc520146c2",
+    "bytes": 1618
+  },
+  "integration.stdout": {
+    "sha256": "abfad7f71e6670ee30e78597b8383ed25e75f3df8998aba403938cc3a35da5aa",
+    "bytes": 274
+  },
+  "integration.stderr": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "integration.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  }
+}

@@ -1,0 +1,1 @@
+48caad125554d6b416159db71dd7fd890295ba1a24b3650b49e32752e24fd6a0  phpstan-upstream/phpstan.phar

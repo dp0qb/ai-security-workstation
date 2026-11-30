@@ -1,0 +1,1 @@
+{"worker": "solo/eager false", "broker": "memory://", "result_backend": "real SQLite", "business_db": "different SQLite", "delivery_tasks": 2, "business_receipts": 1, "backend_success_rows": 2, "first_changed": 1, "second_changed": 0, "broker_ack_directly_observed": false}

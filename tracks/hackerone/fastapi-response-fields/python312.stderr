@@ -1,0 +1,11 @@
+/tmp/fastapi-response-review/env/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+Traceback (most recent call last):
+  File "/tmp/fastapi-response-review/verify.py", line 7, in <module>
+    from app.models import User, UserPublic, UsersPublic
+  File "/tmp/fastapi-response-review/template/backend/app/models.py", line 52, in <module>
+    class User(UserBase, table=True):
+  File "/tmp/fastapi-response-review/template/backend/app/models.py", line 59, in User
+    items: list[Item] = Relationship(back_populates="owner", cascade_delete=True)
+                ^^^^
+NameError: name 'Item' is not defined. Did you mean: 'iter'?

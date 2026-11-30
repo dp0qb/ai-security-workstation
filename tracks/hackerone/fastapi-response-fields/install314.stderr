@@ -1,0 +1,27 @@
+Using CPython 3.14.10 interpreter at: runtime/cpython-3.14.10-linux-x86_64-gnu/bin/python3.14
+Resolved 19 packages in 6.17s
+Downloading sqlalchemy (4.4MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded sqlalchemy
+Prepared 19 packages in 287ms
+Installed 19 packages in 11ms
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + dnspython==2.9.2
+ + email-validator==2.3.0
+ + fastapi==0.165.0
+ + h11==0.16.0
+ + httpcore2==2.16.2
+ + httpx2==2.16.2
+ + idna==3.20
+ + opentelemetry-api==1.45.2
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + sqlalchemy==2.1.9
+ + sqlmodel==0.0.50
+ + starlette==1.10.0
+ + truststore==0.10.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5

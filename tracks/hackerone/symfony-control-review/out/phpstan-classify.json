@@ -1,0 +1,12 @@
+{
+  "analysis_scope": "no composer or framework extension; output is not a security finding list",
+  "totals": {
+    "errors": 0,
+    "file_errors": 113
+  },
+  "by_identifier": {
+    "attribute.notFound": 18,
+    "class.notFound": 72,
+    "method.notFound": 23
+  }
+}

@@ -1,0 +1,1 @@
+{"row_retained": true, "fk_retained": true, "unique_retained": true, "fk_check_clean": true, "foreign_keys_enabled": true, "recreate": "always"}

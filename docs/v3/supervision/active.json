@@ -135,16 +135,69 @@
       "execution_id": "dot:symfony-controls-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T02:35:50.019Z",
-      "last_progress_at": "2026-11-30T02:35:50.019Z",
+      "last_progress_at": "2026-11-30T02:40:23.400Z",
       "deadline_at": "2026-11-30T03:45:50.019Z",
-      "state": "running",
-      "stage": "official source pinned; native PHP lint and control map done; PHPStan acquisition started",
+      "state": "completed",
+      "stage": "requested tool comparison complete; framework execution remaining independent",
       "finish_condition": "version-pinned PHPStan with output, contextualize upstream controls and negative cases",
       "checkpoint": {
-        "path": "tracks/hackerone/symfony-control-review/PRELIM.zh-CN.md"
+        "path": "tracks/hackerone/symfony-control-review/manifest.json"
       },
-      "next": "continue Symfony within scope; start FastAPI output review if platform dependency prevents completion",
+      "next": "Symfony integrated compiler/container check recorded separately",
       "retry_policy": "one ordinary supported recovery",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "php_lint_pass": 3,
+        "phpstan_project_config_bootstrapped": false,
+        "phpstan_no_vendor_symbol_diagnostics": 113
+      }
+    },
+    {
+      "task_id": "fastapi-response-fields-20261130",
+      "kind": "owned_defensive_research",
+      "state": "completed",
+      "last_progress_at": "2026-11-30T02:40:23.400Z",
+      "checkpoint": {
+        "path": "tracks/hackerone/fastapi-response-fields/manifest.json"
+      },
+      "result": {
+        "response_modes": 2,
+        "assertion_groups": 4
+      },
+      "notice_required": false
+    },
+    {
+      "task_id": "celery-receipt-roles-20261130",
+      "kind": "owned_defensive_research",
+      "state": "completed",
+      "last_progress_at": "2026-11-30T02:40:23.400Z",
+      "checkpoint": {
+        "path": "tracks/hackerone/celery-receipt-roles/manifest.json"
+      },
+      "result": {
+        "upstream_tests": 5,
+        "local_workers": 1,
+        "task_results": 2,
+        "business_receipts": 1
+      },
+      "notice_required": false
+    },
+    {
+      "task_id": "alembic-batch-controls-20261130",
+      "execution_id": "dot:alembic-batch-controls-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T02:40:23.400Z",
+      "last_progress_at": "2026-11-30T02:40:23.400Z",
+      "state": "pending_resume",
+      "stage": "initial success-control processed and archived; no process left running from this turn",
+      "finish_condition": "compare revision ledger, actual SQL schema and rows after an independently justified alternate migration branch",
+      "deadline_at": "2026-11-30T04:20:23.400Z",
+      "checkpoint": {
+        "path": "tracks/hackerone/alembic-batch-controls/manifest.json"
+      },
+      "next": "use initial Alembic evidence, continue companion transaction boundary case at scheduled fallback unless earlier wake",
+      "retry_policy": "one supported recovery, no policy exceptions",
       "recovery_attempts": 0,
       "notice_required": false
     }

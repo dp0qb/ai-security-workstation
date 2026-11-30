@@ -1,0 +1,1 @@
+{"orm_field_present": true, "single_filtered": true, "list_filtered": true, "same_id_and_public_values": true, "keys": ["created_at", "email", "full_name", "id", "is_active", "is_superuser"]}

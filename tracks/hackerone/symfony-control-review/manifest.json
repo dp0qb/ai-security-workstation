@@ -1,10 +1,66 @@
 {
-  "PRELIM.zh-CN.md": {
-    "sha256": "a00e540724f12f64c88b86c6f98d5b5935c85fcabf59585ab7d839ae05666e58",
-    "bytes": 833
+  "REPORT.zh-CN.md": {
+    "sha256": "d91f64d9c1e574f1e24744e3326c975707880bd7c06dd7c2029513570b021449",
+    "bytes": 1817
+  },
+  "acquire-phpstan.py": {
+    "sha256": "4fc8280482e1b44b403e8cb4cd723bc6780448475e1803274c7f667203cef954",
+    "bytes": 581
+  },
+  "no-vendor.neon": {
+    "sha256": "eebe5f2d639aad7cfc02e2d2c993d516bb91790bb495b7a1a2621a3f3408a943",
+    "bytes": 79
   },
   "out/php-lint.stdout": {
     "sha256": "35f9d4a4ff4ea70cd601780dda80a829a85a895d1a233585137df62ba5d14289",
     "bytes": 188
+  },
+  "out/phpstan-sha256.txt": {
+    "sha256": "83af6c6295509d1ecb95c73d881c7ebaf5a8fa407f60cdbf12fdb70451907781",
+    "bytes": 96
+  },
+  "out/phpstan-classify.json": {
+    "sha256": "4196da7e90da97c000686a80200a03237c5d928e8cf12069f4fbe9ce41181c1f",
+    "bytes": 266
+  },
+  "out/phpstan-version.stdout": {
+    "sha256": "84ca00f6b03ad6634c019f640020dad708bea12d1697e14711f6bfb13235f71b",
+    "bytes": 42
+  },
+  "out/phpstan-project.stdout": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "out/phpstan-project.stderr": {
+    "sha256": "15fa047f2690a5099422d471760bb155a1debb0b3ccec766f24e4f5efaa96456",
+    "bytes": 121
+  },
+  "out/phpstan-project.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "bytes": 2
+  },
+  "out/phpstan-local.stdout": {
+    "sha256": "a533085c35a8d1826fde6db9881b44d2f2806c71220a198cd053adcda4f1d0f8",
+    "bytes": 22340
+  },
+  "out/phpstan-local.stderr": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "out/phpstan-local.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "bytes": 2
+  },
+  "out/phpstan-acquire.stderr": {
+    "sha256": "a575ea55d7878449ec3474f54cfa8d06715073456dfc243d5a9121095c59c53f",
+    "bytes": 3768
+  },
+  "out/phpstan-first.stderr": {
+    "sha256": "a575ea55d7878449ec3474f54cfa8d06715073456dfc243d5a9121095c59c53f",
+    "bytes": 3768
+  },
+  "out/phpstan-git.stderr": {
+    "sha256": "566f803644cf7d19d7539e43aec902d556f7735897adfd73bff8c062020deed7",
+    "bytes": 664
   }
 }

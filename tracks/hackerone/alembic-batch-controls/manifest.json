@@ -1,0 +1,22 @@
+{
+  "REPORT.zh-CN.md": {
+    "sha256": "a8502d444a2c1cfee24a3c8a9e6e25d2beb5521eacdcf0ed016f09c7d5dd6175",
+    "bytes": 754
+  },
+  "migration.py": {
+    "sha256": "fd1caef2024062fc4b8ed95d52aec75498bde7433d9da4a78a7676db94adffd6",
+    "bytes": 1671
+  },
+  "receipt.json": {
+    "sha256": "dd9f4c5156ee5f6853d089d6cda1c430a8aa5ffd6daab50f739659104b3f8406",
+    "bytes": 145
+  },
+  "stderr.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "exit.txt": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  }
+}
