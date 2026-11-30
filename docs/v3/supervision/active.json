@@ -708,11 +708,11 @@
       "task_id": "django-celery-commit-handoff-20261130",
       "execution_id": "dot:django-celery-commit-handoff-20261130",
       "kind": "owned_defensive_reliability_research",
-      "started_at": "2026-11-30T07:40:53.848Z",
-      "last_progress_at": "2026-11-30T07:40:53.848Z",
-      "deadline_at": "2026-11-30T09:20:53.848Z",
-      "state": "pending_resume",
-      "stage": "fixed upstream helper reviewed; no broker or worker running",
+      "started_at": "2026-11-30T08:11:23.963Z",
+      "last_progress_at": "2026-11-30T08:11:23.963Z",
+      "deadline_at": "2026-11-30T08:35:23.963Z",
+      "state": "running",
+      "stage": "pin official package artifacts for isolated transaction-to-worker test",
       "finish_condition": "actual memory broker and local worker chain tied to default commit, explicit business alias commit, and business alias rollback; verify real database rows, worker observation and receipt under same business key",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
@@ -720,7 +720,8 @@
       "next": "reuse exact tested Celery and Django dependency locks; no network transport",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T08:10:25+00:00"
     }
   ]
 }
