@@ -1,0 +1,54 @@
+{
+  "source": "sigstore/sigstore-python",
+  "version": "4.6.0",
+  "acceptance": "1 accepted, 3 denied, 4 expected",
+  "runtime": "Dot managed cloud Linux",
+  "new_paid_services": 0,
+  "platform_usage": null,
+  "artifacts": {
+    "verify_identity.py": {
+      "bytes": 1806,
+      "sha256": "4c906f487b11b0329385f71f56ec176fb271afaed4a11092668e48b8a08ce62d"
+    },
+    "verify.stdout": {
+      "bytes": 1216,
+      "sha256": "1cee883dacd866531b359a35e458bdb49840bda5b3558a0b355a470eba1736e3"
+    },
+    "verify.stderr": {
+      "bytes": 72,
+      "sha256": "6492f7db2f578371d25f889aa6ac78735f81ef48908cc28184bac86f40c462cf"
+    },
+    "verify.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "verify.started": {
+      "bytes": 31,
+      "sha256": "045af4c8af1935739187fefbb41ae05b4caa080e2e8b611b2677ee802248eda3"
+    },
+    "verify.ended": {
+      "bytes": 31,
+      "sha256": "c0f279b9e10581b58555edd803d9516338a88f9ac5e02eddc75fa30111e51a44"
+    },
+    "initial-run.exit": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "initial-run.sanitized.stderr": {
+      "bytes": 1806,
+      "sha256": "ac3dc99bd0c1d9e3b0a2d9d7198cf780438cfe92eed21f93436ae9bedb20c906"
+    },
+    "report.zh-CN.md": {
+      "bytes": 2548,
+      "sha256": "34474240b893ec69bab552e4bd5d9e38df5f775e04fb894ce14eb3f12a63f6a7"
+    },
+    "source-and-dependency-lock.json": {
+      "bytes": 8791,
+      "sha256": "6d258a4f29cbfff0bbc73b481e3a201c119d496635278a84a7d8f257c576b42f"
+    },
+    "freeze.py": {
+      "bytes": 1393,
+      "sha256": "e412e0a7edc485422b1f81efd4c1dddf4a31216e0aaa4a8ebde2abbfbbfa45f4"
+    }
+  }
+}

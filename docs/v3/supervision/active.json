@@ -860,6 +860,29 @@
       },
       "notice_required": false,
       "next": "select distinct defensive control with independent upstream evidence and normal authorized scope"
+    },
+    {
+      "task_id": "sigstore-publisher-identity-20261201",
+      "kind": "public_defensive_verification",
+      "state": "completed",
+      "last_progress_at": "2026-11-30T16:33:55.534Z",
+      "stage": "actual offline cryptographic verification done and parent validated original local fixture hashes and outputs",
+      "result": {
+        "positive": 1,
+        "negative": 3,
+        "matching": 4,
+        "wall_seconds": 0.426,
+        "verification_ms": 13.657,
+        "extra_paid_services": 0,
+        "platform_usage": null
+      },
+      "checkpoint": {
+        "path": "tracks/hackerone/sigstore-publisher-identity/manifest.json",
+        "source": "c2e3f93e0cbc27afdc2a52ed002e16a164c03c48"
+      },
+      "recovery_attempts": 1,
+      "notice_required": false,
+      "next": "independent native provenance consumer verification; separate builder trust and source/build parameter policy from authentication"
     }
   ]
 }

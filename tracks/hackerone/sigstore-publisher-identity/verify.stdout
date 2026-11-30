@@ -1,0 +1,40 @@
+{
+  "sigstore": "4.6.0",
+  "offline_staging_fixture": true,
+  "artifact_sha256": "5e6ae9de58c1177bea615b4fcbfb2fd688e8c4b51c2e56b6a38e817833ec24a2",
+  "bundle_sha256": "a61a1dcbac0d5dccfef25ac72d3965ae88d26f798ef18232a9106f0a277fd8da",
+  "outcomes": [
+    {
+      "case": "approved-publisher",
+      "accepted": true,
+      "expected": true,
+      "error": null,
+      "reason": null,
+      "milliseconds": 8.691
+    },
+    {
+      "case": "different-publisher",
+      "accepted": false,
+      "expected": false,
+      "error": "VerificationError",
+      "reason": "Certificate's SANs do not match unrelated@example.invalid; actual SANs: {'william@yossarian.net'}",
+      "milliseconds": 1.405
+    },
+    {
+      "case": "different-issuer",
+      "accepted": false,
+      "expected": false,
+      "error": "VerificationError",
+      "reason": "Certificate's OIDCIssuer does not match (got 'https://github.com/login/oauth', expected 'https://issuer.example.invalid')",
+      "milliseconds": 1.106
+    },
+    {
+      "case": "changed-bytes",
+      "accepted": false,
+      "expected": false,
+      "error": "VerificationError",
+      "reason": "Bundle message digest mismatch",
+      "milliseconds": 2.455
+    }
+  ]
+}

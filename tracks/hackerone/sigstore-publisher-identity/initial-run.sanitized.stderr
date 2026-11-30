@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "<private-local-path>/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '<private-local-path>/https%3A%2F%2Ftuf-repo-cdn.sigstage.dev'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<private-local-path>/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+FileNotFoundError: [Errno 2] No such file or directory: '<private-local-path>/tuf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<private-local-path>/verify_identity.py", line 13, in <module>
+    verifier=Verifier.staging(offline=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<private-local-path>/verifier.py", line 127, in staging
+    config = ClientTrustConfig.staging(offline=offline)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<private-local-path>/models.py", line 949, in staging
+    return cls.from_tuf(STAGING_TUF_URL, offline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<private-local-path>/models.py", line 963, in from_tuf
+    updater = TrustUpdater(url, offline, bootstrap_root)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<private-local-path>/tuf.py", line 89, in __init__
+    self._targets_dir.mkdir(parents=True, exist_ok=True)
+  File "<private-local-path>/pathlib.py", line 1315, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+  File "<private-local-path>/pathlib.py", line 1315, in mkdir
+    self.parent.mkdir(parents=True, exist_ok=True)
+  File "<private-local-path>/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+OSError: [Errno 30] Read-only file system: '<private-local-path>/sigstore-python'
