@@ -1,0 +1,30 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 764,
+    "sha256": "e927c87f20f6248004ca23123bfded0af6e8fc6add556a85a9bb7aac94edaa5b"
+  },
+  "receipt.json": {
+    "bytes": 941,
+    "sha256": "3869b6332d6d5f0c8fac3cf36c5515d940b1bf5a9e7cd4aef1e7d08ede0befc4"
+  },
+  "stderr.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "exit.txt": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "dependency-lock.json": {
+    "bytes": 3071,
+    "sha256": "21fb56880e908f8410ae183f81470f704a90082cdac245a45e054276fe8e735f"
+  },
+  "source-sha256.txt": {
+    "bytes": 166,
+    "sha256": "17a7bce1a2f81d84ed573192d72cd601affb8b027d319638ccbb975905aa9100"
+  },
+  "httpx_case.py": {
+    "bytes": 2987,
+    "sha256": "a38db1da7d8ef817a1f58d641091fbde0ecdd79c27440da1b340a10f6954110c"
+  }
+}

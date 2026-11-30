@@ -369,35 +369,64 @@
       "execution_id": "dot:httpx-stream-ownership-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T03:43:24.617Z",
-      "last_progress_at": "2026-11-30T04:11:45.794Z",
+      "last_progress_at": "2026-11-30T04:12:58.000Z",
       "deadline_at": "2026-11-30T05:28:24.617Z",
-      "stage": "owned HTTPX transport and stream resource check",
-      "state": "running",
+      "stage": "controlled run completed and archived",
+      "state": "completed",
       "finish_condition": "normal exhaustion and early exit under the context manager yield exactly one effective release; distinguish mock stream from sockets",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/httpx-stream-ownership/manifest.json"
       },
-      "next": "pin HTTPX audited fixture; owner tracks fake stream closure and handler failures",
+      "next": "UDS application-level read continuity",
       "retry_policy": "one supported ordinary retry",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T04:10:25+00:00"
+      "resume_trigger": "2026-11-30T04:10:25+00:00",
+      "result": {
+        "passed": 4,
+        "file_close_per_case": 1,
+        "real_sockets": false
+      }
     },
     {
       "task_id": "sqlite-backup-restore-20261130",
       "execution_id": "dot:sqlite-backup-restore-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:11:45.794Z",
-      "last_progress_at": "2026-11-30T04:11:45.794Z",
+      "last_progress_at": "2026-11-30T04:12:58.000Z",
       "deadline_at": "2026-11-30T05:16:45.794Z",
-      "state": "running",
-      "stage": "read official backup contract; WAL source with controlled committed snapshots",
+      "state": "completed",
+      "stage": "controlled run completed and archived",
       "finish_condition": "snapshot before versus after commit independently read; restore both into clean paths; data and integrity checks",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/sqlite-backup-wal/manifest.json"
       },
-      "next": "archive result and hold Symfony only on new prerequisites",
+      "next": "UDS application-level read continuity",
       "retry_policy": "one ordinary supported recovery",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "copies_and_restores": 4,
+        "independent_views": 5,
+        "integrity_pass": 5,
+        "power_loss_verified": false
+      }
+    },
+    {
+      "task_id": "httpx-uvicorn-uds-20261130",
+      "execution_id": "dot:httpx-uvicorn-uds-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T04:12:58.000Z",
+      "last_progress_at": "2026-11-30T04:12:58.000Z",
+      "deadline_at": "2026-11-30T05:22:58.000Z",
+      "state": "running",
+      "stage": "real server and client over an owned Unix socket; no TCP or external listener",
+      "finish_condition": "normal stream completion, early client close, server side disconnect and resource release; no resource outside fixtures",
+      "checkpoint": {
+        "path": "tracks/hackerone/httpx-stream-ownership/manifest.json"
+      },
+      "next": "record real transport evidence independently",
+      "retry_policy": "one ordinary supported recovery, never bypass sandbox",
       "recovery_attempts": 0,
       "notice_required": false
     }

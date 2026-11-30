@@ -1,0 +1,73 @@
+{
+  "sqlite": "3.53.1",
+  "mode": "WAL",
+  "controlled_order": "first snapshot while a writer transaction is open, second after commit",
+  "copies": [
+    {
+      "final_status": 101,
+      "final_remaining": 0,
+      "steps": 3
+    },
+    {
+      "final_status": 101,
+      "final_remaining": 0,
+      "steps": 3
+    },
+    {
+      "final_status": 101,
+      "final_remaining": 0,
+      "steps": 3
+    },
+    {
+      "final_status": 101,
+      "final_remaining": 0,
+      "steps": 3
+    }
+  ],
+  "views": {
+    "before": {
+      "rows": [
+        "committed"
+      ],
+      "revision": 1,
+      "integrity": "ok",
+      "fk_violations": []
+    },
+    "after": {
+      "rows": [
+        "committed",
+        "subsequent"
+      ],
+      "revision": 2,
+      "integrity": "ok",
+      "fk_violations": []
+    },
+    "restore_before": {
+      "rows": [
+        "committed"
+      ],
+      "revision": 1,
+      "integrity": "ok",
+      "fk_violations": []
+    },
+    "restore_after": {
+      "rows": [
+        "committed",
+        "subsequent"
+      ],
+      "revision": 2,
+      "integrity": "ok",
+      "fk_violations": []
+    },
+    "source": {
+      "rows": [
+        "committed",
+        "subsequent"
+      ],
+      "revision": 2,
+      "integrity": "ok",
+      "fk_violations": []
+    }
+  },
+  "cleanup": true
+}

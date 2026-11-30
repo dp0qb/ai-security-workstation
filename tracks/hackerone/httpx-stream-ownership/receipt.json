@@ -1,0 +1,39 @@
+{
+  "httpx": "0.28.1",
+  "mock_transport": true,
+  "external_request": false,
+  "tests": {
+    "full": {
+      "chunks": 4,
+      "underlying_close_calls": 1,
+      "file_closed": true,
+      "has_complete_payload": true,
+      "fixture_exception": false,
+      "explicit_second_close": false
+    },
+    "early": {
+      "chunks": 1,
+      "underlying_close_calls": 1,
+      "file_closed": true,
+      "has_complete_payload": false,
+      "fixture_exception": false,
+      "explicit_second_close": false
+    },
+    "exception": {
+      "chunks": 1,
+      "underlying_close_calls": 1,
+      "file_closed": true,
+      "has_complete_payload": false,
+      "fixture_exception": true,
+      "explicit_second_close": false
+    },
+    "manual": {
+      "chunks": 1,
+      "underlying_close_calls": 1,
+      "file_closed": true,
+      "has_complete_payload": false,
+      "fixture_exception": false,
+      "explicit_second_close": true
+    }
+  }
+}
