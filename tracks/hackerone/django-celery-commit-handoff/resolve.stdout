@@ -1,0 +1,38 @@
+Defaulting to user installation because normal site-packages is not writeable
+Collecting Django==5.2.8
+  Downloading django-5.2.8-py3-none-any.whl.metadata (4.1 kB)
+Collecting asgiref==3.13.0
+  Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+Collecting sqlparse==0.6.1
+  Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting celery==5.5.3
+  Downloading celery-5.5.3-py3-none-any.whl.metadata (22 kB)
+Collecting billiard<5.0,>=4.2.1 (from celery==5.5.3)
+  Downloading billiard-4.3.2-py3-none-any.whl.metadata (5.0 kB)
+Collecting kombu<5.6,>=5.5.2 (from celery==5.5.3)
+  Downloading kombu-5.5.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting vine<6.0,>=5.1.0 (from celery==5.5.3)
+  Downloading vine-5.1.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting click<9.0,>=8.1.2 (from celery==5.5.3)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting click-didyoumean>=0.3.0 (from celery==5.5.3)
+  Downloading click_didyoumean-0.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting click-repl>=0.2.0 (from celery==5.5.3)
+  Downloading click_repl-0.4.1-py3-none-any.whl.metadata (3.7 kB)
+Collecting click-plugins>=1.1.1 (from celery==5.5.3)
+  Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl.metadata (6.5 kB)
+Collecting python-dateutil>=2.8.2 (from celery==5.5.3)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting amqp<6.0.0,>=5.1.1 (from kombu<5.6,>=5.5.2->celery==5.5.3)
+  Downloading amqp-5.4.2-py3-none-any.whl.metadata (9.4 kB)
+Collecting tzdata>=2025.2 (from kombu<5.6,>=5.5.2->celery==5.5.3)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting packaging (from kombu<5.6,>=5.5.2->celery==5.5.3)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting prompt_toolkit>=3.0.36 (from click-repl>=0.2.0->celery==5.5.3)
+  Downloading prompt_toolkit-3.0.53-py3-none-any.whl.metadata (6.4 kB)
+Collecting typing-extensions>=4.7.0 (from click-repl>=0.2.0->celery==5.5.3)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting wcwidth>=0.1.4 (from prompt_toolkit>=3.0.36->click-repl>=0.2.0->celery==5.5.3)
+  Downloading wcwidth-0.9.5-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (26 kB)
+Would install Django-5.2.8 amqp-5.4.2 asgiref-3.13.0 billiard-4.3.2 celery-5.5.3 click-8.5.1 click-didyoumean-0.3.1 click-plugins-1.1.1.2 click-repl-0.4.1 kombu-5.5.4 packaging-26.4 prompt_toolkit-3.0.53 python-dateutil-4.0.0 sqlparse-0.6.1 typing_extensions-4.16.0 tzdata-2026.6 vine-5.1.0 wcwidth-0.9.5

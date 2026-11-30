@@ -1,0 +1,62 @@
+{
+  "django": "5.2.8",
+  "celery": "5.5.3",
+  "sqlite": "3.53.1",
+  "worker": "solo in separate thread, same process",
+  "broker": "memory://",
+  "result_backend": "cache+memory://",
+  "publish": [
+    {
+      "alias": "default",
+      "key": "default-commit",
+      "id": "ab5d3a21-6fdc-4019-a690-c0b2270b9151",
+      "visible_at_publish": true
+    },
+    {
+      "alias": "business",
+      "key": "explicit-commit",
+      "id": "e7e6fd63-66fc-4026-a126-b8173874a879",
+      "visible_at_publish": true
+    }
+  ],
+  "commits": [
+    {
+      "proof": {
+        "alias": "default",
+        "key": "default-commit",
+        "saw_commit": true,
+        "worker_thread": 140320736491200
+      },
+      "received_actual_task_result": true
+    },
+    {
+      "proof": {
+        "alias": "business",
+        "key": "explicit-commit",
+        "saw_commit": true,
+        "worker_thread": 140320736491200
+      },
+      "received_actual_task_result": true
+    }
+  ],
+  "rollback_publications": 0,
+  "persist": {
+    "default": {
+      "orders": [
+        "default-commit"
+      ],
+      "receipts": [
+        "default-commit"
+      ]
+    },
+    "business": {
+      "orders": [
+        "explicit-commit"
+      ],
+      "receipts": [
+        "explicit-commit"
+      ]
+    }
+  },
+  "elapsed_seconds": 6.037025
+}

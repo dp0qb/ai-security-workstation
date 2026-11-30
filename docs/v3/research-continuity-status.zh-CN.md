@@ -93,3 +93,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 15:40 监督接续
 
 [Python 队列日志](../../tracks/hackerone/python-queue-file-handoff/REPORT.zh-CN.md)：两个真实生产进程，监听收 8 条，6 条应入档逐项匹配，2 条是配置过滤，0 非预期缺失/重复。未测异常终止，也不重复同类。已核当天 CISA 回执的状态沿用 15:10，不再次读取或重采。下一项是 Django ORM 提交到 Celery worker 的跨模块业务验证。
+
+## 2026-11-30 · 16:10 监督接续
+
+[Django → Celery 跨模块交接](../../tracks/hackerone/django-celery-commit-handoff/REPORT.zh-CN.md)：实际两个提交各投递一次，事务回滚无投递；不同数据库连接的 worker 和独立复核进程以同业务键确认两条订单及两条回执。是内存传输的不同线程，不是生产跨进程；正常控制证明，不是已证漏洞。下一项按第三方 Import Export 的独立参考作应用级运行与专业工具协作。CISA 已在 15:10 核验，不再旁查。
