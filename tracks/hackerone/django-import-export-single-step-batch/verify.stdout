@@ -1,0 +1,15 @@
+{
+  "durable_rows": [
+    [
+      "Kept One",
+      "2026-01-01"
+    ],
+    [
+      "Kept Two",
+      "2026-01-02"
+    ]
+  ],
+  "integrity": "ok",
+  "mixed_batch_new_rows": 0,
+  "independent_process": true
+}

@@ -1,0 +1,2 @@
+verified: Django, asgiref, sqlparse, django-import-export, diff-match-patch, tablib, bandit, PyYAML, stevedore, rich, Pygments, markdown-it-py, mdurl
+verified upstream archive 7422d0e388332adcdd965993d42621d742677f84

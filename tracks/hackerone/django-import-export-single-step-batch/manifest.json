@@ -1,0 +1,77 @@
+{
+  "task_id": "django-import-export-single-step-batch-20261130",
+  "upstream_commit": "7422d0e388332adcdd965993d42621d742677f84",
+  "runtime": "Dot managed Linux",
+  "extra_paid_services": 0,
+  "platform_usage": null,
+  "artifacts": {
+    "check.py": {
+      "bytes": 4207,
+      "sha256": "1a6fe8750b963d2486c5600754281c9463600ded7911cf72e93fc774d458ee22"
+    },
+    "verify.py": {
+      "bytes": 749,
+      "sha256": "2bab15d821bad75880ea733f6f4614fd9855ee587c4bfe9209f3b8cd295bd221"
+    },
+    "prepare.py": {
+      "bytes": 1178,
+      "sha256": "83da67ea5fffc35cadfa11eecf190a57dbcdd17df7359602d6a42b114e8de9f3"
+    },
+    "lock.json": {
+      "bytes": 4142,
+      "sha256": "cae07d18617ccf2bcc456f54d23c1cdf51c21050efd59610152e16e49fd01a5c"
+    },
+    "prepare.stdout": {
+      "bytes": 217,
+      "sha256": "b690d86d5168e8b34cfd7e4b61aa110e2e68706cd926d97f9e77c8f0a7e946d0"
+    },
+    "prepare.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pip.stdout": {
+      "bytes": 1168,
+      "sha256": "3438945cf6cce7e6b2f1058c65378fa05a6ed095d1f3c35bdb1840770c170484"
+    },
+    "pip.stderr": {
+      "bytes": 264,
+      "sha256": "459aa3ff1a69c4e96daa6aa9ae458d064bd6abdde2e595c898516ebff1cca980"
+    },
+    "run.stdout": {
+      "bytes": 525,
+      "sha256": "9abadc00cca756fc18f2b4eb0081c53714a70c2b8c91fd416ddb4b2d84cca79e"
+    },
+    "run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "verify.stdout": {
+      "bytes": 208,
+      "sha256": "a902e7f303df0e7b3bdaf7f50a5a03aa152dfee7911b871bcfd7c31986aedac9"
+    },
+    "verify.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "started.txt": {
+      "bytes": 31,
+      "sha256": "c276d736f564dfbae186ad5ab6d8fe9dfa450f9388f31d91baea63f41c6df2f5"
+    },
+    "ended.txt": {
+      "bytes": 31,
+      "sha256": "c2a18790039ce98fbf47656bebcd6f9836eb7a8cb6975dcb9979d8af3be3b42e"
+    },
+    "result.zh-CN.md": {
+      "bytes": 1603,
+      "sha256": "0e284201f9a38eb465767391b469596063503917696233dbd63236b7d4238c2a"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+Processing ./wheels/asgiref-3.13.0-py3-none-any.whl
+Processing ./wheels/bandit-1.8.6-py3-none-any.whl
+Processing ./wheels/diff_match_patch-20241021-py3-none-any.whl
+Processing ./wheels/django-5.2.8-py3-none-any.whl
+Processing ./wheels/django_import_export-4.3.14-py3-none-any.whl
+Processing ./wheels/markdown_it_py-4.3.0-py3-none-any.whl
+Processing ./wheels/mdurl-0.1.2-py3-none-any.whl
+Processing ./wheels/pygments-2.21.0-py3-none-any.whl
+Processing ./wheels/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Processing ./wheels/rich-15.0.0-py3-none-any.whl
+Processing ./wheels/sqlparse-0.6.1-py3-none-any.whl
+Processing ./wheels/stevedore-5.10.0-py3-none-any.whl
+Processing ./wheels/tablib-3.9.0-py3-none-any.whl
+Installing collected packages: tablib, stevedore, sqlparse, rich, pyyaml, pygments, mdurl, markdown-it-py, django-import-export, django, diff-match-patch, bandit, asgiref
+
+Successfully installed asgiref-3.13.0 bandit-1.8.6 diff-match-patch-20241021 django-5.2.8 django-import-export-4.3.14 markdown-it-py-4.3.0 mdurl-0.1.2 pygments-2.21.0 pyyaml-6.0.4 rich-15.0.0 sqlparse-0.6.1 stevedore-5.10.0 tablib-3.9.0

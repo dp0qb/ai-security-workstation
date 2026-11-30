@@ -1,0 +1,35 @@
+{
+  "django": "5.2.8",
+  "sqlite": "3.53.1",
+  "registered_admin": "BookAdmin",
+  "resource": "BookResource",
+  "single_step": true,
+  "transactions": true,
+  "response_codes": [
+    200,
+    302,
+    200
+  ],
+  "after_positive": [
+    [
+      "Kept One",
+      "2026-01-01"
+    ],
+    [
+      "Kept Two",
+      "2026-01-02"
+    ]
+  ],
+  "after_mixed": [
+    [
+      "Kept One",
+      "2026-01-01"
+    ],
+    [
+      "Kept Two",
+      "2026-01-02"
+    ]
+  ],
+  "mixed_validation_error": true,
+  "elapsed_seconds": 0.045324
+}
