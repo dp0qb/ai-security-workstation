@@ -1,0 +1,57 @@
+{
+  "fixed_starlette": "0.52.1",
+  "sqlite": "3.53.1",
+  "tests": {
+    "normal": {
+      "events": [
+        "opened first",
+        "opened second",
+        "lifespan.startup.complete",
+        "closed second",
+        "closed first",
+        "lifespan.shutdown.complete"
+      ],
+      "raised_fixture_stop": false,
+      "state_received": {
+        "ready": true
+      },
+      "verified_closed": [
+        true,
+        true
+      ]
+    },
+    "startup_stop": {
+      "events": [
+        "opened first",
+        "second acquisition stopped",
+        "closed first",
+        "lifespan.startup.failed"
+      ],
+      "raised_fixture_stop": true,
+      "state_received": {},
+      "verified_closed": [
+        true
+      ]
+    },
+    "shutdown_stop": {
+      "events": [
+        "opened first",
+        "opened second",
+        "lifespan.startup.complete",
+        "closed second",
+        "closed first",
+        "lifespan.shutdown.failed"
+      ],
+      "raised_fixture_stop": true,
+      "state_received": {
+        "ready": true
+      },
+      "verified_closed": [
+        true,
+        true
+      ]
+    }
+  },
+  "cleanup": true,
+  "network_listener": false
+}

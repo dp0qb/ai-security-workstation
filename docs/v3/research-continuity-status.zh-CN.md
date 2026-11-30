@@ -46,3 +46,11 @@
 - [Pydantic Settings](../../tracks/hackerone/pydantic-typed-startup/REPORT.zh-CN.md)：5/5，记录嵌套默认差异和配置失败未到启动占位回调。
 
 ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-defensive-queue.zh-CN.md)。正式情报与其他排程不受影响。
+
+
+## 2026-11-30 · 11:40 监督接续
+
+- [ASGI 生命周期](../../tracks/hackerone/asgi-lifespan-controls/REPORT.zh-CN.md)：3 个受控用例，协议消息之外实测关闭 5 条连接；部分启动失败未就绪，关停报错也完成其余已注册清理。未测试真实服务器接纳流量。
+- [Django 双库提交回调](../../tracks/hackerone/django-oncommit-alias/REPORT.zh-CN.md)：3 个对照与新建只读连接回查。省略 alias 可能早于真实业务连接提交，另一连接回滚不会取消已经发生的工作库提交与回调；同连接回滚时回调为零。
+
+原始证据与第二进程回执已归档；本轮常规受控结果纳入周报。下一项 HTTPX 的上游契约已核对，已知前置条件及证据见滚动队列。无量产运行或其他排程变更。

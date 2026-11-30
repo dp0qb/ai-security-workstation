@@ -1,0 +1,2 @@
+c217206480449d535a3ebc5dc5ebe18ecdcad7a29637ac8902721734ff3eb8bc  django/db/transaction.py
+12080160cdce6705ca5a76234da77ad57d1281ecef382eb4b9cc4317af6a3525  django/db/backends/base/base.py

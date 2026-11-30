@@ -1,0 +1,34 @@
+{
+  "django": "5.2.8",
+  "sqlite": "3.53.1",
+  "omitted_and_explicit": [
+    {
+      "marker": "omitted",
+      "db_rows": []
+    },
+    {
+      "marker": "explicit",
+      "db_rows": [
+        "one"
+      ]
+    }
+  ],
+  "commit_secondary_rollback_default": [
+    {
+      "marker": "work_inner",
+      "db_rows": [
+        "one",
+        "inner"
+      ]
+    }
+  ],
+  "work_rollback_callback_count": 0,
+  "rows_after": {
+    "work": [
+      "one",
+      "inner"
+    ],
+    "default": []
+  },
+  "cleanup": true
+}

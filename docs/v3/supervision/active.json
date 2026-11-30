@@ -320,34 +320,64 @@
       "execution_id": "dot:asgi-lifecycle-controls-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:20:41.725Z",
-      "last_progress_at": "2026-11-30T03:41:28.580Z",
-      "state": "running",
-      "stage": "scheduled continuation: Starlette ASGI lifespan protocol and actual owned resource finalizers",
+      "last_progress_at": "2026-11-30T03:43:24.617Z",
+      "state": "completed",
+      "stage": "raw tests and second-process receipt verification completed",
       "deadline_at": "2026-11-30T05:00:41.726Z",
       "finish_condition": "normal startup and teardown plus partial acquisition failure; assert actual release and startup contract without external listener",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/asgi-lifespan-controls/manifest.json"
       },
-      "next": "pin maintained ASGI framework and use local genuine resource observations",
+      "next": "HTTPX async stream ownership, unrelated to Symfony condition",
       "retry_policy": "one supported reversible retry",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T03:40:25+00:00"
+      "resume_trigger": "2026-11-30T03:40:25+00:00",
+      "result": {
+        "cases": 3,
+        "closed_connections": 5,
+        "partial_startup_ready": false,
+        "external_listener": false
+      }
     },
     {
       "task_id": "django-oncommit-alias-20261130",
       "kind": "owned_defensive_reliability_research",
       "execution_id": "dot:django-oncommit-alias-20261130",
       "started_at": "2026-11-30T03:41:28.580Z",
-      "last_progress_at": "2026-11-30T03:41:28.580Z",
+      "last_progress_at": "2026-11-30T03:43:24.617Z",
       "deadline_at": "2026-11-30T04:56:28.580Z",
-      "state": "running",
-      "stage": "pin framework and check independent upstream reference",
+      "state": "completed",
+      "stage": "raw tests and second-process receipt verification completed",
       "finish_condition": "show actual two-connection results, callback ownership and rollback control in separate SQLite fixtures",
+      "checkpoint": {
+        "path": "tracks/hackerone/django-oncommit-alias/manifest.json"
+      },
+      "next": "HTTPX async stream ownership, unrelated to Symfony condition",
+      "retry_policy": "one supported ordinary retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "cases": 3,
+        "sqlite_db_aliases": 2,
+        "actual_read_only_new_connections": true,
+        "callbacks_on_own_rollback": 0
+      }
+    },
+    {
+      "task_id": "httpx-stream-ownership-20261130",
+      "execution_id": "dot:httpx-stream-ownership-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T03:43:24.617Z",
+      "last_progress_at": "2026-11-30T03:43:24.617Z",
+      "deadline_at": "2026-11-30T05:28:24.617Z",
+      "stage": "official async and transport contract staged; no process running; verify with local owned stream",
+      "state": "pending_resume",
+      "finish_condition": "normal exhaustion and early exit under the context manager yield exactly one effective release; distinguish mock stream from sockets",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "archive or assign actual dependency limit before continuing",
+      "next": "pin HTTPX audited fixture; owner tracks fake stream closure and handler failures",
       "retry_policy": "one supported ordinary retry",
       "recovery_attempts": 0,
       "notice_required": false
