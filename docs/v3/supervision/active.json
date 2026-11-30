@@ -1,0 +1,34 @@
+{
+  "spec_version": 1,
+  "entries": [
+    {
+      "task_id": "supervisor-drill-20261130-01",
+      "kind": "harmless_supervisor_drill",
+      "incident_id": "supervisor-drill-20261130-01-exit17",
+      "started_at": "2026-11-30T02:02:03.940+00:00",
+      "last_progress_at": "2026-11-30T02:02:03.978+00:00",
+      "stage": "load synthetic checkpoint",
+      "finish_condition": "exit 0 plus exact restored hash",
+      "deadline_at": "2026-11-30T04:02:03+00:00",
+      "checkpoint": {
+        "name": "known-good.txt",
+        "sha256": "f56dc565e5feff926b5491e826a34ffbe931782e824f9b7d6cca4ce0ae774a47",
+        "bytes": 24
+      },
+      "next": "one restore from archived checkpoint in a fresh isolated temp directory",
+      "state": "terminal_unreconciled",
+      "observation": {
+        "process_pid": 7,
+        "observed_at": "2026-11-30T02:02:03.978+00:00",
+        "exit_code": 17,
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "cause": "synthetic active-checkpoint.txt deliberately absent"
+      },
+      "recovery_attempts": 0,
+      "retry_policy": "single_fixture_checkpoint_restore",
+      "notify_after_drill": true,
+      "notification_state": "not_sent"
+    }
+  ]
+}
