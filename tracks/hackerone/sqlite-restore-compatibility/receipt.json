@@ -1,0 +1,101 @@
+{
+  "sqlite": "3.53.1",
+  "cases": {
+    "legacy": {
+      "decision": "unsupported_version",
+      "destination": {
+        "integrity": "ok",
+        "revision": 2,
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "original"
+          ]
+        ]
+      },
+      "input_hash_unchanged": true,
+      "old_destination_bytes_kept": true
+    },
+    "future": {
+      "decision": "unsupported_version",
+      "destination": {
+        "integrity": "ok",
+        "revision": 2,
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "original"
+          ]
+        ]
+      },
+      "input_hash_unchanged": true,
+      "old_destination_bytes_kept": true
+    },
+    "shape": {
+      "decision": "wrong_schema",
+      "destination": {
+        "integrity": "ok",
+        "revision": 2,
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "original"
+          ]
+        ]
+      },
+      "input_hash_unchanged": true,
+      "old_destination_bytes_kept": true
+    },
+    "bad": {
+      "decision": "invalid_database",
+      "destination": {
+        "integrity": "ok",
+        "revision": 2,
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "original"
+          ]
+        ]
+      },
+      "input_hash_unchanged": true,
+      "old_destination_bytes_kept": true
+    },
+    "compatible": {
+      "decision": "accepted",
+      "destination": {
+        "integrity": "ok",
+        "revision": 2,
+        "columns": [
+          "id",
+          "status"
+        ],
+        "rows": [
+          [
+            1,
+            "restored"
+          ]
+        ]
+      },
+      "input_hash_unchanged": true,
+      "old_destination_bytes_kept": false
+    }
+  },
+  "local_fixture_cleanup": true
+}

@@ -499,35 +499,63 @@
       "execution_id": "dot:jinja-output-contract-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:42:40.796Z",
-      "last_progress_at": "2026-11-30T05:12:10.027Z",
+      "last_progress_at": "2026-11-30T05:13:29.977Z",
       "deadline_at": "2026-11-30T05:57:40.796Z",
-      "state": "running",
-      "stage": "fixed Jinja benign rendering and structured HTML/JSON readback",
+      "state": "completed",
+      "stage": "executed; independent receipt validation and archive",
       "finish_condition": "constant benign sample round trips under HTML and JSON output contracts without external service",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/jinja-output-contract/manifest.json"
       },
-      "next": "directly verify third-party fixed source and documented normal data",
+      "next": "continue distinct request boundary review",
       "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T05:10:25+00:00"
+      "resume_trigger": "2026-11-30T05:10:25+00:00",
+      "result": {
+        "passed": 4,
+        "real_browser": false
+      }
     },
     {
       "task_id": "sqlite-restore-compatibility-20261130",
       "execution_id": "dot:sqlite-restore-compatibility-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T05:12:10.027Z",
-      "last_progress_at": "2026-11-30T05:12:10.027Z",
+      "last_progress_at": "2026-11-30T05:13:29.977Z",
       "deadline_at": "2026-11-30T06:17:10.027Z",
-      "state": "running",
-      "stage": "assemble local fake compatible and incompatible recovery fixtures",
+      "state": "completed",
+      "stage": "executed; independent receipt validation and archive",
       "finish_condition": "only compatible verified snapshot may be staged; close and read actual resulting bytes and state",
+      "checkpoint": {
+        "path": "tracks/hackerone/sqlite-restore-compatibility/manifest.json"
+      },
+      "next": "continue distinct request boundary review",
+      "retry_policy": "one ordinary supported recovery",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "cases": 5,
+        "refused_without_replacement": 4,
+        "compatible_restored": 1,
+        "source_hash_changes": 0
+      }
+    },
+    {
+      "task_id": "django-streaming-atomic-boundary-20261130",
+      "execution_id": "dot:django-streaming-atomic-boundary-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T05:13:29.977Z",
+      "last_progress_at": "2026-11-30T05:13:29.977Z",
+      "deadline_at": "2026-11-30T06:53:29.977Z",
+      "state": "pending_resume",
+      "stage": "queued for real Django request and stream readback; no background process",
+      "finish_condition": "operational phases for transaction ownership, lazy stream execution, and rows independently read; no listener",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "record actual admission and application read state",
-      "retry_policy": "one ordinary supported recovery",
+      "next": "pin official Django source and expected transaction contract",
+      "retry_policy": "one ordinary supported retry",
       "recovery_attempts": 0,
       "notice_required": false
     }

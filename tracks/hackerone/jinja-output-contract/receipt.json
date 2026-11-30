@@ -1,0 +1,12 @@
+{
+  "jinja": "3.1.6",
+  "markup_safe": "3.0.4",
+  "controls": {
+    "html_text_and_attr_exact": true,
+    "inert_json_roundtrip": true,
+    "single_quoted_json_attribute_roundtrip": true,
+    "required_field_missing_rejected": true
+  },
+  "ordinary_inputs_only": true,
+  "render_excerpt": "<output id=\"caption\" title=\"R&amp;D &lt;draft&gt; — O&#39;Neil &#34;A&#34; 菜单\">R&amp;D &lt;draft&gt; — O&#39;Neil &#34;A&#34; 菜单</output>\n<script id=\"payload\" type=\"application/json\">{\"active\": true, \"caption\": \"R\\u0026D \\u003cdraft\\u003e \\u2014 O\\u0027Neil \\\"A\\\" \\u83dc\\u5355\", \"count\": 2}</script>\n<section data-json='{\"active\": true, \"caption\": \"R\\u0026D \\u003cdraft\\u003e \\u2014 O\\u0027Neil \\\"A\\\" \\u83dc\\u5355\", \"count\": 2}'></section>"
+}

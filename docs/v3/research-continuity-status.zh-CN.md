@@ -68,3 +68,8 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 12:40 研发与分支治理并行
 
 [SQLAlchemy 连接池](../../tracks/hackerone/sqlalchemy-pool-reset/REPORT.zh-CN.md)已实跑：同一物理连接借用四次，12 个池事件；未提交行归还时回滚，正式提交独立读回。已提交的连接专属临时表不能靠事务回滚消失，本地用显式清理验证。普通结果纳入周报。本提交是既有研发接续，不是分支归档或治理草稿的一部分。
+
+
+## 2026-11-30 · 13:10 监督接续
+
+[Jinja](../../tracks/hackerone/jinja-output-contract/REPORT.zh-CN.md) 四项输出对照通过；按 HTML、JSON 的各自消费者回读。 [SQLite 恢复门禁](../../tracks/hackerone/sqlite-restore-compatibility/REPORT.zh-CN.md) 五个对照，错误版本、表不符或无效库不覆盖目标；兼容快照实际恢复并读回。普通成果纳入周报。后续 Django 请求事务/延迟流与 SQLite 连接外键对照属不同待办。未改正式状态、排程或已批准但尚未到七天门槛的 #7。
