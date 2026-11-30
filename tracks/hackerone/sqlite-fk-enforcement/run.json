@@ -1,0 +1,47 @@
+{
+  "sqlite": "3.53.1",
+  "connection_settings": [
+    0,
+    1
+  ],
+  "enable_within_transaction": 0,
+  "initial_structure": [
+    "ok"
+  ],
+  "initial_reference_errors": [
+    [
+      "child",
+      11,
+      "parent",
+      0
+    ]
+  ],
+  "reference_errors_after_enabling": [
+    [
+      "child",
+      11,
+      "parent",
+      0
+    ]
+  ],
+  "new_invalid_write": "SQLITE_CONSTRAINT_FOREIGNKEY",
+  "final_structure": [
+    "ok"
+  ],
+  "final_reference_errors": [],
+  "final_child_rows": [
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      13,
+      2
+    ]
+  ],
+  "elapsed_seconds": 0.002213
+}

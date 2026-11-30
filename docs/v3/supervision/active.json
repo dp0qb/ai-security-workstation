@@ -572,19 +572,44 @@
       "execution_id": "dot:sqlite-fk-enforcement-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T05:43:19.160Z",
-      "last_progress_at": "2026-11-30T05:43:19.160Z",
+      "last_progress_at": "2026-11-30T05:44:04.158Z",
       "deadline_at": "2026-11-30T06:03:19.160Z",
-      "state": "running",
-      "stage": "initializing owned SQLite fixtures",
+      "state": "completed",
+      "stage": "fixture executed, independent process readback, archive",
       "finish_condition": "verify connection settings, protective rejection, referential integrity and ordinary allowed writes via independent readback",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/sqlite-fk-enforcement/manifest.json"
       },
-      "next": "record result in same private branch",
+      "next": "Django migration router and actual table placement",
       "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T05:40:25+00:00"
+      "resume_trigger": "2026-11-30T05:40:25+00:00",
+      "result": {
+        "elapsed_seconds": 0.002213,
+        "initial_reference_errors": 1,
+        "final_reference_errors": 0,
+        "verified_rows": 3,
+        "ordinary_writes_protected": true
+      }
+    },
+    {
+      "task_id": "django-migration-router-placement-20261130",
+      "execution_id": "dot:django-migration-router-placement-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T05:44:04.158Z",
+      "last_progress_at": "2026-11-30T05:44:04.158Z",
+      "deadline_at": "2026-11-30T07:14:04.158Z",
+      "state": "pending_resume",
+      "stage": "official contract verified; runtime not started",
+      "finish_condition": "Django migrate against two temporary DB aliases; verify independent table placement and deliberate migration history observations",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "reuse pinned Django wheels and independent SQLite readback",
+      "retry_policy": "one ordinary supported reversible recovery",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }

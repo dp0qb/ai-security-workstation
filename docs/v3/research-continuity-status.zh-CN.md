@@ -73,3 +73,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 13:10 监督接续
 
 [Jinja](../../tracks/hackerone/jinja-output-contract/REPORT.zh-CN.md) 四项输出对照通过；按 HTML、JSON 的各自消费者回读。 [SQLite 恢复门禁](../../tracks/hackerone/sqlite-restore-compatibility/REPORT.zh-CN.md) 五个对照，错误版本、表不符或无效库不覆盖目标；兼容快照实际恢复并读回。普通成果纳入周报。后续 Django 请求事务/延迟流与 SQLite 连接外键对照属不同待办。未改正式状态、排程或已批准但尚未到七天门槛的 #7。
+
+## 2026-11-30 · 13:40 监督接续
+
+[Django 延迟正文](../../tracks/hackerone/django-streaming-atomic-boundary/REPORT.zh-CN.md)：两条路径、十次事务观察，视图提交后才迭代正文，失败视图无残留。 [SQLite 外键](../../tracks/hackerone/sqlite-fk-enforcement/REPORT.zh-CN.md)：分别实测每连接开关、历史关系和新写入；修复后独立进程确认三条关系。本轮均为正常控制边界，不记为漏洞。继续 Django 多数据库迁移放置；只做新的实际控制验证。未修改正式运行和排程。

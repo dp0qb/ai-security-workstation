@@ -1,0 +1,30 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 1055,
+    "sha256": "3c70471c570a9c9b076db8d6201254dd2296248bb858fa1412cf832267af38b2"
+  },
+  "check.py": {
+    "bytes": 2585,
+    "sha256": "9923b12838fe6454c2b3e854c1345f737f94e09f3faaeab47caa68e43c73db97"
+  },
+  "run.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "run.json": {
+    "bytes": 622,
+    "sha256": "f9fedc8930a9c0340f7a9215630fa20916463e043dab077814788dbb8efbe1b5"
+  },
+  "run.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "verify.py": {
+    "bytes": 878,
+    "sha256": "b7107a188f81893c06d08794970f051452beb3fccb6c5e8d95ee4b81300fb807"
+  },
+  "verify.stdout": {
+    "bytes": 105,
+    "sha256": "840995ecb4ca98df767cdc8731091ceb9b02910581a72d58280db5164991a537"
+  }
+}
