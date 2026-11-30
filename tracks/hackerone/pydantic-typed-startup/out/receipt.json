@@ -1,0 +1,68 @@
+{
+  "pydantic_settings": "2.12.0",
+  "pydantic": "2.14.4",
+  "cases": {
+    "partial": {
+      "ready_calls": 1,
+      "view": {
+        "job_label": "from-env",
+        "mode": "dry",
+        "workers": {
+          "timeout": 50,
+          "slots": 7
+        }
+      },
+      "issues": []
+    },
+    "replace": {
+      "ready_calls": 1,
+      "view": {
+        "job_label": "from-env",
+        "mode": "dry",
+        "workers": {
+          "timeout": 30,
+          "slots": 7
+        }
+      },
+      "issues": []
+    },
+    "constructor": {
+      "ready_calls": 1,
+      "view": {
+        "job_label": "from-init",
+        "mode": "dry",
+        "workers": {
+          "timeout": 50,
+          "slots": 7
+        }
+      },
+      "issues": []
+    },
+    "missing": {
+      "ready_calls": 0,
+      "view": null,
+      "issues": [
+        {
+          "where": [
+            "job_label"
+          ],
+          "type": "missing"
+        }
+      ]
+    },
+    "invalid": {
+      "ready_calls": 0,
+      "view": null,
+      "issues": [
+        {
+          "where": [
+            "workers",
+            "slots"
+          ],
+          "type": "less_than_equal"
+        }
+      ]
+    }
+  },
+  "cleanup": true
+}

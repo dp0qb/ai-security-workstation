@@ -33,3 +33,16 @@
 ## 2026-11-30 · Django 文件退役与中断恢复
 
 **已完成。** [状态、实测和逐文件摘要](../../tracks/hackerone/django-file-retirement/REPORT.zh-CN.md)：12 个独立进程，5 次只读状态核对。删除后、提交回执前中断，恢复后只写一条回执，重复请求没有多建待办，邻居文件不变。实际使用 Django 5.2.8 的 FileSystemStorage 与 SQLite；8.933403 秒，不含准备和归档。尚未验证多 worker 同时认领、远端存储及实际下载控制。自有样本已达停止条件；仅明确接入需求时再扩展。旧工具原件和被拦截的 Oscar 任务状态未变。正式情报及其它排程不变。
+
+
+## 2026-11-30 · 跨会话实证接续（11:10 台北时间）
+
+既有监督从已保存检查点接续；以下为已跑完的批次，不是运行队列。
+
+- [Alembic](../../tracks/hackerone/alembic-revision-transaction/REPORT.zh-CN.md)：DDL、数据与迁移账本可能分离；对照真实事务和正常恢复。已即时向用户回报。
+- [Click](../../tracks/hackerone/click-option-provenance/REPORT.zh-CN.md)：6/6 配置来源对照，异常高优先级值不静默回落。已即时回报。
+- [Symfony](../../tracks/hackerone/symfony-contextual-platform/REPORT.zh-CN.md)：用 Debian 签名包补足 XML 扩展，Composer 锁定平台检查退出 0；完整安装达到测试时限退出 124，真实容器和 PHPStan 尚未跑。
+- [DRF](../../tracks/hackerone/drf-list-object-scope/REPORT.zh-CN.md)：5/5，列表范围和对象权限分别调用；受控身份不代表验证真实认证。
+- [Pydantic Settings](../../tracks/hackerone/pydantic-typed-startup/REPORT.zh-CN.md)：5/5，记录嵌套默认差异和配置失败未到启动占位回调。
+
+ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-defensive-queue.zh-CN.md)。正式情报与其他排程不受影响。

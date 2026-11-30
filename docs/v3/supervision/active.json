@@ -297,15 +297,38 @@
       "execution_id": "dot:pydantic-settings-startup-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:19:08.556Z",
-      "last_progress_at": "2026-11-30T03:19:08.556Z",
+      "last_progress_at": "2026-11-30T03:20:41.725Z",
       "deadline_at": "2026-11-30T04:49:08.556Z",
-      "stage": "official priority and nested update documentation read; next verify typed object before startup handoff",
-      "state": "pending_resume",
+      "stage": "typed and nested settings controls 5/5; no invalid case reached ready placeholder",
+      "state": "completed",
       "finish_condition": "document actual nested merge, missing required field, invalid typed source, and ensure no boot handler called for invalid config",
+      "checkpoint": {
+        "path": "tracks/hackerone/pydantic-typed-startup/manifest.json"
+      },
+      "next": "ASGI documented startup/shutdown handoff",
+      "retry_policy": "one supported reversible retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "passed": 5,
+        "invalid_reached_ready": 0,
+        "live_server_started": false
+      }
+    },
+    {
+      "task_id": "asgi-lifecycle-controls-20261130",
+      "execution_id": "dot:asgi-lifecycle-controls-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T03:20:41.725Z",
+      "last_progress_at": "2026-11-30T03:20:41.725Z",
+      "state": "pending_resume",
+      "stage": "official ASGI lifespan spec read; next use fixed upstream maintained sources; no process running",
+      "deadline_at": "2026-11-30T05:00:41.726Z",
+      "finish_condition": "normal startup and teardown plus partial acquisition failure; assert actual release and startup contract without external listener",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "bounded fixture using only synthetic settings and no listener",
+      "next": "pin maintained ASGI framework and use local genuine resource observations",
       "retry_policy": "one supported reversible retry",
       "recovery_attempts": 0,
       "notice_required": false
