@@ -92,6 +92,24 @@
       },
       "evidence_commit": "03a39e7d44b5c319fe75a499a86747bd8d32b687",
       "idle_supervision_next": "2026-12-01T10:00:00+08:00"
+    },
+    {
+      "task_id": "flaskr-controls-20261130",
+      "execution_id": "dot:flaskr-controls-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T02:32:10.632Z",
+      "last_progress_at": "2026-11-30T02:32:10.632Z",
+      "deadline_at": "2026-11-30T03:37:11.015Z",
+      "stage": "fetch official pinned teaching source, prepare local tools",
+      "state": "running",
+      "finish_condition": "archive third-party tests, raw local tool output, reviewed cross-module control ledger",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "public patched-code control review",
+      "retry_policy": "one reversible supported retry; no policy exceptions",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
