@@ -1,0 +1,42 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 810,
+    "sha256": "963053d1002dd7c4e796d8a97a68473c19455f5b8fca317b3220a10fa0c7ffc3"
+  },
+  "receipt.json": {
+    "bytes": 543,
+    "sha256": "0008e4a0f73d6455c209badffa98ee1c3f08fbd537da72bf5749415c79820bee"
+  },
+  "exit.txt": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "stderr.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "version.txt": {
+    "bytes": 125,
+    "sha256": "6c6f444d33878c5c75ffdcef557b663d915ada3450a6bf1ebe28dc7b7caa64da"
+  },
+  "valid.stdout": {
+    "bytes": 261,
+    "sha256": "57b8194b40da5663d653d074607d3efe8a12f6b62bf18223a828b9b47b0a5e69"
+  },
+  "valid.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mismatch.stdout": {
+    "bytes": 192,
+    "sha256": "5b291905f20f45fba7fec58fe7bfa94240a9306c480e6c70e31162ac098e9919"
+  },
+  "mismatch.stderr": {
+    "bytes": 567,
+    "sha256": "45bc04b7ccfe5d9242f65d09d353008796e665c9484d44009b69883747e46117"
+  },
+  "package_gate.py": {
+    "bytes": 2198,
+    "sha256": "79b220620b638afac4de67c7687cb8c99b28acff00aaa6b8d200e833693b5b8f"
+  }
+}

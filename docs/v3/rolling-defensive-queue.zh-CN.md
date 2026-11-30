@@ -1,12 +1,9 @@
 # 跨模块防御研究滚动队列
 
-已完成：Flaskr、urllib3 修复、FastAPI、Celery、Alembic、Click、DRF、Pydantic Settings、ASGI 生命周期及 Django 双库提交回调。见[接续台账](research-continuity-status.zh-CN.md)。
+已完成：HTTPX 进程内流关闭、SQLite WAL 备份及实际恢复、pip 离线 wheel 哈希闸门。原生 Unix 套接字集成明确受阻，已通知，不重试。[接续台账](research-continuity-status.zh-CN.md)。
 
-1. **已核对上游契约，待接续：HTTPX 异步流读取的关闭责任。** 参见 [HTTPX 异步流文档](https://www.python-httpx.org/async/#streaming-responses)。用固定第三方客户端和本地 MockTransport 独立核对完整消费与提前结束是否关闭流，分别记录消费、关闭和传输层限制，不开外部连接。
-2. **条件待办：Symfony 带完整框架上下文的 PHPStan。** 已通过平台检查但完整依赖未取得。仅在正常可验证渠道或缓存能满足固定锁时恢复，不能把工具退出或下载成功当成原生容器跑通。
-3. **待接续：SQLite 在线备份恢复契约。** 固定官方备份 API 和正常写入样本，使用虚构本地库独立读回快照、恢复和源库，验证快照时点与完整性；不重复迁移或清理工作。
+1. **待接续：SQLAlchemy 连接归还与再借出。** 正常业务与回滚控制使用真实连接池和本地 SQLite；独立核对连接标识、可见行和归还事件，不把一次再借出当成所有隔离都已验证。与数据库备份、迁移不是同一问题。
+2. **条件待办：Symfony 项目上下文。** 仅有完整、可验证的锁定依赖时恢复；还要同时验收原生 console 引导、开发容器 XML 和 Doctrine 工厂。不得自动扩大插件执行权限。参考[上游工具配置](https://github.com/symfony/demo/blob/v2.9.0/phpstan.dist.neon)与 [Runtime 文档](https://symfony.com/doc/7.4/components/runtime.html)。
+3. **待接续：Jinja 输出边界。** 使用固定模板版本与正常虚构文字，分开核对 HTML 转义、JSON 序列化态与最终消费值；外部规范核对与本地真实渲染结合，不构造攻击输入或测试外部目标。
 
-没有后台进程仍在运行。现有 30 分钟监督兜底接续，不新增排程。旧工具原件仅按获准载体与已知摘要恢复。
-
-## 下次执行前核对的上游证据
-- **Symfony**：锁中同时需要运行与开发依赖，包括 PHPStan 的 Symfony、Doctrine 两个扩展。恢复时必须核对缓存与该锁的版本及来源引用相符；不能把缺少 dist 摘要的锁当成缓存完整性证明。再分开验收正常控制台入口所需的 `vendor/autoload_runtime.php`、开发容器 XML、Doctrine 工厂。先前禁用 Composer 插件不会生成 Runtime 的引导文件；不为取得它自动扩大执行权限。参见[工具配置](https://github.com/symfony/demo/blob/v2.9.0/phpstan.dist.neon)和 [Runtime 文档](https://symfony.com/doc/7.4/components/runtime.html)。仍是条件待办，不重跑安装。
+没有后台进程仍在执行。保留既有 30 分钟监督兜底，不新增排程。旧工具原件只在可验证载体出现时恢复。

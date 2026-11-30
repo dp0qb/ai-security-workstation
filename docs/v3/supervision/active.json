@@ -428,7 +428,7 @@
       "next": "stop this scope; no local permission workaround; current safe work continues",
       "retry_policy": "one ordinary supported recovery, never bypass sandbox",
       "recovery_attempts": 0,
-      "notice_required": true,
+      "notice_required": false,
       "result": {
         "exit_code": 1,
         "error_type": "PermissionError",
@@ -436,23 +436,52 @@
         "readiness_verified": false
       },
       "incident_id": "httpx-uvicorn-uds-20261130-eperm",
-      "notification_state": "not_sent"
+      "notification_state": "accepted",
+      "notification": {
+        "message_id": "Sentinel_a2182c6eebb0819180c8cb9841284dc5",
+        "created_at": "2026-11-30T04:14:56.560123+00:00",
+        "channel": "chatgpt"
+      }
     },
     {
       "task_id": "pip-hash-gate-20261130",
       "execution_id": "dot:pip-hash-gate-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:14:09.058Z",
-      "last_progress_at": "2026-11-30T04:14:09.058Z",
+      "last_progress_at": "2026-11-30T04:15:22.361Z",
       "deadline_at": "2026-11-30T05:09:09.058Z",
-      "state": "running",
-      "stage": "official packaging integrity gate with one pinned public wheel",
+      "state": "completed",
+      "stage": "both offline controls measured; mismatch left destination empty",
       "finish_condition": "known-good hash accepted, synthetic wrong hash rejected before files are installed, read independent receipts",
+      "checkpoint": {
+        "path": "tracks/hackerone/pip-offline-hash-gate/manifest.json"
+      },
+      "next": "SQLite pooled connection lifecycle validity",
+      "retry_policy": "one ordinary supported recovery",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "valid_exit": 0,
+        "valid_files": 30,
+        "mismatch_exit": 1,
+        "mismatch_files": 0
+      }
+    },
+    {
+      "task_id": "sqlalchemy-pool-reset-20261130",
+      "execution_id": "dot:sqlalchemy-pool-reset-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T04:15:22.361Z",
+      "last_progress_at": "2026-11-30T04:15:22.361Z",
+      "deadline_at": "2026-11-30T06:00:22.361Z",
+      "state": "pending_resume",
+      "stage": "proposed transfer from restore-domain to ordinary connection reuse; no process",
+      "finish_condition": "same underlying borrowed connection with normal commit and rollback/event observations from local SQLite; no external network",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "preserve exact receipt",
-      "retry_policy": "one ordinary supported recovery",
+      "next": "verify reference and use real owned pool and isolated database",
+      "retry_policy": "one ordinary supported retry",
       "recovery_attempts": 0,
       "notice_required": false
     }

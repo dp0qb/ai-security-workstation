@@ -54,3 +54,12 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - [Django 双库提交回调](../../tracks/hackerone/django-oncommit-alias/REPORT.zh-CN.md)：3 个对照与新建只读连接回查。省略 alias 可能早于真实业务连接提交，另一连接回滚不会取消已经发生的工作库提交与回调；同连接回滚时回调为零。
 
 原始证据与第二进程回执已归档；本轮常规受控结果纳入周报。下一项 HTTPX 的上游契约已核对，已知前置条件及证据见滚动队列。无量产运行或其他排程变更。
+
+
+## 2026-11-30 · 12:10 监督接续
+
+- [HTTPX 异步流](../../tracks/hackerone/httpx-stream-ownership/REPORT.zh-CN.md)：4 项本地内存传输对照，实测底层文件各关闭一次。由此进入[自有真传输](../../tracks/hackerone/httpx-uvicorn-uds/REPORT.zh-CN.md)，当前环境返回 EPERM；无就绪证据，未重试，也未换端口。已通知。
+- [SQLite WAL 快照与恢复](../../tracks/hackerone/sqlite-backup-wal/REPORT.zh-CN.md)：4 次实际复制/恢复，5 个来源各独立回读；未提交内容不入第一份备份，后续提交及版本在第二份和恢复库一致。已随阻塞告知。
+- [pip 离线完整性闸门](../../tracks/hackerone/pip-offline-hash-gate/REPORT.zh-CN.md)：匹配摘要落盘 30 文件，不匹配退出 1 且落盘 0。例行成果纳入周报。
+
+没有后台进程正在运行。下一项是独立池归还和再借出，见[滚动队列](rolling-defensive-queue.zh-CN.md)。
