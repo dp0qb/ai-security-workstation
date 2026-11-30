@@ -812,6 +812,25 @@
         "readback": true,
         "elapsed_seconds": 0.005094
       }
+    },
+    {
+      "task_id": "wagtail-editorial-workflow-20261130",
+      "execution_id": "dot:wagtail-editorial-workflow-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "state": "running",
+      "started_at": "2026-11-30T09:40:44.707Z",
+      "last_progress_at": "2026-11-30T09:40:44.707Z",
+      "deadline_at": "2026-11-30T09:58:44.707Z",
+      "stage": "fixed 7.4.3 upstream and ordinary editorial flow; prepare hashed dependencies",
+      "finish_condition": "actual Wagtail two task approvals and file-backed persisted live/draft states, independent readback, preserve bounded runtime or exact blocker",
+      "checkpoint": {
+        "upstream_sha": "eceb34882b5e45bdf96c29222f574e9a506533a9"
+      },
+      "next": "install verified official distributions and run native action classes",
+      "recovery_attempts": 0,
+      "retry_policy": "one reversible and supported recovery only",
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T09:40:25+00:00"
     }
   ]
 }
