@@ -1,0 +1,28 @@
+{
+  "base": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+  "research_snapshot": "7ac3d54ed2f75d9479d13fe10ec49d2157e192ab",
+  "python": "3.12.14",
+  "tests": {
+    "loader_profiles": 4,
+    "negative_controls": 6,
+    "exit_code": 0,
+    "rejected_cases_printed_partial_output": false
+  },
+  "links": {
+    "unique_private_fixed_file_targets_read": 38,
+    "missing_targets": 0,
+    "local_links_missing": 0
+  },
+  "scope": {
+    "added": 16,
+    "modified_or_removed": 0,
+    "root_agents_policy": "review required before activation",
+    "copied_live_state": false,
+    "github_actions_workflow_changed": false,
+    "existing_formal_revisions_changed": false
+  },
+  "limitations": [
+    "Does not certify user-private bookmarks, scheduled deployment, automatic Skill discovery or third-party program permission.",
+    "Staging tests only; not part of seven-day production acceptance."
+  ]
+}
