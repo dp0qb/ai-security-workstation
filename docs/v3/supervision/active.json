@@ -597,11 +597,11 @@
       "task_id": "django-migration-router-placement-20261130",
       "execution_id": "dot:django-migration-router-placement-20261130",
       "kind": "owned_defensive_reliability_research",
-      "started_at": "2026-11-30T05:44:04.158Z",
-      "last_progress_at": "2026-11-30T05:44:04.158Z",
-      "deadline_at": "2026-11-30T07:14:04.158Z",
-      "state": "pending_resume",
-      "stage": "official contract verified; runtime not started",
+      "started_at": "2026-11-30T06:09:57.500Z",
+      "last_progress_at": "2026-11-30T06:09:57.500Z",
+      "deadline_at": "2026-11-30T06:34:57.500Z",
+      "state": "running",
+      "stage": "owned database migration router fixture; offline after dependency preparation",
       "finish_condition": "Django migrate against two temporary DB aliases; verify independent table placement and deliberate migration history observations",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
@@ -609,7 +609,8 @@
       "next": "reuse pinned Django wheels and independent SQLite readback",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T06:10:25+00:00"
     }
   ]
 }
