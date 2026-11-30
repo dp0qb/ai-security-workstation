@@ -764,11 +764,11 @@
       "task_id": "django-import-export-single-step-batch-20261130",
       "execution_id": "dot:django-import-export-single-step-batch-20261130",
       "kind": "owned_defensive_reliability_research",
-      "started_at": "2026-11-30T08:45:03.293Z",
-      "last_progress_at": "2026-11-30T08:45:03.293Z",
-      "deadline_at": "2026-11-30T10:45:03.293Z",
-      "state": "pending_resume",
-      "stage": "one-step path pinned from upstream, no new test running",
+      "started_at": "2026-11-30T09:12:17.626Z",
+      "last_progress_at": "2026-11-30T09:12:17.626Z",
+      "deadline_at": "2026-11-30T09:37:17.626Z",
+      "state": "running",
+      "stage": "registered: pinned dependencies, owned SQLite CSV and independent state readback",
       "finish_condition": "normal two-row batch commits, mixed valid/invalid batch leaves zero new rows with configured transaction and validation rollback; actual admin path and independent SQLite readback",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
@@ -776,7 +776,8 @@
       "next": "reuse installed/reconstructible source and hashed deps; no rerun of prior two-step CSV tests",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T09:10:25+00:00"
     }
   ]
 }
