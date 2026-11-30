@@ -1,0 +1,28 @@
+........................                                                 [100%]
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_auth.py::test_register
+PASSED tests/test_auth.py::test_register_validate_input[--Username is required.]
+PASSED tests/test_auth.py::test_register_validate_input[a--Password is required.]
+PASSED tests/test_auth.py::test_register_validate_input[test-test-already registered]
+PASSED tests/test_auth.py::test_login
+PASSED tests/test_auth.py::test_login_validate_input[a-test-Incorrect username.]
+PASSED tests/test_auth.py::test_login_validate_input[test-a-Incorrect password.]
+PASSED tests/test_auth.py::test_logout
+PASSED tests/test_blog.py::test_index
+PASSED tests/test_blog.py::test_login_required[/create]
+PASSED tests/test_blog.py::test_login_required[/1/update]
+PASSED tests/test_blog.py::test_login_required[/1/delete]
+PASSED tests/test_blog.py::test_author_required
+PASSED tests/test_blog.py::test_exists_required[/2/update]
+PASSED tests/test_blog.py::test_exists_required[/2/delete]
+PASSED tests/test_blog.py::test_create
+PASSED tests/test_blog.py::test_update
+PASSED tests/test_blog.py::test_create_update_validate[/create]
+PASSED tests/test_blog.py::test_create_update_validate[/1/update]
+PASSED tests/test_blog.py::test_delete
+PASSED tests/test_db.py::test_get_close_db
+PASSED tests/test_db.py::test_init_db_command
+PASSED tests/test_factory.py::test_config
+PASSED tests/test_factory.py::test_hello
+24 passed in 0.58s

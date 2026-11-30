@@ -1,0 +1,8 @@
+id	reference	outcome
+A1	test_login_required	anonymous creation/edit controls reject access
+A2	test_author_required	authenticated non-owner cannot mutate the fixture post
+A3	test_exists_required	absent post is distinct from access denial
+A4	test_register	Persisted password differs from user input and verifies as a hash
+A5	test_create	test-backed normal creation persists author identity
+A6	test_update	test-backed owner update persists revision
+A7	test_delete	test-backed owner delete removes fixture row

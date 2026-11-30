@@ -1,0 +1,38 @@
+{
+  "REPORT.zh-CN.md": {
+    "sha256": "8a263d41831e5f80f4535f12afaabb8cfc220afb0aa1732536565421c3b2e91c",
+    "bytes": 1407
+  },
+  "check.py": {
+    "sha256": "6a9006012b3debdfd8316226d511f1d1bc99b2226fa034c79eba9e0243b72cff",
+    "bytes": 665
+  },
+  "acquire.py": {
+    "sha256": "c2a118b4e02b34cb4410cd1a0650204bf5672ab50c68a785e553fc679c7b0a42",
+    "bytes": 788
+  },
+  "receipt.json": {
+    "sha256": "034e616aab3cb0a31377af43c235320bf5ed18e66087bda985d94d0d43c3bb52",
+    "bytes": 121
+  },
+  "stderr.txt": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "exit.txt": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  "wheel.json": {
+    "sha256": "715a1d895f55302884ea8681e2f59d51c07abe1e7cc3b9e60b0f5cf8d5b3d103",
+    "bytes": 397
+  },
+  "import-preflight.stderr": {
+    "sha256": "b33898eb59c22b7b555a7645f31a080f2837c136efb5455f015907f7fb4deea2",
+    "bytes": 335
+  },
+  "receipt-observer-mismatch.stderr": {
+    "sha256": "0fc15a8ded9ce919d8845817c6c2e153d95591294dc576b8b652467b39966757",
+    "bytes": 220
+  }
+}

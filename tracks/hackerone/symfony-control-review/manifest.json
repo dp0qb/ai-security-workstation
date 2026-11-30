@@ -1,0 +1,10 @@
+{
+  "PRELIM.zh-CN.md": {
+    "sha256": "a00e540724f12f64c88b86c6f98d5b5935c85fcabf59585ab7d839ae05666e58",
+    "bytes": 833
+  },
+  "out/php-lint.stdout": {
+    "sha256": "35f9d4a4ff4ea70cd601780dda80a829a85a895d1a233585137df62ba5d14289",
+    "bytes": 188
+  }
+}

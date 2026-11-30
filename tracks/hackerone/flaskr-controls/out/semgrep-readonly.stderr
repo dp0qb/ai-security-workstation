@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "/tmp/flaskr-audit/semgrep-tool/bin/pysemgrep", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/console_scripts/pysemgrep.py", line 64, in main
+    sys.exit(semgrep.main.main())
+             ^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/main.py", line 146, in main
+    cli(prog_name="semgrep")
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 1569, in __call__
+    return self.main(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 1490, in main
+    rv = self.invoke(ctx)
+         ^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 1967, in invoke
+    super().invoke(ctx)
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 1353, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 907, in invoke
+    return callback(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/click/decorators.py", line 34, in new_func
+    return f(get_current_context(), *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/cli.py", line 74, in cli
+    state = get_state()
+            ^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/state.py", line 170, in get_state
+    return ctx.ensure_object(SemgrepState)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/flaskr-audit/semgrep-tool/click/core.py", line 754, in ensure_object
+    self.obj = rv = object_type()
+                    ^^^^^^^^^^^^^
+  File "<attrs generated methods semgrep.state.SemgrepState>", line 67, in __init__
+  File "<attrs generated methods semgrep.terminal.Terminal>", line 28, in __init__
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/terminal.py", line 39, in __attrs_post_init__
+    self.configure()
+  File "/tmp/flaskr-audit/semgrep-tool/semgrep/terminal.py", line 92, in configure
+    env.user_log_file.parent.mkdir(parents=True, exist_ok=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1311, in mkdir
+    os.mkdir(self, mode)
+OSError: [Errno 30] Read-only file system: '/home/agent/.config/.semgrep'

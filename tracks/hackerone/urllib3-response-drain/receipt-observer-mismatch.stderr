@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/patched-response-review/check.py", line 9, in <module>
+    assert not a._has_decoded_content and a.closed
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

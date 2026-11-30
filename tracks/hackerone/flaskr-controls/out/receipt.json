@@ -1,0 +1,108 @@
+{
+  "python": "3.12.14",
+  "pypi_resolved": [
+    [
+      "Flask",
+      "3.1.2"
+    ],
+    [
+      "Jinja2",
+      "3.1.6"
+    ],
+    [
+      "MarkupSafe",
+      "3.0.4"
+    ],
+    [
+      "PyYAML",
+      "6.0.4"
+    ],
+    [
+      "Pygments",
+      "2.21.0"
+    ],
+    [
+      "Werkzeug",
+      "3.1.9"
+    ],
+    [
+      "bandit",
+      "1.9.2"
+    ],
+    [
+      "blinker",
+      "1.9.0"
+    ],
+    [
+      "click",
+      "8.5.1"
+    ],
+    [
+      "iniconfig",
+      "2.3.1"
+    ],
+    [
+      "itsdangerous",
+      "2.2.0"
+    ],
+    [
+      "markdown-it-py",
+      "4.3.0"
+    ],
+    [
+      "mdurl",
+      "0.1.2"
+    ],
+    [
+      "packaging",
+      "26.4"
+    ],
+    [
+      "pluggy",
+      "1.7.0"
+    ],
+    [
+      "pytest",
+      "9.2.0"
+    ],
+    [
+      "rich",
+      "15.0.0"
+    ],
+    [
+      "stevedore",
+      "5.10.0"
+    ]
+  ],
+  "runs": [
+    {
+      "name": "bandit",
+      "args": [
+        "bandit",
+        "-r",
+        "flaskr",
+        "-f",
+        "json"
+      ],
+      "exit": 1,
+      "seconds": 0.232163,
+      "stdout_bytes": 2699,
+      "stderr_bytes": 152
+    },
+    {
+      "name": "upstream-pytest",
+      "args": [
+        "pytest",
+        "-q",
+        "-rA",
+        "-p",
+        "no:cacheprovider",
+        "tests"
+      ],
+      "exit": 0,
+      "seconds": 0.96833,
+      "stdout_bytes": 1585,
+      "stderr_bytes": 0
+    }
+  ]
+}

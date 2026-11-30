@@ -1,0 +1,11 @@
+{
+  "filename": "urllib3-2.6.3-py3-none-any.whl",
+  "sha256": "bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4",
+  "url": "https://files.pythonhosted.org/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl",
+  "size": 131584,
+  "source_matches_wheel": [
+    "response.py",
+    "connectionpool.py",
+    "poolmanager.py"
+  ]
+}

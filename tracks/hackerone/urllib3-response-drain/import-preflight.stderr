@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/patched-response-review/check.py", line 2, in <module>
+    from urllib3.response import HTTPResponse
+  File "/tmp/patched-response-review/urllib3/src/urllib3/__init__.py", line 17, in <module>
+    from ._version import __version__
+ModuleNotFoundError: No module named 'urllib3._version'

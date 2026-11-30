@@ -1,0 +1,10 @@
+rules:
+  - id: configuration-secret-key-literal
+    message: Review whether this literal persists in effective production configuration.
+    severity: WARNING
+    languages: [python]
+    patterns:
+      - pattern: $CFG.from_mapping(..., SECRET_KEY=$KEY, ...)
+      - metavariable-regex:
+          metavariable: $KEY
+          regex: ^['"]

@@ -1,0 +1,5 @@
+[00.07][ERROR]: Error: exception Unix_error: No such file or directory execvp pysemgrep
+Raised by primitive operation at Unix in file "unix.ml" (inlined), line 214, characters 0-67
+Called from Pysemgrep.pysemgrep in file "OSS/src/osemgrep/core/Pysemgrep.ml", line 73, characters 7-32
+Called from CLI.safe_run in file "OSS/src/osemgrep/cli/CLI.ml", line 217, characters 8-12
+
