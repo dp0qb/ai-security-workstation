@@ -546,16 +546,42 @@
       "execution_id": "dot:django-streaming-atomic-boundary-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T05:41:35.588Z",
-      "last_progress_at": "2026-11-30T05:41:35.588Z",
+      "last_progress_at": "2026-11-30T05:43:19.160Z",
       "deadline_at": "2026-11-30T06:06:35.588Z",
-      "state": "running",
-      "stage": "cloud attached; running dated offline Django test-client and SQLite fixture",
+      "state": "completed",
+      "stage": "executed, separately read back, and archived",
       "finish_condition": "operational phases for transaction ownership, lazy stream execution, and rows independently read; no listener",
+      "checkpoint": {
+        "path": "tracks/hackerone/django-streaming-atomic-boundary/manifest.json"
+      },
+      "next": "SQLite per-connection foreign-key enforcement and stored-state audit",
+      "retry_policy": "one ordinary supported retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T05:40:25+00:00",
+      "result": {
+        "elapsed_seconds": 0.004253,
+        "scenarios": 2,
+        "observations": 10,
+        "rows_read_back": 1,
+        "live_socket": false
+      }
+    },
+    {
+      "task_id": "sqlite-fk-enforcement-20261130",
+      "execution_id": "dot:sqlite-fk-enforcement-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T05:43:19.160Z",
+      "last_progress_at": "2026-11-30T05:43:19.160Z",
+      "deadline_at": "2026-11-30T06:03:19.160Z",
+      "state": "running",
+      "stage": "initializing owned SQLite fixtures",
+      "finish_condition": "verify connection settings, protective rejection, referential integrity and ordinary allowed writes via independent readback",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
-      "next": "pin official Django source and expected transaction contract",
-      "retry_policy": "one ordinary supported retry",
+      "next": "record result in same private branch",
+      "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false,
       "resume_trigger": "2026-11-30T05:40:25+00:00"

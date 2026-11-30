@@ -1,0 +1,89 @@
+{
+  "django": "5.2.8",
+  "sqlite": "3.53.1",
+  "stream_status": 200,
+  "stream_body": "owned-report",
+  "events": [
+    {
+      "phase": "middleware_enter",
+      "atomic": false,
+      "autocommit": true,
+      "visible": []
+    },
+    {
+      "phase": "view_after_insert",
+      "atomic": true,
+      "autocommit": false,
+      "visible": []
+    },
+    {
+      "phase": "view_commit",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "middleware_leave",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "client_before_iteration",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "generator_enter",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "generator_end",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "middleware_enter",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "failing_view_after_insert",
+      "atomic": true,
+      "autocommit": false,
+      "visible": [
+        "accepted_view"
+      ]
+    },
+    {
+      "phase": "middleware_leave",
+      "atomic": false,
+      "autocommit": true,
+      "visible": [
+        "accepted_view"
+      ]
+    }
+  ],
+  "expected_view_exception": true,
+  "persisted": [
+    "accepted_view"
+  ],
+  "elapsed_seconds": 0.004253
+}
