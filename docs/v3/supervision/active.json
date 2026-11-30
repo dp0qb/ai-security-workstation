@@ -60,19 +60,32 @@
       "execution_id": "dot:django-file-retirement-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T02:12:00.405Z",
-      "last_progress_at": "2026-11-30T02:12:00.405Z",
+      "last_progress_at": "2026-11-30T02:14:21.345Z",
       "deadline_at": "2026-11-30T03:22:00.405Z",
-      "stage": "freeze dependency and application acceptance cases",
-      "state": "in_progress",
+      "stage": "actual and verifier complete; archive attached in this commit",
+      "state": "completed",
       "finish_condition": "Real Django FileSystemStorage and SQLite, ordinary document retirement and rollback, one interrupted cleanup handoff, independent state check and immutable GitHub evidence",
       "checkpoint": {
-        "base": "8609f3fc0078390522c447893b8fbcba4ada3f37",
-        "focus": "owned synthetic document retirement; no service access"
+        "path": "tracks/hackerone/django-file-retirement/manifest.json",
+        "manifest_sha256": "c09243df37489b32ef84f16c89199a148db211c176347707ec86a43ad13c2cb4"
       },
-      "next": "prepare fixed runtime and run real-component lifecycle; preserve before exit",
+      "next": "stop this sample; only resume this line for authorized adoption need, actual multi-worker claim or distinct storage backend",
       "retry_policy": "one ordinary reversible recovery if needed within existing cost and scope",
       "recovery_attempts": 0,
-      "notification_state": "not_sent"
+      "notification_state": "not_sent",
+      "result": {
+        "distinct_processes": 12,
+        "observations": 5,
+        "normal_exits": 11,
+        "injected_exit": 72,
+        "control_file_digest_unchanged": true,
+        "code_readback_quality_check": "passed",
+        "elapsed_seconds": 8.933403,
+        "django": "5.2.8",
+        "python": "3.12.14"
+      },
+      "estimated_active_turn_at_archive_seconds": 141,
+      "notice_required": true
     }
   ]
 }

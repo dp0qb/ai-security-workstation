@@ -29,3 +29,7 @@
 |旧工具原件|实际阻塞，继续保留|仅在出现获准的新档案入口或原始载体时按已有摘要比对；不重跑旧题，不阻塞结账研究。|
 
 只读核对发现：[原生 OrderCreator](https://github.com/django-oscar/django-oscar/blob/d0a70850abf8e4229d4971aa7e8f4643326ec9f3/src/oscar/apps/order/utils.py#L76-L137) 在订单事务内按库存 ID 更新库存；[Checkout 外层](https://github.com/django-oscar/django-oscar/blob/d0a70850abf8e4229d4971aa7e8f4643326ec9f3/src/oscar/apps/checkout/mixins.py#L90-L177) 随后才提交购物篮、处理成功事件。源码只证明这些边界，不能替代运行结果。接续限于独立有价值、平台允许的防御工作；不将原问题改写后重试。正式情报、PR #5 与四项监督排程不变。
+
+## 2026-11-30 · Django 文件退役与中断恢复
+
+**已完成。** [状态、实测和逐文件摘要](../../tracks/hackerone/django-file-retirement/REPORT.zh-CN.md)：12 个独立进程，5 次只读状态核对。删除后、提交回执前中断，恢复后只写一条回执，重复请求没有多建待办，邻居文件不变。实际使用 Django 5.2.8 的 FileSystemStorage 与 SQLite；8.933403 秒，不含准备和归档。尚未验证多 worker 同时认领、远端存储及实际下载控制。自有样本已达停止条件；仅明确接入需求时再扩展。旧工具原件和被拦截的 Oscar 任务状态未变。正式情报及其它排程不变。

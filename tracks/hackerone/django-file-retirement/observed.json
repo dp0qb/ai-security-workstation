@@ -1,0 +1,232 @@
+{
+  "actual_program_seconds": 8.933403,
+  "python": "3.12.14",
+  "processes": 12,
+  "five_independent_observations": true,
+  "temporary_root_removed": true,
+  "results": [
+    {
+      "case": "seed",
+      "exit": 0,
+      "seconds": 0.728414,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "phase": "seed",
+        "pid": 8,
+        "seeded_documents": 2
+      }
+    },
+    {
+      "case": "initial",
+      "exit": 0,
+      "seconds": 0.762179,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "docs": {
+          "neighbor.txt": false,
+          "retire-me.txt": false
+        },
+        "files": {
+          "neighbor.txt": "ed14e9cf56c9c0c098ebe5f80aafe8af6d4e8bf422fd3a93862c336ee2e78e7e",
+          "retire-me.txt": "39e56a7a6fa68f09f08340e6df10513d84a2cda2a08ab5285ad96463202e10c4"
+        },
+        "independent_read_only": true,
+        "intents": [],
+        "phase": "observe",
+        "pid": 9
+      }
+    },
+    {
+      "case": "rollback_request",
+      "exit": 0,
+      "seconds": 0.824964,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "phase": "request_abort",
+        "pid": 10,
+        "response": {
+          "retired": false
+        },
+        "status": 409
+      }
+    },
+    {
+      "case": "after_rollback",
+      "exit": 0,
+      "seconds": 0.738489,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "docs": {
+          "neighbor.txt": false,
+          "retire-me.txt": false
+        },
+        "files": {
+          "neighbor.txt": "ed14e9cf56c9c0c098ebe5f80aafe8af6d4e8bf422fd3a93862c336ee2e78e7e",
+          "retire-me.txt": "39e56a7a6fa68f09f08340e6df10513d84a2cda2a08ab5285ad96463202e10c4"
+        },
+        "independent_read_only": true,
+        "intents": [],
+        "phase": "observe",
+        "pid": 11
+      }
+    },
+    {
+      "case": "normal_request",
+      "exit": 0,
+      "seconds": 0.748763,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "phase": "request_done",
+        "pid": 12,
+        "response": {
+          "accepted": true,
+          "new_intent": true
+        },
+        "status": 202
+      }
+    },
+    {
+      "case": "duplicate_request",
+      "exit": 0,
+      "seconds": 0.783728,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "phase": "request_done",
+        "pid": 13,
+        "response": {
+          "accepted": true,
+          "new_intent": false
+        },
+        "status": 202
+      }
+    },
+    {
+      "case": "after_commit",
+      "exit": 0,
+      "seconds": 0.741622,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "docs": {
+          "neighbor.txt": false,
+          "retire-me.txt": true
+        },
+        "files": {
+          "neighbor.txt": "ed14e9cf56c9c0c098ebe5f80aafe8af6d4e8bf422fd3a93862c336ee2e78e7e",
+          "retire-me.txt": "39e56a7a6fa68f09f08340e6df10513d84a2cda2a08ab5285ad96463202e10c4"
+        },
+        "independent_read_only": true,
+        "intents": [
+          [
+            "retire-me.txt",
+            false
+          ]
+        ],
+        "phase": "observe",
+        "pid": 14
+      }
+    },
+    {
+      "case": "unexpected_worker_exit",
+      "exit": 72,
+      "seconds": 0.667557,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "file_existed_before": true,
+        "file_exists_after": false,
+        "handled": "stopped_before_receipt",
+        "initial_done": false,
+        "phase": "worker_interrupt",
+        "pid": 15
+      }
+    },
+    {
+      "case": "after_exit",
+      "exit": 0,
+      "seconds": 0.726894,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "docs": {
+          "neighbor.txt": false,
+          "retire-me.txt": true
+        },
+        "files": {
+          "neighbor.txt": "ed14e9cf56c9c0c098ebe5f80aafe8af6d4e8bf422fd3a93862c336ee2e78e7e",
+          "retire-me.txt": null
+        },
+        "independent_read_only": true,
+        "intents": [
+          [
+            "retire-me.txt",
+            false
+          ]
+        ],
+        "phase": "observe",
+        "pid": 16
+      }
+    },
+    {
+      "case": "retry",
+      "exit": 0,
+      "seconds": 0.72207,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "file_existed_before": false,
+        "file_exists_after": false,
+        "handled": "receipt_committed",
+        "initial_done": false,
+        "phase": "worker_done",
+        "pid": 17
+      }
+    },
+    {
+      "case": "duplicate_worker_delivery",
+      "exit": 0,
+      "seconds": 0.75215,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "file_existed_before": false,
+        "handled": "skip_completed",
+        "initial_done": true,
+        "phase": "worker_done",
+        "pid": 18
+      }
+    },
+    {
+      "case": "final",
+      "exit": 0,
+      "seconds": 0.73568,
+      "stderr_bytes": 0,
+      "result": {
+        "django": "5.2.8",
+        "docs": {
+          "neighbor.txt": false,
+          "retire-me.txt": true
+        },
+        "files": {
+          "neighbor.txt": "ed14e9cf56c9c0c098ebe5f80aafe8af6d4e8bf422fd3a93862c336ee2e78e7e",
+          "retire-me.txt": null
+        },
+        "independent_read_only": true,
+        "intents": [
+          [
+            "retire-me.txt",
+            true
+          ]
+        ],
+        "phase": "observe",
+        "pid": 19
+      }
+    }
+  ]
+}
