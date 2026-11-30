@@ -89,3 +89,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 15:10 监督接续
 
 [pytest 证据分类](../../tracks/hackerone/pytest-evidence-classification/REPORT.zh-CN.md)：3 次真实执行，4 项绿色控制只含 1 次普通通过；XML 聚合计 2 次（另一次是非严格 XPASS），严格 XPASS 为失败。原件终端、退出及 XML 都保存。只读核对当天正式 CISA 回执存在且版本匹配，未重采或给晚审计数。继续已排队日志交接，并转向跨模块业务链。没有新增排程或即时通知。
+
+## 2026-11-30 · 15:40 监督接续
+
+[Python 队列日志](../../tracks/hackerone/python-queue-file-handoff/REPORT.zh-CN.md)：两个真实生产进程，监听收 8 条，6 条应入档逐项匹配，2 条是配置过滤，0 非预期缺失/重复。未测异常终止，也不重复同类。已核当天 CISA 回执的状态沿用 15:10，不再次读取或重采。下一项是 Django ORM 提交到 Celery worker 的跨模块业务验证。

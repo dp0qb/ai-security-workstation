@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "producer_exits": [
+    0,
+    0
+  ],
+  "start_method": "spawn",
+  "received": [
+    "beta:diagnostic",
+    "beta:1",
+    "beta:2",
+    "beta:3",
+    "alpha:diagnostic",
+    "alpha:1",
+    "alpha:2",
+    "alpha:3"
+  ],
+  "handler_closed": true,
+  "elapsed_seconds": 0.061673
+}

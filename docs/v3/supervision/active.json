@@ -681,19 +681,46 @@
       "execution_id": "dot:python-queue-file-handoff-20261130",
       "kind": "owned_defensive_evidence_research",
       "started_at": "2026-11-30T07:39:53.369Z",
-      "last_progress_at": "2026-11-30T07:39:53.369Z",
+      "last_progress_at": "2026-11-30T07:40:53.848Z",
       "deadline_at": "2026-11-30T08:04:53.369Z",
-      "state": "running",
-      "stage": "local Python bounded two-producer logging test",
+      "state": "completed",
+      "stage": "two producer processes, actual file, independent exact-ID readback",
       "finish_condition": "two normal producers, single listener, expected identifiers and per-producer sequence independently read from closed file; explicit level filtering control",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/python-queue-file-handoff/manifest.json"
       },
-      "next": "run on existing cloud CPython, then focus on cross-module workflow guard",
+      "next": "Django/Celery explicit business-alias commit-to-worker",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T07:40:25+00:00"
+      "resume_trigger": "2026-11-30T07:40:25+00:00",
+      "result": {
+        "elapsed_seconds": 0.061673,
+        "producers": 2,
+        "listener_received": 8,
+        "persisted": 6,
+        "intentionally_filtered": 2,
+        "unexpected_missing": 0,
+        "unexpected_duplicate": 0
+      }
+    },
+    {
+      "task_id": "django-celery-commit-handoff-20261130",
+      "execution_id": "dot:django-celery-commit-handoff-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T07:40:53.848Z",
+      "last_progress_at": "2026-11-30T07:40:53.848Z",
+      "deadline_at": "2026-11-30T09:20:53.848Z",
+      "state": "pending_resume",
+      "stage": "fixed upstream helper reviewed; no broker or worker running",
+      "finish_condition": "actual memory broker and local worker chain tied to default commit, explicit business alias commit, and business alias rollback; verify real database rows, worker observation and receipt under same business key",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "reuse exact tested Celery and Django dependency locks; no network transport",
+      "retry_policy": "one ordinary supported reversible recovery",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
