@@ -1,0 +1,1 @@
+{"separate_process": true, "owned_rows": ["child", "parent"], "confirmed_distinct_connection_owner": true}

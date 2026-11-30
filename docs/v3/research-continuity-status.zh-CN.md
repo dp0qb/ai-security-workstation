@@ -81,3 +81,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 14:10 监督接续
 
 [两库迁移与物理落点](../../tracks/hackerone/django-migration-router-placement/REPORT.zh-CN.md)：两次原生 migrate 均报 OK 且有迁移记录，但业务表和正常测试行只在允许库，另起只读进程实查。属于框架预期行为，纳入周报。下一项核对父进程预初始化、子进程独立建池，不再次研究同一进程的归还回滚。四项排程和正式运行均未修改。
+
+## 2026-11-30 · 14:40 监督接续
+
+[SQLAlchemy 进程池归属](../../tracks/hackerone/sqlalchemy-worker-pool-ownership/REPORT.zh-CN.md)已实测：子进程替换自己的池并新建连接，父进程仍使用原连接；独立读者实查两条业务记录。属于预期隔离配置，未测网络数据库或异常退出。列入周报。下一项为 pytest 归档分类，Python 日志随后，保持四项既有排程。

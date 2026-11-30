@@ -1,0 +1,67 @@
+{
+  "sqlalchemy": "2.0.58",
+  "sqlite": "3.53.1",
+  "child": {
+    "pid": 6,
+    "owner": [
+      6,
+      2
+    ],
+    "pool_replaced": true,
+    "events_in_child": [
+      [
+        "connect",
+        6,
+        [
+          6,
+          2
+        ]
+      ],
+      [
+        "checkout",
+        6,
+        [
+          6,
+          2
+        ]
+      ]
+    ]
+  },
+  "child_exit": 0,
+  "parent_owner": [
+    5,
+    1
+  ],
+  "parent_same_pool": true,
+  "parent_events": [
+    [
+      "connect",
+      5,
+      [
+        5,
+        1
+      ]
+    ],
+    [
+      "checkout",
+      5,
+      [
+        5,
+        1
+      ]
+    ],
+    [
+      "checkout",
+      5,
+      [
+        5,
+        1
+      ]
+    ]
+  ],
+  "independent_rows": [
+    "child",
+    "parent"
+  ],
+  "elapsed_seconds": 0.015476
+}

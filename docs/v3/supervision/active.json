@@ -624,19 +624,45 @@
       "execution_id": "dot:sqlalchemy-worker-pool-ownership-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T06:41:16.839Z",
-      "last_progress_at": "2026-11-30T06:41:16.839Z",
+      "last_progress_at": "2026-11-30T06:42:20.640Z",
       "deadline_at": "2026-11-30T07:06:16.839Z",
-      "state": "running",
-      "stage": "Dot Cloud local initialization and official child-local pool control",
+      "state": "completed",
+      "stage": "real child process; connection ownership and SQLite rows independently verified",
       "finish_condition": "official child-local pool setup; record distinct connection creator/checkout process identities and independent normal business row",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/sqlalchemy-worker-pool-ownership/manifest.json"
       },
-      "next": "reuse earlier fixed SQLAlchemy lock; no shared operations on inherited handles",
+      "next": "pytest terminal vs JUnit evidence fidelity",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T06:40:25+00:00"
+      "resume_trigger": "2026-11-30T06:40:25+00:00",
+      "result": {
+        "elapsed_seconds": 0.015476,
+        "processes": 2,
+        "distinct_creators": 2,
+        "parent_pool_retained": true,
+        "rows": 2,
+        "worker_exit": 0
+      }
+    },
+    {
+      "task_id": "pytest-evidence-classification-20261130",
+      "execution_id": "dot:pytest-evidence-classification-20261130",
+      "kind": "owned_defensive_evidence_research",
+      "started_at": "2026-11-30T06:42:20.640Z",
+      "last_progress_at": "2026-11-30T06:42:20.640Z",
+      "deadline_at": "2026-11-30T08:12:20.640Z",
+      "state": "pending_resume",
+      "stage": "upstream independent controls identified; pytest not installed in current runtime; no subprocess running",
+      "finish_condition": "pin pytest 8.4.2; compare 5+ expected statuses across terminal, exit and actual JUnit format, including strict outcome",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "install user-space hash-verified official wheels; run once without external plugins",
+      "retry_policy": "one ordinary supported reversible recovery",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
