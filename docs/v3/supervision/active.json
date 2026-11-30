@@ -785,6 +785,31 @@
         "mixed_committed_rows": 0,
         "independent_sqlite_readback": true
       }
+    },
+    {
+      "task_id": "django-reversion-related-restore-20261130",
+      "execution_id": "dot:django-reversion-related-restore-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "state": "running",
+      "started_at": "2026-11-30T09:15:15.863Z",
+      "last_progress_at": "2026-11-30T09:15:15.863Z",
+      "deadline_at": "2026-11-30T09:35:15.863Z",
+      "stage": "pinned upstream docs/code; test actual revision graph restore and unrelated row preservation",
+      "finish_condition": "version capture, main-object and linked-object recovery, later links retained with default and scoped removal only when explicitly selected, durable independent readback",
+      "checkpoint": {
+        "upstream_sha": "f5a287efecc7c48285edc86e2fe478c9a3e68dbb",
+        "wheel": {
+          "url": "https://files.pythonhosted.org/packages/01/a4/a121b28a45ba3ff85f1b4d1b7858fa41329e460637fbe942f358ca79e30f/django_reversion-6.5.2-py3-none-any.whl",
+          "sha256": "34a18f45f9a735bb9f33bb5494773e69df11ff797e6b13c379dfdf529437cc8e",
+          "size": 93063,
+          "requires_dist": [
+            "django>=5.2"
+          ]
+        }
+      },
+      "next": "execute fixed benign model graph against actual Django-reversion SQLite",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
