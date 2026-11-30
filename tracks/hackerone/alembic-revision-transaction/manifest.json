@@ -1,0 +1,34 @@
+{
+  "check.py": {
+    "bytes": 4985,
+    "sha256": "568a860d0e911306a37a2e36c4e089832813c87549de2ebd72c1e39b2889bed1"
+  },
+  "verify.py": {
+    "bytes": 733,
+    "sha256": "9ad0bbcb6713a3d900a8e1646a6535cac53f74fd864f532a0fdf0c9094e62da1"
+  },
+  "REPORT.zh-CN.md": {
+    "bytes": 1670,
+    "sha256": "3ce3bcd9d6af057893e9b0cd6696b262b53f6f610980922fd6c69b2676df0333"
+  },
+  "out/receipt.json": {
+    "bytes": 2496,
+    "sha256": "ebfab5155fc875a246230412a881523503fe99db6c1de8eb5b1b2a572d508df7"
+  },
+  "out/exit.txt": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "out/stderr.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "out/verification.stdout": {
+    "bytes": 69,
+    "sha256": "4a1df3d3a0e3a95832d01313330072ea77baab0782a284716730702255f2b316"
+  },
+  "out/dependency-lock.json": {
+    "bytes": 2086,
+    "sha256": "7efb7eba2f09c5c9ba7350a4e4e878e9b8b36a5024e58eb9ccb220228bdc19e1"
+  }
+}

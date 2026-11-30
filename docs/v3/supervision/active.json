@@ -188,19 +188,43 @@
       "execution_id": "dot:alembic-batch-controls-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T02:40:23.400Z",
-      "last_progress_at": "2026-11-30T03:11:38.058Z",
-      "state": "running",
-      "stage": "scheduled continuation; SQLite migration ledger and failure/rollback matrix",
+      "last_progress_at": "2026-11-30T03:13:07.120Z",
+      "state": "completed",
+      "stage": "scheduled continuation executed, second-process receipt validation passed; archived",
       "finish_condition": "compare revision ledger, actual SQL schema and rows after an independently justified alternate migration branch",
       "deadline_at": "2026-11-30T04:20:23.400Z",
       "checkpoint": {
-        "path": "tracks/hackerone/alembic-batch-controls/manifest.json"
+        "path": "tracks/hackerone/alembic-revision-transaction/manifest.json"
       },
-      "next": "use initial Alembic evidence, continue companion transaction boundary case at scheduled fallback unless earlier wake",
+      "next": "Click provenance comparison",
       "retry_policy": "one supported recovery, no policy exceptions",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T03:10:25+00:00"
+      "resume_trigger": "2026-11-30T03:10:25+00:00",
+      "result": {
+        "legacy_partial_schema_retained": true,
+        "explicit_schema_and_row_rolled_back": true,
+        "explicit_normal_rerun_committed": true,
+        "readback_after_close": true
+      }
+    },
+    {
+      "task_id": "click-source-provenance-20261130",
+      "execution_id": "dot:click-source-provenance-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T03:13:07.120Z",
+      "last_progress_at": "2026-11-30T03:13:07.120Z",
+      "deadline_at": "2026-11-30T04:13:07.120Z",
+      "state": "running",
+      "stage": "independent documented expectations and fixed local Click study",
+      "finish_condition": "verify five benign precedence cases against official source and runtime evidence",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "Symfony vendor context, DRF independent preparation if needed",
+      "retry_policy": "one ordinarily supported retry",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }

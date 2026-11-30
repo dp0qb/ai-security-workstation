@@ -1,0 +1,121 @@
+{
+  "tool_versions": {
+    "alembic": "1.17.2",
+    "sqlalchemy": "2.0.58",
+    "sqlite": "3.53.1"
+  },
+  "rows_are_fictional": true,
+  "independent_readback": "new read-only sqlite connection after writer closes",
+  "fixtures_cleaned": true,
+  "cases": {
+    "legacy": {
+      "baseline": {
+        "outcome": "committed",
+        "seconds": 0.014604
+      },
+      "before": {
+        "revision": "base01",
+        "columns": [
+          "id",
+          "label"
+        ],
+        "rows": [
+          [
+            1,
+            "assigned"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "interrupted": {
+        "outcome": "expected fixture stop",
+        "seconds": 0.003698,
+        "before_ddl_transaction": false,
+        "after_ddl_transaction": false,
+        "after_dml_transaction": true
+      },
+      "readback": {
+        "revision": "base01",
+        "columns": [
+          "id",
+          "label",
+          "note"
+        ],
+        "rows": [
+          [
+            1,
+            "assigned",
+            null
+          ]
+        ],
+        "integrity": "ok"
+      }
+    },
+    "explicit": {
+      "baseline": {
+        "outcome": "committed",
+        "seconds": 0.003857
+      },
+      "before": {
+        "revision": "base01",
+        "columns": [
+          "id",
+          "label"
+        ],
+        "rows": [
+          [
+            1,
+            "assigned"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "interrupted": {
+        "outcome": "expected fixture stop",
+        "seconds": 0.018775,
+        "before_ddl_transaction": true,
+        "after_ddl_transaction": true,
+        "after_dml_transaction": true
+      },
+      "readback": {
+        "revision": "base01",
+        "columns": [
+          "id",
+          "label"
+        ],
+        "rows": [
+          [
+            1,
+            "assigned"
+          ]
+        ],
+        "integrity": "ok"
+      },
+      "rerun": {
+        "execution": {
+          "outcome": "committed",
+          "seconds": 0.003081,
+          "before_ddl_transaction": true,
+          "after_ddl_transaction": true,
+          "after_dml_transaction": true
+        },
+        "readback": {
+          "revision": "note02",
+          "columns": [
+            "id",
+            "label",
+            "note"
+          ],
+          "rows": [
+            [
+              1,
+              "reconciled",
+              "reviewed"
+            ]
+          ],
+          "integrity": "ok"
+        }
+      }
+    }
+  }
+}
