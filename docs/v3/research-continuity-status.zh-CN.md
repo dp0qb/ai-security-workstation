@@ -25,7 +25,7 @@
 
 |任务|状态|下一步|
 |---|---|---|
-|Oscar 原生 Checkout 与 PostgreSQL 并发|等待回传|已启动独立执行任务，待确认程序实际运行。只用虚构订单、受保护结账路径和隔离数据库；分别验收订单、库存、回执、重投与退出后读回。之前库存适配器结果不代替本轮证据。|
+|Oscar 原生 Checkout 与 PostgreSQL 并发|实际阻塞|独立执行任务终止于平台安全检查；工作区未找到本轮可校验的运行回执或结果。现有 SQLite 原生流程和 PostgreSQL 库存适配器不代替它。共享库存、死锁、重投及退出后运行状态均未验；不重试受阻任务。|
 |旧工具原件|实际阻塞，继续保留|仅在出现获准的新档案入口或原始载体时按已有摘要比对；不重跑旧题，不阻塞结账研究。|
 
-先执行当前阶段，再根据剩余未验能力决定是否接续退款／补偿。正式情报、PR #5 与四项监督排程不变。
+只读核对发现：[原生 OrderCreator](https://github.com/django-oscar/django-oscar/blob/d0a70850abf8e4229d4971aa7e8f4643326ec9f3/src/oscar/apps/order/utils.py#L76-L137) 在订单事务内按库存 ID 更新库存；[Checkout 外层](https://github.com/django-oscar/django-oscar/blob/d0a70850abf8e4229d4971aa7e8f4643326ec9f3/src/oscar/apps/checkout/mixins.py#L90-L177) 随后才提交购物篮、处理成功事件。源码只证明这些边界，不能替代运行结果。接续限于独立有价值、平台允许的防御工作；不将原问题改写后重试。正式情报、PR #5 与四项监督排程不变。
