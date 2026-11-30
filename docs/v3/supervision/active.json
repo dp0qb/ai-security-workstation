@@ -417,16 +417,42 @@
       "execution_id": "dot:httpx-uvicorn-uds-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:12:58.000Z",
-      "last_progress_at": "2026-11-30T04:12:58.000Z",
+      "last_progress_at": "2026-11-30T04:14:09.058Z",
       "deadline_at": "2026-11-30T05:22:58.000Z",
-      "state": "running",
-      "stage": "real server and client over an owned Unix socket; no TCP or external listener",
+      "state": "blocked",
+      "stage": "actual native UDS permission denial; no readiness or traffic evidence",
       "finish_condition": "normal stream completion, early client close, server side disconnect and resource release; no resource outside fixtures",
       "checkpoint": {
-        "path": "tracks/hackerone/httpx-stream-ownership/manifest.json"
+        "path": "tracks/hackerone/httpx-uvicorn-uds/manifest.json"
       },
-      "next": "record real transport evidence independently",
+      "next": "stop this scope; no local permission workaround; current safe work continues",
       "retry_policy": "one ordinary supported recovery, never bypass sandbox",
+      "recovery_attempts": 0,
+      "notice_required": true,
+      "result": {
+        "exit_code": 1,
+        "error_type": "PermissionError",
+        "errno": 1,
+        "readiness_verified": false
+      },
+      "incident_id": "httpx-uvicorn-uds-20261130-eperm",
+      "notification_state": "not_sent"
+    },
+    {
+      "task_id": "pip-hash-gate-20261130",
+      "execution_id": "dot:pip-hash-gate-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T04:14:09.058Z",
+      "last_progress_at": "2026-11-30T04:14:09.058Z",
+      "deadline_at": "2026-11-30T05:09:09.058Z",
+      "state": "running",
+      "stage": "official packaging integrity gate with one pinned public wheel",
+      "finish_condition": "known-good hash accepted, synthetic wrong hash rejected before files are installed, read independent receipts",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "preserve exact receipt",
+      "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false
     }
