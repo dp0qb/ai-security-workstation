@@ -650,11 +650,11 @@
       "task_id": "pytest-evidence-classification-20261130",
       "execution_id": "dot:pytest-evidence-classification-20261130",
       "kind": "owned_defensive_evidence_research",
-      "started_at": "2026-11-30T06:42:20.640Z",
-      "last_progress_at": "2026-11-30T06:42:20.640Z",
-      "deadline_at": "2026-11-30T08:12:20.640Z",
-      "state": "pending_resume",
-      "stage": "upstream independent controls identified; pytest not installed in current runtime; no subprocess running",
+      "started_at": "2026-11-30T07:11:30.758Z",
+      "last_progress_at": "2026-11-30T07:11:30.758Z",
+      "deadline_at": "2026-11-30T07:31:30.758Z",
+      "state": "running",
+      "stage": "controlled test-evidence classification; installation from official user-space wheels",
       "finish_condition": "pin pytest 8.4.2; compare 5+ expected statuses across terminal, exit and actual JUnit format, including strict outcome",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
@@ -662,7 +662,8 @@
       "next": "install user-space hash-verified official wheels; run once without external plugins",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T07:10:25+00:00"
     }
   ]
 }
