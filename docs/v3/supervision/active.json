@@ -320,9 +320,9 @@
       "execution_id": "dot:asgi-lifecycle-controls-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:20:41.725Z",
-      "last_progress_at": "2026-11-30T03:20:41.725Z",
-      "state": "pending_resume",
-      "stage": "official ASGI lifespan spec read; next use fixed upstream maintained sources; no process running",
+      "last_progress_at": "2026-11-30T03:41:28.580Z",
+      "state": "running",
+      "stage": "scheduled continuation: Starlette ASGI lifespan protocol and actual owned resource finalizers",
       "deadline_at": "2026-11-30T05:00:41.726Z",
       "finish_condition": "normal startup and teardown plus partial acquisition failure; assert actual release and startup contract without external listener",
       "checkpoint": {
@@ -330,6 +330,25 @@
       },
       "next": "pin maintained ASGI framework and use local genuine resource observations",
       "retry_policy": "one supported reversible retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T03:40:25+00:00"
+    },
+    {
+      "task_id": "django-oncommit-alias-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "execution_id": "dot:django-oncommit-alias-20261130",
+      "started_at": "2026-11-30T03:41:28.580Z",
+      "last_progress_at": "2026-11-30T03:41:28.580Z",
+      "deadline_at": "2026-11-30T04:56:28.580Z",
+      "state": "running",
+      "stage": "pin framework and check independent upstream reference",
+      "finish_condition": "show actual two-connection results, callback ownership and rollback control in separate SQLite fixtures",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "archive or assign actual dependency limit before continuing",
+      "retry_policy": "one supported ordinary retry",
       "recovery_attempts": 0,
       "notice_required": false
     }
