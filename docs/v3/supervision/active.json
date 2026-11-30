@@ -206,6 +206,12 @@
         "explicit_schema_and_row_rolled_back": true,
         "explicit_normal_rerun_committed": true,
         "readback_after_close": true
+      },
+      "notification_state": "accepted",
+      "notification": {
+        "message_id": "Sentinel_2e72b2ceffbc8191bc6cee97e297a3c1",
+        "created_at": "2026-11-30T03:15:19.623442+00:00",
+        "channel": "chatgpt"
       }
     },
     {
@@ -230,6 +236,12 @@
         "matches": 6,
         "unexpected": 0,
         "invalid_input_handler_calls": 0
+      },
+      "notification_state": "accepted",
+      "notification": {
+        "message_id": "Sentinel_2e72b2ceffbc8191bc6cee97e297a3c1",
+        "created_at": "2026-11-30T03:15:19.623442+00:00",
+        "channel": "chatgpt"
       }
     },
     {
@@ -237,16 +249,34 @@
       "execution_id": "dot:symfony-contextual-analysis-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:14:39.847Z",
-      "last_progress_at": "2026-11-30T03:14:39.847Z",
+      "last_progress_at": "2026-11-30T03:16:52.457Z",
       "deadline_at": "2026-11-30T04:49:39.847Z",
       "state": "running",
-      "stage": "recover official fixed project and assess Composer platform dependencies",
+      "stage": "fixed source matches, verified Composer, signed package matched PHP; testing locked dependencies with scripts/plugins disabled",
       "finish_condition": "compare warnings against same public code with actual Symfony vendor and framework context, or document precise missing official prerequisites and advance independent work",
       "checkpoint": {
         "path": "tracks/hackerone/symfony-control-review/manifest.json"
       },
       "next": "run DRF reference/source prep independently if any dependency is deferred",
       "retry_policy": "one ordinary supported retry",
+      "recovery_attempts": 0,
+      "notice_required": false
+    },
+    {
+      "task_id": "drf-tenant-policy-control-20261130",
+      "kind": "owned_defensive_source_review",
+      "execution_id": "dot:drf-tenant-policy-control-20261130",
+      "started_at": "2026-11-30T03:16:52.457Z",
+      "last_progress_at": "2026-11-30T03:16:52.457Z",
+      "deadline_at": "2026-11-30T04:21:52.457Z",
+      "state": "running",
+      "stage": "official references pinned and dependency install in parallel",
+      "finish_condition": "use actual DRF, ORM and local SQLite; verify list scope, modeled object denial and legitimate response",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "Pydantic settings and other distinct approved work",
+      "retry_policy": "one supported ordinary retry",
       "recovery_attempts": 0,
       "notice_required": false
     }
