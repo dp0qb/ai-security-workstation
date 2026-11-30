@@ -833,7 +833,7 @@
       "notice_required": true,
       "resume_trigger": "2026-11-30T09:40:25+00:00",
       "incident_id": "wagtail-editorial-workflow-20261130-platform-stop",
-      "notification_state": "pending",
+      "notification_state": "sent_receipt_id_not_observed",
       "observation": {
         "original_run_stopped_at_utc": "2026-11-30T09:42:37Z",
         "tool_last_confirmed": "Official PyPI dry-run resolver exited 0; wheel download/verification command started; last contemporaneous local snapshot found 16 wheel files, not verified complete",
@@ -842,6 +842,24 @@
         "verified_runtime_output": false,
         "independent_review_possible": false
       }
+    },
+    {
+      "task_id": "tuf-root-trust-source-review-20261130",
+      "kind": "public_defensive_source_review",
+      "last_progress_at": "2026-11-30T16:24:26.813Z",
+      "state": "completed",
+      "stage": "pinned source, upstream requirements and AST output cross-checked",
+      "checkpoint": {
+        "path": "tracks/hackerone/tuf-root-trust-review/review.zh-CN.md",
+        "upstream_sha": "49eb1da48c58cf0cbb0f2e490f7ad39fbd8c1f15"
+      },
+      "result": {
+        "source_files_analyzed": 2,
+        "spec_contract": "root rotation",
+        "runtime_crypto": false
+      },
+      "notice_required": false,
+      "next": "select distinct defensive control with independent upstream evidence and normal authorized scope"
     }
   ]
 }

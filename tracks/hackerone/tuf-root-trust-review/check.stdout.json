@@ -1,0 +1,37 @@
+{
+  "input_sha256": {
+    "trusted-input.py": "97ecbb5d42bf7228b56d1a65ebdebe26569470dc165e7a4386db689afbe44417",
+    "updater-input.py": "fa32bc4a416cf54b996b0b431df5081b68cb00f8b7c5e3e0b196f39dbe40d9f3"
+  },
+  "observations": {
+    "old_verification_entry": [
+      199
+    ],
+    "version_successor": [
+      202
+    ],
+    "new_verification": [
+      209
+    ],
+    "admission": [
+      211
+    ],
+    "verify_legacy": [
+      491
+    ],
+    "verify_simple_envelope": [
+      519
+    ],
+    "root_expiry_in_timestamp": [
+      242
+    ],
+    "cache_and_download_validate": [
+      402,
+      415
+    ],
+    "remote_persist_after_validation": [
+      416
+    ]
+  },
+  "mode": "static source assertion; no runtime crypto or network repository"
+}
