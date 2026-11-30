@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.6.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /tmp/rd1510/archive
+collecting ... collected 6 items / 1 deselected / 5 selected
+
+test_outcomes.py::test_ordinary_pass PASSED
+test_outcomes.py::test_ordinary_fail FAILED
+test_outcomes.py::test_ordinary_skip SKIPPED (not selected in this
+fixture)
+test_outcomes.py::test_expected_failure XFAIL (known review control)
+test_outcomes.py::test_unexpected_pass XPASS (non-strict control)
+
+=================================== FAILURES ===================================
+______________________________ test_ordinary_fail ______________________________
+
+    def test_ordinary_fail():
+>       assert 2+2==5
+E       assert (2 + 2) == 5
+
+test_outcomes.py:8: AssertionError
+==================================== PASSES ====================================
+=================================== XPASSES ====================================
+-------------- generated xml file: /tmp/rd1510/archive/mixed.xml ---------------
+=========================== short test summary info ============================
+PASSED test_outcomes.py::test_ordinary_pass
+SKIPPED [1] test_outcomes.py:10: not selected in this fixture
+XFAIL test_outcomes.py::test_expected_failure - known review control
+XPASS test_outcomes.py::test_unexpected_pass - non-strict control
+FAILED test_outcomes.py::test_ordinary_fail - assert (2 + 2) == 5
+== 1 failed, 1 passed, 1 skipped, 1 deselected, 1 xfailed, 1 xpassed in 0.02s ==

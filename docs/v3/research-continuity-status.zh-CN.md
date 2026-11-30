@@ -85,3 +85,7 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ## 2026-11-30 · 14:40 监督接续
 
 [SQLAlchemy 进程池归属](../../tracks/hackerone/sqlalchemy-worker-pool-ownership/REPORT.zh-CN.md)已实测：子进程替换自己的池并新建连接，父进程仍使用原连接；独立读者实查两条业务记录。属于预期隔离配置，未测网络数据库或异常退出。列入周报。下一项为 pytest 归档分类，Python 日志随后，保持四项既有排程。
+
+## 2026-11-30 · 15:10 监督接续
+
+[pytest 证据分类](../../tracks/hackerone/pytest-evidence-classification/REPORT.zh-CN.md)：3 次真实执行，4 项绿色控制只含 1 次普通通过；XML 聚合计 2 次（另一次是非严格 XPASS），严格 XPASS 为失败。原件终端、退出及 XML 都保存。只读核对当天正式 CISA 回执存在且版本匹配，未重采或给晚审计数。继续已排队日志交接，并转向跨模块业务链。没有新增排程或即时通知。

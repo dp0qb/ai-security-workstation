@@ -1,0 +1,48 @@
+{
+  "mixed": {
+    "exit": 1,
+    "exact": {
+      "ordinary_pass": "PASSED",
+      "ordinary_fail": "FAILED",
+      "ordinary_skip": "SKIPPED",
+      "expected_failure": "XFAIL",
+      "unexpected_pass": "XPASS"
+    },
+    "xml": {
+      "tests": 5,
+      "skipped": 2,
+      "failures": 1,
+      "errors": 0,
+      "implicit_pass": 2
+    }
+  },
+  "green": {
+    "exit": 0,
+    "exact": {
+      "ordinary_pass": "PASSED",
+      "ordinary_skip": "SKIPPED",
+      "expected_failure": "XFAIL",
+      "unexpected_pass": "XPASS"
+    },
+    "xml": {
+      "tests": 4,
+      "skipped": 2,
+      "failures": 0,
+      "errors": 0,
+      "implicit_pass": 2
+    }
+  },
+  "strict": {
+    "exit": 1,
+    "exact": {
+      "strict_unexpected_pass": "FAILED"
+    },
+    "xml": {
+      "tests": 1,
+      "skipped": 0,
+      "failures": 1,
+      "errors": 0,
+      "implicit_pass": 0
+    }
+  }
+}

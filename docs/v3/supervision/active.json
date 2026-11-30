@@ -651,19 +651,48 @@
       "execution_id": "dot:pytest-evidence-classification-20261130",
       "kind": "owned_defensive_evidence_research",
       "started_at": "2026-11-30T07:11:30.758Z",
-      "last_progress_at": "2026-11-30T07:11:30.758Z",
+      "last_progress_at": "2026-11-30T07:13:06.454Z",
       "deadline_at": "2026-11-30T07:31:30.758Z",
-      "state": "running",
-      "stage": "controlled test-evidence classification; installation from official user-space wheels",
+      "state": "completed",
+      "stage": "three actual runs and parsed terminal, XML and status; source and original outputs preserved",
       "finish_condition": "pin pytest 8.4.2; compare 5+ expected statuses across terminal, exit and actual JUnit format, including strict outcome",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/pytest-evidence-classification/manifest.json"
       },
-      "next": "install user-space hash-verified official wheels; run once without external plugins",
+      "next": "Python queued log file handoff",
       "retry_policy": "one ordinary supported reversible recovery",
       "recovery_attempts": 0,
       "notice_required": false,
-      "resume_trigger": "2026-11-30T07:10:25+00:00"
+      "resume_trigger": "2026-11-30T07:10:25+00:00",
+      "result": {
+        "runs": 3,
+        "unique_fixture_outcomes": 6,
+        "exit_codes": [
+          1,
+          0,
+          1
+        ],
+        "green_alternative_pass_in_xml": 1,
+        "elapsed_seconds": 0.485167566
+      }
+    },
+    {
+      "task_id": "python-queue-file-handoff-20261130",
+      "execution_id": "dot:python-queue-file-handoff-20261130",
+      "kind": "owned_defensive_evidence_research",
+      "started_at": "2026-11-30T07:13:06.454Z",
+      "last_progress_at": "2026-11-30T07:13:06.454Z",
+      "deadline_at": "2026-11-30T08:43:06.454Z",
+      "state": "pending_resume",
+      "stage": "independent CPython reference available; no producer process running",
+      "finish_condition": "two normal producers, single listener, expected identifiers and per-producer sequence independently read from closed file; explicit level filtering control",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "run on existing cloud CPython, then focus on cross-module workflow guard",
+      "retry_policy": "one ordinary supported reversible recovery",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }

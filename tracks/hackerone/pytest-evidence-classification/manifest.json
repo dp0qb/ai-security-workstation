@@ -1,0 +1,74 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 1440,
+    "sha256": "fdbd791ee82d961627e1226870b8e870acdaf0386f10e44ea6a62aaf1f691e4d"
+  },
+  "comparison.json": {
+    "bytes": 879,
+    "sha256": "7d5be163fa19fb7e8f9dd72416686cdfb22c72f4fa1e599d8c4d0d7d68bb2cef"
+  },
+  "dependency-lock.json": {
+    "bytes": 1854,
+    "sha256": "e03a7fa405354b8ea8a1d1c82e73420f99b0ae4ef93a028394c88ac26ac1c89e"
+  },
+  "green.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "green.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "green.terminal": {
+    "bytes": 1211,
+    "sha256": "4c8b47d51862d607a28a6f586013ea96aeccee8d767644579e60c9022939fc5d"
+  },
+  "green.xml": {
+    "bytes": 787,
+    "sha256": "2c1ac7e60238a65f4265b0fdd36b9c4b0c0286fdc69f786c09918866496fa743"
+  },
+  "mixed.exit": {
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  "mixed.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mixed.terminal": {
+    "bytes": 1600,
+    "sha256": "05b0a4153ecc7545d52faa2b8b46082c8af11c9cfaaf7b63745db6f0555b4df0"
+  },
+  "mixed.xml": {
+    "bytes": 1036,
+    "sha256": "3e08cbb8ba630cbee589187cdb483cb44e3432068342c6a73fed1d40c5c878a4"
+  },
+  "run.sh": {
+    "bytes": 732,
+    "sha256": "8bed6c2b7101b555384aef18c8581e60e4c9fb60160b910b875a65b88bf306b9"
+  },
+  "strict.exit": {
+    "bytes": 2,
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  "strict.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "strict.terminal": {
+    "bytes": 852,
+    "sha256": "43d4fbf1976c964539cec78c42a92c5e3ae3b5ee174a171329d141dcbefecf36"
+  },
+  "strict.xml": {
+    "bytes": 433,
+    "sha256": "2cdbd3255ce533866bcdaf9d93c52fa84908738fe32ddb15e9722930ff5c5d83"
+  },
+  "test_outcomes.py": {
+    "bytes": 645,
+    "sha256": "f3383095a006c0d4ede243f74c20e83011479b0cd99f9ebb197e555882b072fa"
+  },
+  "verify.py": {
+    "bytes": 2007,
+    "sha256": "bfb74c5f4f8e158ca1ab81a10c9b63d3bcc8df17ee3a344a43d698ad725b5a05"
+  }
+}

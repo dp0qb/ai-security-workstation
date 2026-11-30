@@ -1,0 +1,14 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.6.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+rootdir: /tmp/rd1510/archive
+collecting ... collected 6 items / 5 deselected / 1 selected
+
+test_outcomes.py::test_strict_unexpected_pass FAILED
+
+=================================== FAILURES ===================================
+_________________________ test_strict_unexpected_pass __________________________
+[XPASS(strict)] strict control
+-------------- generated xml file: /tmp/rd1510/archive/strict.xml --------------
+=========================== short test summary info ============================
+FAILED test_outcomes.py::test_strict_unexpected_pass
+======================= 1 failed, 5 deselected in 0.01s ========================
