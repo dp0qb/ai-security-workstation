@@ -1,0 +1,88 @@
+{
+  "task_id": "django-reversion-related-restore-20261130",
+  "runtime": "Dot managed Linux",
+  "extra_paid_services": 0,
+  "platform_usage": null,
+  "artifacts": {
+    "check.py": {
+      "bytes": 2411,
+      "sha256": "15dd424b1a4f0bc46f21804074e2e66a9dd22ea9a30501e6817bec2e29704f33"
+    },
+    "verify.py": {
+      "bytes": 873,
+      "sha256": "95c2a8d4d78efb40fa9a5fa2db419bdb6229391ecbf67e1b4f68793d57397ed9"
+    },
+    "ledger/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "ledger/models.py": {
+      "bytes": 247,
+      "sha256": "046f7defc75fb4439426a4c55018613861842854bab0885e265fddaccf1cf684"
+    },
+    "prepare.py": {
+      "bytes": 972,
+      "sha256": "9370e1f312c1c46ab24eb834a6c986d168cdd121bde2ab27f2bb7070f5fa7b90"
+    },
+    "source-lock.json": {
+      "bytes": 365,
+      "sha256": "1328c1ece20c38f451ef5eac3e62dcb30c5f3fe637a2b63d0da78dbb93c3da96"
+    },
+    "django-lock.json": {
+      "bytes": 4142,
+      "sha256": "cae07d18617ccf2bcc456f54d23c1cdf51c21050efd59610152e16e49fd01a5c"
+    },
+    "prepare.stdout": {
+      "bytes": 276,
+      "sha256": "6e87a55255291168aa40e66cfdb0326bc77523189ceeb0b22b18fc769f408d88"
+    },
+    "prepare.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "pip.stdout": {
+      "bytes": 147,
+      "sha256": "7a52282e26323dddd1ba2e3b68c4e6db0aade1042bf0a47284c73ae1a4ce0c21"
+    },
+    "pip.stderr": {
+      "bytes": 264,
+      "sha256": "459aa3ff1a69c4e96daa6aa9ae458d064bd6abdde2e595c898516ebff1cca980"
+    },
+    "run.stdout": {
+      "bytes": 1191,
+      "sha256": "3b1464bb0637b5d7ef80c079cb9bdc08e06362015c34a4c2f5e5cb5e41d8ddff"
+    },
+    "run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "verify.stdout": {
+      "bytes": 386,
+      "sha256": "4188f1ba7885f93c1b4309e3f259a7c99d58c0b95cde94b396e949c90e1b44a3"
+    },
+    "verify.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "started.txt": {
+      "bytes": 31,
+      "sha256": "bfc75a8a0f9519f4a940e6dbaffb2fa40aef63286227946c7d3704d55f5a746d"
+    },
+    "ended.txt": {
+      "bytes": 31,
+      "sha256": "a2b5d0c2f85ef66e54ec195bcaf9f8803e255cde653bc7b29daf9af7800aa5b5"
+    },
+    "result.zh-CN.md": {
+      "bytes": 1406,
+      "sha256": "6b56f233d287d7daa611568f8b9bc650218b80083354b80ab278089c12b538dd"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "recorded": [
+    [
+      "line",
+      "1"
+    ],
+    [
+      "sheet",
+      "1"
+    ]
+  ],
+  "before": {
+    "sheets": [
+      [
+        1,
+        "Updated Sheet"
+      ],
+      [
+        2,
+        "Other Sheet"
+      ]
+    ],
+    "lines": [
+      [
+        1,
+        1,
+        "Updated Line"
+      ],
+      [
+        2,
+        2,
+        "Outside Line"
+      ],
+      [
+        3,
+        1,
+        "Late Line"
+      ]
+    ],
+    "revisions": 1
+  },
+  "default_restore": {
+    "sheets": [
+      [
+        1,
+        "Original Sheet"
+      ],
+      [
+        2,
+        "Other Sheet"
+      ]
+    ],
+    "lines": [
+      [
+        1,
+        1,
+        "Original Line"
+      ],
+      [
+        2,
+        2,
+        "Outside Line"
+      ],
+      [
+        3,
+        1,
+        "Late Line"
+      ]
+    ],
+    "revisions": 1
+  },
+  "explicit_restore": {
+    "sheets": [
+      [
+        1,
+        "Original Sheet"
+      ],
+      [
+        2,
+        "Other Sheet"
+      ]
+    ],
+    "lines": [
+      [
+        1,
+        1,
+        "Original Line"
+      ],
+      [
+        2,
+        2,
+        "Outside Line"
+      ]
+    ],
+    "revisions": 1
+  },
+  "elapsed_seconds": 0.005094
+}

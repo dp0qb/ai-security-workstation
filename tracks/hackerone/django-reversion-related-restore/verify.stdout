@@ -1,0 +1,29 @@
+{
+  "read_only_second_process": {
+    "sheets": [
+      [
+        1,
+        "Original Sheet"
+      ],
+      [
+        2,
+        "Other Sheet"
+      ]
+    ],
+    "lines": [
+      [
+        1,
+        1,
+        "Original Line"
+      ],
+      [
+        2,
+        2,
+        "Outside Line"
+      ]
+    ],
+    "revisions": 1
+  },
+  "foreign_key_check": "ok",
+  "integrity_check": "ok"
+}

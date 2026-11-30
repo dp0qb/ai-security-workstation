@@ -1,0 +1,1 @@
+{"wheel_size": 93063, "wheel_sha256": "34a18f45f9a735bb9f33bb5494773e69df11ff797e6b13c379dfdf529437cc8e", "source_file": "https://raw.githubusercontent.com/etianen/django-reversion/f5a287efecc7c48285edc86e2fe478c9a3e68dbb/reversion/models.py", "crosscheck": "byte_identical"}

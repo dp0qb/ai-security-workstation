@@ -1,0 +1,9 @@
+{
+  "publicCommit": "f5a287efecc7c48285edc86e2fe478c9a3e68dbb",
+  "url": "https://files.pythonhosted.org/packages/01/a4/a121b28a45ba3ff85f1b4d1b7858fa41329e460637fbe942f358ca79e30f/django_reversion-6.5.2-py3-none-any.whl",
+  "sha256": "34a18f45f9a735bb9f33bb5494773e69df11ff797e6b13c379dfdf529437cc8e",
+  "size": 93063,
+  "requires_dist": [
+    "django>=5.2"
+  ]
+}
