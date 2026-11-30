@@ -499,15 +499,34 @@
       "execution_id": "dot:jinja-output-contract-20261130",
       "kind": "owned_defensive_reliability_research",
       "started_at": "2026-11-30T04:42:40.796Z",
-      "last_progress_at": "2026-11-30T04:42:40.796Z",
+      "last_progress_at": "2026-11-30T05:12:10.027Z",
       "deadline_at": "2026-11-30T05:57:40.796Z",
-      "state": "pending_resume",
-      "stage": "no process running; next independent output boundary fixture",
+      "state": "running",
+      "stage": "fixed Jinja benign rendering and structured HTML/JSON readback",
       "finish_condition": "constant benign sample round trips under HTML and JSON output contracts without external service",
       "checkpoint": {
         "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
       },
       "next": "directly verify third-party fixed source and documented normal data",
+      "retry_policy": "one ordinary supported recovery",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "resume_trigger": "2026-11-30T05:10:25+00:00"
+    },
+    {
+      "task_id": "sqlite-restore-compatibility-20261130",
+      "execution_id": "dot:sqlite-restore-compatibility-20261130",
+      "kind": "owned_defensive_reliability_research",
+      "started_at": "2026-11-30T05:12:10.027Z",
+      "last_progress_at": "2026-11-30T05:12:10.027Z",
+      "deadline_at": "2026-11-30T06:17:10.027Z",
+      "state": "running",
+      "stage": "assemble local fake compatible and incompatible recovery fixtures",
+      "finish_condition": "only compatible verified snapshot may be staged; close and read actual resulting bytes and state",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "record actual admission and application read state",
       "retry_policy": "one ordinary supported recovery",
       "recovery_attempts": 0,
       "notice_required": false
