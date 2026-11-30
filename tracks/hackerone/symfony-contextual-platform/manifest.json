@@ -1,0 +1,70 @@
+{
+  "REPORT.zh-CN.md": {
+    "bytes": 1244,
+    "sha256": "444ba928221536f4842dcf703d7d06118c220c188aad3314553be61badb58dd4"
+  },
+  "drive.sh": {
+    "bytes": 1221,
+    "sha256": "8438ffae59657425a1bf85a3260b03b1bde20b1dd6bde2ac7e9fb3c7ea1b77bf"
+  },
+  "out/source.sha": {
+    "bytes": 41,
+    "sha256": "858fefc142be9d55e7e56adaaf08aff330a412c475ec11e1c3ec55e57e2a35a1"
+  },
+  "out/checkout.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "out/composer-sha256.txt": {
+    "bytes": 80,
+    "sha256": "ecdc254c7254b3bfe0775fc20368c5ba6588b4fbdc6148b82c2f93ee4afa7444"
+  },
+  "out/composer-check.stdout": {
+    "bytes": 3009,
+    "sha256": "a2e1566df44a080816ba972f02f24daf64d2acf372fcda0918040d5ae57716f2"
+  },
+  "out/composer-check.stderr": {
+    "bytes": 51,
+    "sha256": "a9064f2083fb53a99cf60a987a8345fc6b38eb63485a02b8766e4d8d8c312030"
+  },
+  "out/composer-check.exit": {
+    "bytes": 2,
+    "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
+  },
+  "out/xml-provenance.jsonl": {
+    "bytes": 1021,
+    "sha256": "d95d498895a9c84ad29c7c0e6c16c08f6df546ba2dc51f19e3aa6868c07c2fa6"
+  },
+  "out/xml.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "out/xml.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "out/composer-with-xml.stdout": {
+    "bytes": 1343,
+    "sha256": "0df97594a6afc10ea350406575427eb2e05177c3fa7514826a9dde8fac3c90e1"
+  },
+  "out/composer-with-xml.stderr": {
+    "bytes": 51,
+    "sha256": "a9064f2083fb53a99cf60a987a8345fc6b38eb63485a02b8766e4d8d8c312030"
+  },
+  "out/composer-with-xml.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "out/composer-install.stdout": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "out/composer-install.stderr": {
+    "bytes": 781,
+    "sha256": "284c51a5585adacad4f21dbd4b7e8f4da2e1662fea09482f5af6440aebe1dcab"
+  },
+  "out/composer-install.exit": {
+    "bytes": 4,
+    "sha256": "ca2ebdf97d7469496b1f4b78958f9dc8447efdcb623953fee7b6996b762f6fff"
+  }
+}

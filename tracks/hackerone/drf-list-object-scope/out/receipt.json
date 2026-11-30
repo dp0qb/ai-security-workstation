@@ -1,0 +1,53 @@
+{
+  "django": "5.2.8",
+  "drf": "3.16.1",
+  "cases": {
+    "owner_overview": {
+      "status": 200,
+      "body": [
+        {
+          "id": 1,
+          "title": "Ready"
+        },
+        {
+          "id": 2,
+          "title": "In progress"
+        }
+      ],
+      "policy_calls": []
+    },
+    "other_overview": {
+      "status": 200,
+      "body": [
+        {
+          "id": 3,
+          "title": "Another workspace"
+        }
+      ],
+      "policy_calls": []
+    },
+    "owner_final": {
+      "status": 200,
+      "body": {
+        "id": 1,
+        "title": "Ready"
+      },
+      "policy_calls": [
+        1
+      ]
+    },
+    "owner_draft": {
+      "status": 403,
+      "policy_calls": [
+        2
+      ]
+    },
+    "outside_scope": {
+      "status": 404,
+      "policy_calls": []
+    }
+  },
+  "database_rows": 3,
+  "cleanup": true,
+  "auth_fixture": "explicit forced test identity, not credentials"
+}

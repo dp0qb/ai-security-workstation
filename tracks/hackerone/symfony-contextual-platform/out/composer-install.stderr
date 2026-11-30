@@ -1,0 +1,16 @@
+Installing dependencies from lock file (including require-dev)
+Verifying lock file contents can be installed on current platform.
+Package operations: 156 installs, 0 updates, 0 removals
+  - Downloading symfony/flex (v2.10.0)
+  - Downloading symfony/runtime (v7.4.1)
+  - Downloading composer/pcre (3.3.2)
+  - Downloading symfony/deprecation-contracts (v3.6.0)
+  - Downloading symfony/routing (v7.4.3)
+  - Downloading symfony/polyfill-php85 (v1.33.0)
+  - Downloading symfony/polyfill-mbstring (v1.33.0)
+  - Downloading symfony/http-foundation (v7.4.3)
+  - Downloading psr/event-dispatcher (1.0.0)
+  - Downloading symfony/event-dispatcher-contracts (v3.6.0)
+  - Downloading symfony/event-dispatcher (v7.4.0)
+  - Downloading symfony/var-dumper (v7.4.3)
+  - Downloading psr/log (3.0.2)

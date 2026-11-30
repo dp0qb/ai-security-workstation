@@ -1,0 +1,17 @@
+composer-plugin-api  2.11.0                                                                                                       success                                       
+composer-runtime-api 2.2.2                                                                                                        success                                       
+ext-ctype            8.4.28                                                                                                       success                                       
+ext-dom              n/a    masterminds/html5 requires ext-dom (*)             masterminds/html5 requires ext-dom (*)             missing                                       
+ext-filter           8.4.28                                                                                                       success                                       
+ext-hash             8.4.28                                                                                                       success                                       
+ext-iconv            8.4.28                                                                                                       success                                       
+ext-json             8.4.28                                                                                                       success                                       
+ext-libxml           8.4.28                                                                                                       success                                       
+ext-mbstring         *                                                                                                            success provided by symfony/polyfill-mbstring 
+ext-pdo_sqlite       8.4.28                                                                                                       success                                       
+ext-phar             8.4.28                                                                                                       success                                       
+ext-simplexml        n/a    phpstan/phpstan-symfony requires ext-simplexml (*) phpstan/phpstan-symfony requires ext-simplexml (*) missing                                       
+ext-tokenizer        8.4.28                                                                                                       success                                       
+ext-xml              n/a    symfony/framework-bundle requires ext-xml (*)      symfony/framework-bundle requires ext-xml (*)      missing                                       
+ext-xmlwriter        n/a    phar-io/manifest requires ext-xmlwriter (*)        phar-io/manifest requires ext-xmlwriter (*)        missing                                       
+php                  8.4.28                                                                                                       success                                       

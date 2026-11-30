@@ -249,34 +249,64 @@
       "execution_id": "dot:symfony-contextual-analysis-20261130",
       "kind": "owned_defensive_source_review",
       "started_at": "2026-11-30T03:14:39.847Z",
-      "last_progress_at": "2026-11-30T03:16:52.457Z",
+      "last_progress_at": "2026-11-30T03:19:08.556Z",
       "deadline_at": "2026-11-30T04:49:39.847Z",
-      "state": "running",
-      "stage": "fixed source matches, verified Composer, signed package matched PHP; testing locked dependencies with scripts/plugins disabled",
+      "state": "waiting_condition",
+      "stage": "PHP checks passed with signed package; dependency fetch ended at bounded local timeout",
       "finish_condition": "compare warnings against same public code with actual Symfony vendor and framework context, or document precise missing official prerequisites and advance independent work",
       "checkpoint": {
-        "path": "tracks/hackerone/symfony-control-review/manifest.json"
+        "path": "tracks/hackerone/symfony-contextual-platform/manifest.json"
       },
-      "next": "run DRF reference/source prep independently if any dependency is deferred",
+      "next": "do not restart the same download; resume when complete verified deps or transferable cache are available",
       "retry_policy": "one ordinary supported retry",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "result": {
+        "before_platform_exit": 2,
+        "after_platform_exit": 0,
+        "installed_all_locked_deps": false,
+        "package_manager_exit": 124,
+        "app_phpstan_run": false
+      }
     },
     {
       "task_id": "drf-tenant-policy-control-20261130",
       "kind": "owned_defensive_source_review",
       "execution_id": "dot:drf-tenant-policy-control-20261130",
       "started_at": "2026-11-30T03:16:52.457Z",
-      "last_progress_at": "2026-11-30T03:16:52.457Z",
+      "last_progress_at": "2026-11-30T03:19:08.556Z",
       "deadline_at": "2026-11-30T04:21:52.457Z",
-      "state": "running",
-      "stage": "official references pinned and dependency install in parallel",
+      "state": "completed",
+      "stage": "DRF owner list and object callback controls passed local SQLite",
       "finish_condition": "use actual DRF, ORM and local SQLite; verify list scope, modeled object denial and legitimate response",
       "checkpoint": {
-        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+        "path": "tracks/hackerone/drf-list-object-scope/manifest.json"
       },
       "next": "Pydantic settings and other distinct approved work",
       "retry_policy": "one supported ordinary retry",
+      "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "passed": 5,
+        "sqlite_rows": 3,
+        "real_auth_checked": false
+      }
+    },
+    {
+      "task_id": "pydantic-settings-startup-20261130",
+      "execution_id": "dot:pydantic-settings-startup-20261130",
+      "kind": "owned_defensive_source_review",
+      "started_at": "2026-11-30T03:19:08.556Z",
+      "last_progress_at": "2026-11-30T03:19:08.556Z",
+      "deadline_at": "2026-11-30T04:49:08.556Z",
+      "stage": "official priority and nested update documentation read; next verify typed object before startup handoff",
+      "state": "pending_resume",
+      "finish_condition": "document actual nested merge, missing required field, invalid typed source, and ensure no boot handler called for invalid config",
+      "checkpoint": {
+        "path": "docs/v3/rolling-defensive-queue.zh-CN.md"
+      },
+      "next": "bounded fixture using only synthetic settings and no listener",
+      "retry_policy": "one supported reversible retry",
       "recovery_attempts": 0,
       "notice_required": false
     }
