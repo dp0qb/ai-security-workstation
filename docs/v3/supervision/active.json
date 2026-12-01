@@ -1119,20 +1119,23 @@
     },
     {
       "task_id": "npm-lock-source-admission-20261201",
-      "state": "awaiting_evidence",
+      "state": "completed",
       "origin": {
         "thread_id": "6b0e7908-c8f0-83ec-8255-4a17fa27d0ac",
         "platform_turn_id": "01a23088-dd21-71e7-a3d5-82da8b8c6a22",
         "trigger": "owner simplification instruction; 07:40Z oversight reconciled actual terminal events"
       },
       "started_at": "2026-12-01T07:36:50.000Z",
-      "last_progress_at": "2026-12-01T08:12:47.232Z",
-      "stage": "Original execution remains completed. Existing thread started read-only tiny text handoff from fixed local commit; no batch replay or new scan.",
+      "last_progress_at": "2026-12-01T08:15:27.901Z",
+      "stage": "Original research and exact text handoff complete; three producer originals individually length and SHA-256 verified and archived with readback.",
       "checkpoint": {
         "producer_local_commit": "69e999acb3dca65efe92091b88158318a3d7ca35",
-        "zip_sha256": "d0162d5d646bd3e831a7e351199f863c3026373e5ef2da6ada7769653d0eae6f"
+        "zip_sha256": "d0162d5d646bd3e831a7e351199f863c3026373e5ef2da6ada7769653d0eae6f",
+        "remote_subset": "a9475ba89a5bf45898993aee9934fe4ccb47fcf6",
+        "remote_originals": 3,
+        "full_zip_parent_verified": false
       },
-      "next": "Read actual handoff turn terminal; independently check exact text hashes and archive to approved GitHub; never repeat the underlying research.",
+      "next": "No planned replay; existing producer ZIP remains for approved future retrieval if needed.",
       "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
       "result": {
         "lock_records": 1202,

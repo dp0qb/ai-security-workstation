@@ -143,3 +143,5 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 
 - [合并提交](https://github.com/dp0qb/ai-security-workstation/commit/d33bd7ae2f11d10ea9aed4661bc4a79613f88d96) 的树与获准 PR #8 固定头完全一致；正式状态仍为 d5feae462fc6ff52e021954a81f73d751dbbe837。原有 08:00 自动化仅更新执行说明并回读核验：已验证的 Codex Cloud 采集和现有 GitHub 连接器发布。四个排程保持。
 - 首轮是 2026-12-02 08:00 Asia/Taipei，须回读完整原件和正式三件套；现有 18:00 独立核验。此项是配置切换而非正式日更通过，也不更改既有七天验收。
+
+- [npm 研究原件](https://github.com/dp0qb/ai-security-workstation/blob/a9475ba89a5bf45898993aee9934fe4ccb47fcf6/research/npm-lock-source-admission-20261201/REPORT.md)已逐份核对 3 份原件 SHA-256 并从固定 GitHub 提交回读，原生产者全量 ZIP 未由父侧物化。不重跑研究。
