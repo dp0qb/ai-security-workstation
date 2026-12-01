@@ -1181,6 +1181,26 @@
       "notice_required": false,
       "last_progress_at": "2026-12-01T07:52:55.422Z",
       "approval": "Sentinel_f6c086f9d1a88191bf8731ddd9b818af"
+    },
+    {
+      "task_id": "npm-bundled-artifact-20261201",
+      "kind": "bounded_defensive_supply_chain_research",
+      "state": "running",
+      "origin": {
+        "thread_id": "6b0e941e-21dc-83ec-bb96-c1988d7ba01b",
+        "platform_turn_id": "01a230f2-aa95-7173-b4b7-21253495d578"
+      },
+      "started_at": "2026-12-01T09:32:21.000Z",
+      "last_progress_at": "2026-12-01T09:32:36.846Z",
+      "deadline_at": "2026-12-01T10:27:36.846Z",
+      "stage": "Saved native Cloud task admitted and read: inProgress; not a CISA rehearsal",
+      "checkpoint": {
+        "source_sha": "a9475ba89a5bf45898993aee9934fe4ccb47fcf6",
+        "upstream_sha": "787f1520fa412e91a5792468f1c7f25b166867a6"
+      },
+      "next": "Read original native callback; verify parent tarball evidence and only two scoped comparisons, no duplicate or repeat standalone investigation.",
+      "retry_policy": "No bypass of a platform denial and no re-extraction unless needed for authorized handoff.",
+      "notice_required": false
     }
   ]
 }
