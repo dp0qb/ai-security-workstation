@@ -30,8 +30,10 @@
   Freeze immutable inputs, select only relevant Skills and stop when criteria are met.
   Check source integrity and reproducibility; do not mistake either for authenticity
   or authorization. Record gaps instead of filling them with inferred evidence.
-- Prefer event-driven continuation for useful development. Leave all four existing
-  supervision schedules unchanged; no routine progress pushes or fixed course,
+- Continue useful development on actual independent Work or Codex Cloud completion
+  events. The existing hourly (60-minute, Asia/Taipei) research supervisor is fallback
+  only; never add or stagger schedules to increase its cadence. Keep the other three
+  schedules unchanged; no routine progress pushes or fixed course,
   exams, theory gates or required learning reports. Use Chinese task-based explanations
   when a material decision requires the owner; professional validation remains necessary.
 - Close a stage with problem solved, remaining gap, next value
