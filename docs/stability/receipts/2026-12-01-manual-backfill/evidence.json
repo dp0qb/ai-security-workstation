@@ -1,0 +1,65 @@
+{
+  "code_sha": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+  "code_tree": "51dda7ee31225944cbbb874a8cc2268f2aa69e74",
+  "checkout_clean": true,
+  "source_commit": "2e72167134c741e68926dacbbb632ab543b28f13",
+  "source_git_blob": "605bab62c4453834e61965b3695e774f1ad7a898",
+  "pending_queue_id": 8,
+  "official_state_written": false,
+  "extra_paid_services": 0,
+  "quota_cost": null,
+  "artifacts": {
+    "restore.stdout": {
+      "bytes": 23,
+      "sha256": "9fd987ec4a48fa35074901977c30a2e78a614f401426795501b7cf665f287bee"
+    },
+    "restore.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "enqueue.stdout": {
+      "bytes": 35,
+      "sha256": "0bb4199b56b90ac2a3e657866c7ffe658dc0d509a1e3059934e0a970576f7803"
+    },
+    "enqueue.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "run.stdout": {
+      "bytes": 72,
+      "sha256": "16df7993bfe61429a0a51ec4adef281805bd1d3da49050afab890a0d1b95d6e5"
+    },
+    "run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "retry.stdout": {
+      "bytes": 35,
+      "sha256": "0bb4199b56b90ac2a3e657866c7ffe658dc0d509a1e3059934e0a970576f7803"
+    },
+    "retry.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "recovery-run.stdout": {
+      "bytes": 72,
+      "sha256": "fa7896cee3709f1be92d1f793e62ee92538e2a143019b52a6bf11f995410abaa"
+    },
+    "recovery-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "recovery-commands.json": {
+      "bytes": 526,
+      "sha256": "5e97b217fdafea3807ebc8862ff1b4215da9aaca1db080e2e5acb0cccb73ce1f"
+    },
+    "recovery.exit": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "suite.sanitized.stderr": {
+      "bytes": 499,
+      "sha256": "6d379347c89fdd8479d773e9981ad4ced93650f8a3fa868cc6afe5da75a9df9e"
+    }
+  }
+}

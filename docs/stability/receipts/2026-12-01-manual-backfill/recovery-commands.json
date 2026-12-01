@@ -1,0 +1,16 @@
+{
+  "retry": {
+    "exit": 0,
+    "seconds": 0.059306,
+    "stdout_sha256": "0bb4199b56b90ac2a3e657866c7ffe658dc0d509a1e3059934e0a970576f7803",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_bytes": 0
+  },
+  "recovery-run": {
+    "exit": 1,
+    "seconds": 5.088721,
+    "stdout_sha256": "fa7896cee3709f1be92d1f793e62ee92538e2a143019b52a6bf11f995410abaa",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_bytes": 0
+  }
+}

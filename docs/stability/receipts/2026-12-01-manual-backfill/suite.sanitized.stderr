@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<private-local-path>/collect.py", line 23, in <module>
+    fresh=json.loads(call("run",db,"run"))
+                     ^^^^^^^^^^^^^^^^^^^^
+  File "<private-local-path>/collect.py", line 19, in call
+    if r.returncode or r.stderr: raise RuntimeError(f"{name}: exit={r.returncode}; see original output")
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: run: exit=1; see original output
