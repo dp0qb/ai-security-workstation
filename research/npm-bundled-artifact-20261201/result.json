@@ -1,0 +1,97 @@
+{
+  "abbrev_equal": false,
+  "missing_fields_control": {
+    "absent": [
+      "resolved",
+      "integrity"
+    ],
+    "inBundle": true,
+    "lock_path": "node_modules/@isaacs/string-locale-compare",
+    "root_bundleDependencies": true,
+    "version": "1.1.0"
+  },
+  "parent": {
+    "bytes": 3072353,
+    "sha256": "fa0711dd513fa1386bbad3962a292cb813461cb57dedf07d6eb7efe76dffe897",
+    "url": "https://registry.npmjs.org/npm/-/npm-12.2.3.tgz",
+    "verified_SRI": "sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=="
+  },
+  "parent_member_manifests": {
+    "package/node_modules/@isaacs/string-locale-compare/": [
+      "@isaacs/string-locale-compare",
+      "1.1.0"
+    ],
+    "package/node_modules/abbrev/": [
+      "abbrev",
+      "5.0.0"
+    ]
+  },
+  "parent_regular_files": {
+    "package/node_modules/@isaacs/string-locale-compare/": {
+      "LICENSE": {
+        "bytes": 748,
+        "sha256": "05dc4d785ac3a488676d3ed10e901b75ad89dafcc63f8e66610fd4a39cc5c7e8"
+      },
+      "index.js": {
+        "bytes": 1004,
+        "sha256": "cd6025c8f45932da9c61fac350542414cfbf2bad9f01f9ca78aa84f038e4a390"
+      },
+      "package.json": {
+        "bytes": 696,
+        "sha256": "45b3f486e72a9d0e0279cda0003713dde115b7d0d75c4acfa7129cffb97e4ab3"
+      }
+    },
+    "package/node_modules/abbrev/": {
+      "LICENSE": {
+        "bytes": 2011,
+        "sha256": "9e0d5c7989f7e9f07d7c4b158aceff270f235eb7464ace41c5e7b200834a43e0"
+      },
+      "lib/index.js": {
+        "bytes": 1379,
+        "sha256": "92f1fd161bdab2f33a468e4849c58d3a1dfe9bba4988e5b3686cdd4c81706caa"
+      },
+      "package.json": {
+        "bytes": 1332,
+        "sha256": "cde9446d72d605fdfe65bbadea7a3946feb2ef49a4e653535e46bbef80fb2b06"
+      }
+    }
+  },
+  "reference": {
+    "bytes": 2496,
+    "member_manifest": {
+      "package/": [
+        "abbrev",
+        "5.0.0"
+      ]
+    },
+    "regular_files": {
+      "package/": {
+        "LICENSE": {
+          "bytes": 2011,
+          "sha256": "9e0d5c7989f7e9f07d7c4b158aceff270f235eb7464ace41c5e7b200834a43e0"
+        },
+        "README.md": {
+          "bytes": 499,
+          "sha256": "2581765d44e15c58a2b88ad7bc9cc5c9ee029b4b5013c06dc45d9e94e8cb2ba4"
+        },
+        "lib/index.js": {
+          "bytes": 1379,
+          "sha256": "92f1fd161bdab2f33a468e4849c58d3a1dfe9bba4988e5b3686cdd4c81706caa"
+        },
+        "package.json": {
+          "bytes": 1332,
+          "sha256": "cde9446d72d605fdfe65bbadea7a3946feb2ef49a4e653535e46bbef80fb2b06"
+        }
+      }
+    },
+    "sha256": "615bcaab97a7148c07bc4dd7412401ae7f304c19adef9cd6f173a5af4b353720",
+    "url": "https://registry.npmjs.org/abbrev/-/abbrev-5.0.0.tgz",
+    "verified_SRI": "sha512-/XrFJgzQQQHpti1raDJC6m4ws6aNktmjBlhk8Fdlk7LwCEuDoieEJJY9OFHjfiFJFFRM2tK+Ky/IsfbbmlMu1w=="
+  },
+  "registry_metadata": "https://registry.npmjs.org/npm/12.2.3",
+  "source_blobs": {
+    "package-lock.json": "e0d7e033db33bd3e2f776f3cee54918cccaf2c83",
+    "package.json": "cc70defc03a647e21159b2592c2701a2f2b92690"
+  },
+  "source_commit": "787f1520fa412e91a5792468f1c7f25b166867a6"
+}

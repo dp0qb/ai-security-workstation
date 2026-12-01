@@ -1,0 +1,14 @@
+[
+  {
+    "path": "research/npm-bundled-artifact-20261201/REPORT.md",
+    "bytes": 1898,
+    "sha256": "a5ee82e5e53dfda5c3cc343ddf1da6f4d3f948232d29b24229387f4f44f3b12a",
+    "ends_with_LF": true
+  },
+  {
+    "path": "research/npm-bundled-artifact-20261201/result.json",
+    "bytes": 3104,
+    "sha256": "051eebb48e8ac9aaffebf08236fedcca7bf0681138dfd755b47e8e55d6ba7943",
+    "ends_with_LF": true
+  }
+]
