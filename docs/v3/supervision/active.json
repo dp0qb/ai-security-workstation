@@ -938,6 +938,28 @@
         "build_frontend_present": false,
         "signature_verified": false
       }
+    },
+    {
+      "task_id": "pypi-lock-provenance-coverage-20261201",
+      "kind": "public_defensive_artifact_review",
+      "state": "completed",
+      "last_progress_at": "2026-12-01T03:18:34.435Z",
+      "stage": "fixed existing public filenames and claimed hash metadata actual checks, independently re-read 16 raw bodies",
+      "checkpoint": {
+        "path": "tracks/hackerone/pypi-lock-provenance-coverage/manifest.json",
+        "sha256": "0345ead9a4c61a5b8e8aa3e01cfb3ab8a87b79b6e85ead23c80f969bf1d21653"
+      },
+      "result": {
+        "files": 26,
+        "publish_claims_matching": 10,
+        "http404_absent": 6,
+        "transport_unknown": 10,
+        "build_predicate_among_read": 0,
+        "cryptographic_verification": false,
+        "probe_seconds": 45.9614
+      },
+      "notice_required": false,
+      "next": "treat timed out items unknown; next select cross-format controlled requirement, not repeat a live registry survey"
     }
   ]
 }

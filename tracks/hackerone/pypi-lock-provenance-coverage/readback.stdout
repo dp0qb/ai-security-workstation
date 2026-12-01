@@ -1,0 +1,1 @@
+{"claim_subject_match_count": 10, "cryptography_verified": false, "fixed_wheel_filenames": 26, "predicate_counts": {"https://docs.pypi.org/attestations/publish/v1": 10}, "raw_http_bodies_synced": 16, "status_counts": {"200": 10, "404": 6}, "transport_unknown": 10}

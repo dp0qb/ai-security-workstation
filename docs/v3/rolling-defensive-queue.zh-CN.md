@@ -11,3 +11,5 @@
 已完成 Sigstore 离线发布者身份实测（固定原件 1 个通过、发布者/签发方/产物摘要 3 个按预期拒绝），见 `tracks/hackerone/sigstore-publisher-identity/report.zh-CN.md`。下一项选择有维护者 reference 的公开 SLSA 构建证明，使用原生验收器比较摘要绑定、受信 builder 与保留的发布策略；不能把历史签名证据外推为递归依赖已验证。保留工具可用性和新增价值判断，不重复签名测试。
 
 原生 SLSA 原执行在验收器准备时被平台中止，状态已核对，不重试。独立完成 Rez 已发布材料证据核对，下一项优先对照另一公开维护项目的构建材料声明和依赖锁，不把静态对比记为签名验证。
+
+另完成固定 26 项公共 Python 文件证明覆盖观测，见 `tracks/hackerone/pypi-lock-provenance-coverage/report.zh-CN.md`：10 份发布声明匹配、6 份明确无证、10 未知；缺证与连接超时不混计。后续探索稳态可复用的依赖准入策略与证据分类，不重试平台中止的 SLSA 事务。

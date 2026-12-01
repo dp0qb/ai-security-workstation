@@ -1,0 +1,443 @@
+{
+  "rows": [
+    {
+      "name": "sigstore",
+      "version": "4.6.0",
+      "file": "sigstore-4.6.0-py3-none-any.whl",
+      "wheel_sha256": "df10bc2b87b821df0922405377305b875894e6ce6007175b3eddb3bcc9b23cfa",
+      "url": "https://pypi.org/integrity/sigstore/4.6.0/sigstore-4.6.0-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0207
+    },
+    {
+      "name": "sigstore-models",
+      "version": "0.0.6",
+      "file": "sigstore_models-0.0.6-py3-none-any.whl",
+      "wheel_sha256": "5201a68f4d7d0f8bec1e2f4378eb646b084c52609a4e31db8c385095fff68b2e",
+      "url": "https://pypi.org/integrity/sigstore-models/0.0.6/sigstore_models-0.0.6-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0204
+    },
+    {
+      "name": "sigstore-rekor-types",
+      "version": "0.0.18",
+      "file": "sigstore_rekor_types-0.0.18-py3-none-any.whl",
+      "wheel_sha256": "b62bf38c5b1a62bc0d7fe0ee51a0709e49311d137c7880c329882a8f4b2d1d78",
+      "url": "https://pypi.org/integrity/sigstore-rekor-types/0.0.18/sigstore_rekor_types-0.0.18-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0194
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.9",
+      "file": "platformdirs-4.14.9-py3-none-any.whl",
+      "wheel_sha256": "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea",
+      "url": "https://pypi.org/integrity/platformdirs/4.14.9/platformdirs-4.14.9-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0178
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "file": "pydantic-2.14.4-py3-none-any.whl",
+      "wheel_sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+      "url": "https://pypi.org/integrity/pydantic/2.14.4/pydantic-2.14.4-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 6.8405,
+      "response_bytes": 9790,
+      "response_sha256": "f1d4fbfd822418548ba7a29ee5cc7d1e8f641fbce8a9924f85e794afab496441",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "release",
+            "kind": "GitHub",
+            "repository": "pydantic/pydantic",
+            "workflow": "ci.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.50.5",
+      "file": "pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_sha256": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+      "url": "https://pypi.org/integrity/pydantic-core/2.50.5/pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+      "status": 404,
+      "seconds": 6.8823,
+      "response_bytes": 121,
+      "response_sha256": "4284cc2352f60731f5a17ad033fe9e59156667b93908494b87ef7518264acc67",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "rfc3161-client",
+      "version": "1.0.9",
+      "file": "rfc3161_client-1.0.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "wheel_sha256": "fac3f440a507555e684dc5daba75e33dc08f0f45fdefa48448f19001233a6b21",
+      "url": "https://pypi.org/integrity/rfc3161-client/1.0.9/rfc3161_client-1.0.9-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl/provenance",
+      "status": 200,
+      "seconds": 6.8873,
+      "response_bytes": 9914,
+      "response_sha256": "ce01cdf68f6e01f8b31c7295199ea99ed13b43b44440e44db002f1fcaa97d080",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "pypi",
+            "kind": "GitHub",
+            "repository": "trailofbits/rfc3161-client",
+            "workflow": "CI.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rfc8785",
+      "version": "0.1.4",
+      "file": "rfc8785-0.1.4-py3-none-any.whl",
+      "wheel_sha256": "520d690b448ecf0703691c76e1a34a24ddcd4fc5bc41d589cb7c58ec651bcd48",
+      "url": "https://pypi.org/integrity/rfc8785/0.1.4/rfc8785-0.1.4-py3-none-any.whl/provenance",
+      "status": 404,
+      "seconds": 6.863,
+      "response_bytes": 72,
+      "response_sha256": "d8ecaaaee4ac16dbf5d89084f183d66cb4779d1d07a6c5ca6fb70b18525be3d1",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "file": "rich-15.0.0-py3-none-any.whl",
+      "wheel_sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+      "url": "https://pypi.org/integrity/rich/15.0.0/rich-15.0.0-py3-none-any.whl/provenance",
+      "status": 404,
+      "seconds": 7.0699,
+      "response_bytes": 70,
+      "response_sha256": "4665b38c76445aca98b33be5ccd0988d9a0893cf58e9ed47e47dc8df15823070",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "pygments",
+      "version": "2.21.0",
+      "file": "pygments-2.21.0-py3-none-any.whl",
+      "wheel_sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+      "url": "https://pypi.org/integrity/pygments/2.21.0/pygments-2.21.0-py3-none-any.whl/provenance",
+      "status": 404,
+      "seconds": 7.047,
+      "response_bytes": 74,
+      "response_sha256": "28912fd0a957f2e902ec1bab6500c74eee97e9e558e9d16a2be3d9090e992261",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "tuf",
+      "version": "7.0.1",
+      "file": "tuf-7.0.1-py3-none-any.whl",
+      "wheel_sha256": "d30434bda6e079ab303fb30d1b3006d939a10ca34783b1573d61cd9b802fa45c",
+      "url": "https://pypi.org/integrity/tuf/7.0.1/tuf-7.0.1-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 7.0732,
+      "response_bytes": 9905,
+      "response_sha256": "94ac67468d44f3a136fb9bb411949f5526ccab292e296ebe63aa0f52922b08c6",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "release",
+            "kind": "GitHub",
+            "repository": "theupdateframework/python-tuf",
+            "workflow": "cd.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "securesystemslib",
+      "version": "1.6.0",
+      "file": "securesystemslib-1.6.0-py3-none-any.whl",
+      "wheel_sha256": "1c1aa00f058f4851f038d409c8ca4a727db854a91f07ec3a0fa047bb93e43e0e",
+      "url": "https://pypi.org/integrity/securesystemslib/1.6.0/securesystemslib-1.6.0-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 7.1602,
+      "response_bytes": 10304,
+      "response_sha256": "3078b200702325ba9f5cd37b68786982917a37c09928a5fad1560658e2082a39",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "release",
+            "kind": "GitHub",
+            "repository": "secure-systems-lab/securesystemslib",
+            "workflow": "cd.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "file": "urllib3-2.8.0-py3-none-any.whl",
+      "wheel_sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "url": "https://pypi.org/integrity/urllib3/2.8.0/urllib3-2.8.0-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0091
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "file": "annotated_types-0.8.0-py3-none-any.whl",
+      "wheel_sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "url": "https://pypi.org/integrity/annotated-types/0.8.0/annotated_types-0.8.0-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0081
+    },
+    {
+      "name": "cryptography",
+      "version": "50.0.2",
+      "file": "cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl",
+      "wheel_sha256": "9dab55f57c74c3cad24c323bacbbd04be4705ba6eb0d92e920b1fc4837ed5079",
+      "url": "https://pypi.org/integrity/cryptography/50.0.2/cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0084
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "file": "cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "wheel_sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+      "url": "https://pypi.org/integrity/cffi/2.1.1/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0086
+    },
+    {
+      "name": "email-validator",
+      "version": "2.4.0",
+      "file": "email_validator-2.4.0-py3-none-any.whl",
+      "wheel_sha256": "4454e41c4e1c6b6caee34a1dc71d5e736791562be8fd179b02e298f796522684",
+      "url": "https://pypi.org/integrity/email-validator/2.4.0/email_validator-2.4.0-py3-none-any.whl/provenance",
+      "status": 404,
+      "seconds": 5.2208,
+      "response_bytes": 80,
+      "response_sha256": "71873efa2e9a53d40504ad675dbb2b34f5cf344cbc7722e2dd80550a12eb5a0b",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "dnspython",
+      "version": "2.9.2",
+      "file": "dnspython-2.9.2-py3-none-any.whl",
+      "wheel_sha256": "af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8",
+      "url": "https://pypi.org/integrity/dnspython/2.9.2/dnspython-2.9.2-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.167,
+      "response_bytes": 9569,
+      "response_sha256": "460619d41fa0a89e2b515ef537bfa105190f73c41110e21eb12fbba944991151",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "pypi",
+            "kind": "GitHub",
+            "repository": "rthalley/dnspython",
+            "workflow": "publish.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "id",
+      "version": "1.6.1",
+      "file": "id-1.6.1-py3-none-any.whl",
+      "wheel_sha256": "f5ec41ed2629a508f5d0988eda142e190c9c6da971100612c4de9ad9f9b237ca",
+      "url": "https://pypi.org/integrity/id/1.6.1/id-1.6.1-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.12,
+      "response_bytes": 9154,
+      "response_sha256": "307ae6a10d1b8839ac51963e3a3e6fc6715418997819a2edf4512a7d28ef3dc7",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": null,
+            "kind": "GitHub",
+            "repository": "di/id",
+            "workflow": "release.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "file": "idna-3.20-py3-none-any.whl",
+      "wheel_sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "url": "https://pypi.org/integrity/idna/3.20/idna-3.20-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.0271,
+      "response_bytes": 9133,
+      "response_sha256": "ceaa511453b8a4d080dbd69064aee4a26139fef1524ccb23f3df030275ee9051",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "pypi",
+            "kind": "GitHub",
+            "repository": "kjd/idna",
+            "workflow": "deploy.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "file": "markdown_it_py-4.3.0-py3-none-any.whl",
+      "wheel_sha256": "7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+      "url": "https://pypi.org/integrity/markdown-it-py/4.3.0/markdown_it_py-4.3.0-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.8509,
+      "response_bytes": 10204,
+      "response_sha256": "8d1dca66f40c310ae64acfccde80df96a68063e9ff31dbc8dec213dd47eb4db4",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "pypi",
+            "kind": "GitHub",
+            "repository": "executablebooks/markdown-it-py",
+            "workflow": "tests.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "file": "mdurl-0.1.2-py3-none-any.whl",
+      "wheel_sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+      "url": "https://pypi.org/integrity/mdurl/0.1.2/mdurl-0.1.2-py3-none-any.whl/provenance",
+      "status": 404,
+      "seconds": 5.7676,
+      "response_bytes": 70,
+      "response_sha256": "dd344a85c1935e0498f8a5cc71e95bfb64916d38f881cf50827a0d3b5cef82c9",
+      "result": "metadata_not_returned_404"
+    },
+    {
+      "name": "pyjwt",
+      "version": "2.15.1",
+      "file": "pyjwt-2.15.1-py3-none-any.whl",
+      "wheel_sha256": "42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193",
+      "url": "https://pypi.org/integrity/pyjwt/2.15.1/pyjwt-2.15.1-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.8521,
+      "response_bytes": 10047,
+      "response_sha256": "3773344886003a22345a90c97a2b72daf2c1445773b5991bf2309622a4974491",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "release-pypi",
+            "kind": "GitHub",
+            "repository": "jpadilla/pyjwt",
+            "workflow": "pypi-package.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "file": "typing_extensions-4.16.0-py3-none-any.whl",
+      "wheel_sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "url": "https://pypi.org/integrity/typing-extensions/4.16.0/typing_extensions-4.16.0-py3-none-any.whl/provenance",
+      "status": 200,
+      "seconds": 5.7874,
+      "response_bytes": 10119,
+      "response_sha256": "9ecac9fbc4d8ae992987c9cb12490672f82a57de80c26979771e921489ab96d6",
+      "result": "metadata_present",
+      "attestations": [
+        {
+          "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+          "claims_locked_filename_and_digest": true,
+          "public_publisher": {
+            "environment": "publish",
+            "kind": "GitHub",
+            "repository": "python/typing_extensions",
+            "workflow": "publish.yml"
+          }
+        }
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "file": "typing_inspection-0.4.5-py3-none-any.whl",
+      "wheel_sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "url": "https://pypi.org/integrity/typing-inspection/0.4.5/typing_inspection-0.4.5-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.0093
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "file": "pycparser-3.12-py3-none-any.whl",
+      "wheel_sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+      "url": "https://pypi.org/integrity/pycparser/3.12/pycparser-3.12-py3-none-any.whl/provenance",
+      "status": null,
+      "result": "transport_unknown",
+      "error_class": "URLError",
+      "reason_type": "TimeoutError",
+      "seconds": 7.009
+    }
+  ],
+  "stats": {
+    "metadata_not_returned_404": 6,
+    "metadata_present": 10,
+    "transport_unknown": 10
+  },
+  "seconds": 45.9614,
+  "cryptographic_verification": false
+}
