@@ -1,7 +1,7 @@
 {
-  "run_id": "kev-2026-12-02",
-  "local_date_utc8": "2026-12-02",
-  "at_utc": "2026-12-02T00:02:31.000Z",
+  "run_id": "kev-2026-12-03",
+  "local_date_utc8": "2026-12-03",
+  "at_utc": "2026-12-03T00:02:31.000Z",
   "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
   "release": {
     "version": "2026.11.27",
@@ -16,14 +16,14 @@
   "status": "success",
   "raw_sha256": "05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d",
   "snapshot_sha256": "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89",
-  "checkpoint_sha256": "7e8679266dc87363d95ba896980138f44770f8f0ad30b6dce848c7073c08d1ae",
+  "checkpoint_sha256": "c776b2ea665550de19862337d1fd4ee9961317f2d203522d29801e52e505bc42",
   "report_sha256": "9695a5fad02750b95c73b2427b6f4c63cf541df68ce003376bd8c96749372d1e",
   "code_sha": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
   "code_tree": "51dda7ee31225944cbbb874a8cc2268f2aa69e74",
-  "job_id": 9,
+  "job_id": 10,
   "error_code": null,
   "git_blob": "605bab62c4453834e61965b3695e774f1ad7a898",
-  "state_base": "fab301739aaa3502afafad8fdce60fae9eb5dcc3",
+  "state_base": "3a832965e1d2882a06fccd871b8bf3645c7aab02",
   "commands": {
     "restore": {
       "exit": 0,
