@@ -1,0 +1,111 @@
+name: PR 8 native GitHub date-slot lab
+on:
+  push:
+    branches: [lab/cisa-pr8-native-ref-20261201]
+    paths: [.github/workflows/cisa-pr8-native-ref-lab.yml]
+permissions: {}
+jobs:
+  contend:
+    if: github.run_attempt == 1
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        actor: [a, b]
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    permissions:
+      contents: write
+    steps:
+      - name: Contest a GitHub lab ref and verify the winner
+        env:
+          LAB_GH_TOKEN: ${{ github.token }}
+          LAB_ACTOR: ${{ matrix.actor }}
+          LAB_RUN_ID: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, time
+          from urllib.error import HTTPError
+          from urllib.request import Request, HTTPRedirectHandler, build_opener
+
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          ROOT = "https://api.github.com/repos/dp0qb/ai-security-workstation/git"
+          COMMITS = {
+              "a": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+              "b": "1daef8fe1089a043eecc54a57aa8becf0082e59e",
+          }
+          actor = os.environ["LAB_ACTOR"]
+          run_id = os.environ["LAB_RUN_ID"]
+          if actor not in COMMITS or not re.fullmatch(r"[0-9]{1,22}", run_id):
+              raise SystemExit("unexpected fixture")
+          peer = "b" if actor == "a" else "a"
+          marker = "heads/cisa-admission-lab/native-pr8/" + run_id
+          token = os.environ.pop("LAB_GH_TOKEN")
+          transport = build_opener(NoRedirect())
+
+          def request(method, suffix, value=None):
+              req = Request(ROOT + suffix, data=None if value is None else json.dumps(value).encode(),
+                            method=method, headers={"Accept":"application/vnd.github+json",
+                            "Authorization":"Bearer " + token, "Content-Type":"application/json",
+                            "X-GitHub-Api-Version":"2022-11-28"})
+              try:
+                  with transport.open(req, timeout=5) as res:
+                      raw = res.read(16000)
+                      return res.status, json.loads(raw)
+              except HTTPError as err:
+                  raw = err.read(8000)
+                  code = err.code
+                  err.close()
+                  try:
+                      return code, json.loads(raw)
+                  except ValueError:
+                      return code, {}
+              except (OSError, ValueError):
+                  return 0, {}
+
+          def put(path, sha):
+              return request("POST", "/refs", {"ref":"refs/"+path, "sha":sha})
+
+          def verify(obj, path, sha):
+              return obj.get("ref") == "refs/"+path and obj.get("object", {}).get("sha") == sha
+
+          # Two harmless per-run readiness markers coordinate the two hosts.
+          # No delete, update, CISA request or repeat of the contested POST.
+          code, own = put(marker+"-ready-"+actor, COMMITS[actor])
+          if code != 201 or not verify(own, marker+"-ready-"+actor, COMMITS[actor]):
+              print(json.dumps({"actor":actor, "phase":"readiness", "status":code}))
+              raise SystemExit(1)
+
+          end = time.monotonic()+27
+          while time.monotonic() < end:
+              code, ready = request("GET", "/ref/"+marker+"-ready-"+peer)
+              if code == 200 and verify(ready, marker+"-ready-"+peer, COMMITS[peer]):
+                  break
+              if code != 404:
+                  raise SystemExit("peer check not confirmed")
+              time.sleep(1)
+          else:
+              raise SystemExit("peer did not arrive; no contested POST made")
+
+          target = marker+"/slot"
+          begin = time.time_ns()
+          code, obj = put(target, COMMITS[actor])
+          finish = time.time_ns()
+          read, winner = request("GET", "/ref/"+target)
+          winner_sha = winner.get("object", {}).get("sha")
+          winner_valid = read == 200 and winner_sha in COMMITS.values() and verify(winner,target,winner_sha)
+          if code == 201:
+              ok = winner_valid and winner_sha == COMMITS[actor] and verify(obj,target,COMMITS[actor])
+          elif code in (409,422):
+              ok = winner_valid and winner_sha == COMMITS[peer]
+          else:
+              ok = False
+          print(json.dumps({"actor":actor,"begin_utc_ns":begin,"end_utc_ns":finish,
+                            "create_status":code,"read_status":read,"winner_sha":winner_sha,
+                            "duplicate_message_matches":obj.get("message")=="Reference already exists",
+                            "ref":target,"verified":ok},sort_keys=True))
+          raise SystemExit(0 if ok else 1)
+          PY
