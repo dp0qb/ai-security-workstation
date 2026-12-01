@@ -1145,13 +1145,18 @@
     {
       "task_id": "kev-simplified-deploy-review-20261201",
       "kind": "formal_cisa_deployment_review",
-      "state": "waiting_for_owner",
-      "stage": "Qualified shadow and final connector staging test; fixed simplified PR #8 awaiting deployment approval",
+      "state": "waiting_for_first_formal_run",
+      "stage": "Approved, merged, and existing automation prompt cut over and read back. No first formal output yet.",
       "checkpoint": {
         "pr": 8,
         "candidate": "f04075f0de1baffbef0fc29a5d2089973a6627d1",
         "https_evidence": "16d7c568fa8cc1df71112872456937fa8f00176e",
-        "actual_staging_tip": "526f47696f0f214f161ef8827b40d11d75b9faae"
+        "actual_staging_tip": "526f47696f0f214f161ef8827b40d11d75b9faae",
+        "approved_head": "f04075f0de1baffbef0fc29a5d2089973a6627d1",
+        "merged_code_sha": "d33bd7ae2f11d10ea9aed4661bc4a79613f88d96",
+        "merged_tree": "528bf0496bef284ad2ad1cb399c734e7b1351af3",
+        "old_state_tip": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+        "morning_context_version": "b321dec752c9adb83103f073d06a23b90c6fbfff32d94a406f6a20b1589846c7"
       },
       "result": {
         "offline_tests": 31,
@@ -1161,8 +1166,10 @@
         "exact_replay_writes": 0,
         "production_touched": false
       },
-      "next": "Only after owner approval of fixed head, switch existing 08:00 task's collector/version and connector publisher; independent 18:00 audit; no Actions or auth work.",
-      "notice_required": false
+      "next": "Wait for existing Dec 2 08:00 Asia/Taipei schedule, then reconcile real Codex turn, exact publication and independent 18:00 audit. No new schedule and no run_now.",
+      "notice_required": false,
+      "last_progress_at": "2026-12-01T07:52:55.422Z",
+      "approval": "Sentinel_f6c086f9d1a88191bf8731ddd9b818af"
     }
   ]
 }
