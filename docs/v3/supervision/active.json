@@ -960,6 +960,30 @@
       },
       "notice_required": false,
       "next": "treat timed out items unknown; next select cross-format controlled requirement, not repeat a live registry survey"
+    },
+    {
+      "task_id": "cisa-offline-work-pilot-20261201",
+      "kind": "independent_defensive_review",
+      "state": "running",
+      "started_at": "2026-12-01T05:19:33.000Z",
+      "last_progress_at": "2026-12-01T05:20:08.922Z",
+      "deadline_at": "2026-12-01T06:05:08.922Z",
+      "origin": {
+        "thread_id": "6b0e58df-4af4-83ec-b409-bf5da9cb202a",
+        "platform_turn_id": "01a2300b-3ae9-7073-ab16-b9ae86cc5952",
+        "trigger": "direct user authorized independent pilot"
+      },
+      "execution_id": "01a2300b-3ae9-7073-ab16-b9ae86cc5952",
+      "environment": "Work standard on Dot managed cloud; not native saved-config Codex Cloud",
+      "stage": "confirmed platform started, original thread reads and supports follow-up",
+      "finish_condition": "fixed source and offline bounded retries including real caller count, staged artifacts and independent readback",
+      "checkpoint": {
+        "candidate_sha": "d10e844b14bc716319f35345e2bf219a6e539497",
+        "allowlisted_artifacts": "docs/v3/supervision/cisa-offline-pilot"
+      },
+      "next": "await worker handoff, verify stdout/exit and bytes, index evidence and select follow-up; do not duplicate",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
