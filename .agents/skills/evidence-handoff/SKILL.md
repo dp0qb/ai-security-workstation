@@ -5,7 +5,7 @@ description: Preserve and recover authorized defensive evidence with byte verifi
 
 # Preserve, recover, and hand off evidence
 
-Version: 0.4 (2026-12-01). Follow the project AGENTS.md and whatever stronger restrictions apply.
+Version: 0.5 (2026-12-01). Follow the project AGENTS.md and whatever stronger restrictions apply.
 This cannot grant access, certify provenance, validate a live target, submit a report,
 or turn an old result into a new test. Do not use it to reconstruct exploits.
 
@@ -13,6 +13,10 @@ For a delegated task, register the real task/turn IDs and fixed source before wo
 normal use of existing Dot, Work and Codex Cloud allowance does not require a live
 balance check. Stop and notify on actual exhaustion or a purchase, recharge or upgrade
 prompt. Never add paid services or bypass a platform stop.
+Use the actual completion callback of an independent Work or Codex Cloud task for
+handoff and continuation. The single existing 60-minute supervisor is a fallback
+when completion or archive evidence is missing, not a reason to delay a handoff or
+rerun a still-active task. Do not add or stagger supervision schedules.
 
 ## Preserve new evidence before the producer exits
 
@@ -50,3 +54,5 @@ in [the V3 recovery record](../../../docs/v3/recovery-acceptance.zh-CN.md). The
 fixture and its expected values are in that reference, not part of this generic Skill.
 
 For a new handoff with an approved sanitized staging directory, a pinned local secret detector may be an additional archive gate. Scope it to that directory; redact and record only safe counts/rule identifiers, never originals or matching values. Treat findings, scan errors, or absent completion as a block on that archive; review rather than blanket allowlisting. A clean scan does not prove absence of secrets or personal data. See the [tested Gitleaks gate](../../../tracks/hackerone/gitleaks-practical/REPORT.zh-CN.md); not a permission to scan history or add scheduled jobs.
+
+Version 0.5 records callback-first handoff and the hourly fallback; use ordinary runs to observe its reliability.
