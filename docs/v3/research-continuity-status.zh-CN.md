@@ -108,3 +108,5 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - [原独立 Work 任务](https://chatgpt.com/c/6b0e58df-4af4-83ec-b409-bf5da9cb202a)，任务 ID `6b0e58df-4af4-83ec-b409-bf5da9cb202a`，执行 ID `01a2300b-3ae9-7073-ab16-b9ae86cc5952`，已入场并从原线程确认 inProgress、支持继续发消息。运行于 Dot 托管云端 Work，不是原生 Codex Cloud；当前未能核实原生包含额度及充值状态。固定输入 `d10e844b14bc716319f35345e2bf219a6e539497`。仅离线防御性审查，不重复正式采集。执行/归档/回传分别核验，阶段成果尽早保存。
 
 - 独立 Work 终态实际回传；原证据已归档在 `docs/v3/supervision/cisa-offline-pilot/`。同一原线程下一个实际执行 ID `01a2300f-9798-7493-b899-2e91efe50f2b`，验证唯一重试所有者。
+
+- 原 Work 接续实测完成，六项故障对照见 `docs/v3/supervision/cisa-offline-pilot/single-owner/`；实际生产调用方禁止叠加重试仍为接入门槛。

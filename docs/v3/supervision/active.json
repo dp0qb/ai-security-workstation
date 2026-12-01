@@ -998,19 +998,31 @@
     {
       "task_id": "cisa-single-retry-owner-work-20261201",
       "kind": "independent_defensive_follow_up",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b0e58df-4af4-83ec-b409-bf5da9cb202a",
         "platform_turn_id": "01a2300f-9798-7493-b899-2e91efe50f2b"
       },
       "execution_id": "01a2300f-9798-7493-b899-2e91efe50f2b",
       "started_at": "2026-12-01T05:24:37.723Z",
-      "last_progress_at": "2026-12-01T05:24:37.723Z",
+      "last_progress_at": "2026-12-01T05:26:30.008Z",
       "deadline_at": "2026-12-01T06:09:37.723Z",
-      "stage": "platform admitted same-thread follow-up after verified terminal result",
-      "next": "produce one-owner offline integration candidate and preserve new artifacts",
+      "stage": "same-thread completion callback received and three producer originals independently verified",
+      "next": "PR readiness: review actual scheduled caller requeue policy; do not enable candidate or stack retry",
       "retry_policy": "no live fetch or formal config changes",
-      "notice_required": false
+      "notice_required": false,
+      "result": {
+        "cases": 6,
+        "max_opens": 2,
+        "single_cli_queue_attempt": true,
+        "last_good_preserved": true,
+        "runtime_ms": 92862,
+        "production_integration": false
+      },
+      "checkpoint": {
+        "candidate_sha": "d10e844b14bc716319f35345e2bf219a6e539497",
+        "manifest": "docs/v3/supervision/cisa-offline-pilot/single-owner/manifest.json"
+      }
     }
   ]
 }

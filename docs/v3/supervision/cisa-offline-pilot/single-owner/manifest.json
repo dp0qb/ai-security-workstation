@@ -1,0 +1,14 @@
+{
+  "run_one.py": {
+    "bytes": 588,
+    "sha256": "644acd40aa41c77a34fe0a2fb984ef7e22bdd955f4daf34653d4e8a92b4987c1"
+  },
+  "verify.py": {
+    "bytes": 4742,
+    "sha256": "23528735d75ded14cb74f3a876ea687d12eca8e927627704d5212ec1665ccb49"
+  },
+  "acceptance.stdout": {
+    "bytes": 572,
+    "sha256": "4fa78274378a6847bea4670ff1b45bf81daf1852afae053dbfda9949ed0e01f1"
+  }
+}

@@ -1,0 +1,6 @@
+double_connect opens=2 exit=1 attempt=1 error=download_failed stage=proxy_connect last_good_equal=true
+tls opens=1 exit=1 attempt=1 error=download_failed stage=tls last_good_equal=true
+http503 opens=1 exit=1 attempt=1 error=http_503 stage=response_headers last_good_equal=true
+redirect opens=1 exit=1 attempt=1 error=redirect_denied stage=response_headers last_good_equal=true
+short_budget opens=1 exit=1 attempt=1 error=download_failed stage=proxy_connect last_good_equal=true
+late opens=2 exit=1 attempt=1 error=download_timeout stage=response_body last_good_equal=true
