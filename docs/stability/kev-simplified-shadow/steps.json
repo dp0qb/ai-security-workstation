@@ -1,0 +1,99 @@
+{
+  "restore": {
+    "args": [
+      "restore",
+      "../input.json"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.038835+00:00",
+    "seconds": 0.10073691300000576,
+    "exit": 0
+  },
+  "enqueue": {
+    "args": [
+      "enqueue",
+      "--public",
+      "current"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.139993+00:00",
+    "seconds": 0.060478222000000414,
+    "exit": 0
+  },
+  "run": {
+    "args": [
+      "run",
+      "--download-diagnostics",
+      "--proxy-connect-retry"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.200888+00:00",
+    "seconds": 0.5640073559999905,
+    "exit": 0
+  },
+  "status": {
+    "args": [
+      "status"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.765238+00:00",
+    "seconds": 0.07307005699999536,
+    "exit": 0
+  },
+  "checkpoint": {
+    "args": [
+      "checkpoint",
+      "--output",
+      "checkpoint.json"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.838752+00:00",
+    "seconds": 0.09804261200000042,
+    "exit": 0
+  },
+  "report": {
+    "args": [
+      "report",
+      "8",
+      "--output",
+      "report.md"
+    ],
+    "db": "a.db",
+    "start": "2026-12-01T07:39:04.937136+00:00",
+    "seconds": 0.05443237500000464,
+    "exit": 0
+  },
+  "restore2": {
+    "args": [
+      "restore",
+      "checkpoint.json"
+    ],
+    "db": "b.db",
+    "start": "2026-12-01T07:39:04.992633+00:00",
+    "seconds": 0.09034359199999642,
+    "exit": 0
+  },
+  "report2": {
+    "args": [
+      "report",
+      "8",
+      "--output",
+      "report2.md"
+    ],
+    "db": "b.db",
+    "start": "2026-12-01T07:39:05.083712+00:00",
+    "seconds": 0.058535726999991766,
+    "exit": 0
+  },
+  "checkpoint2": {
+    "args": [
+      "checkpoint",
+      "--output",
+      "checkpoint2.json"
+    ],
+    "db": "b.db",
+    "start": "2026-12-01T07:39:05.142634+00:00",
+    "seconds": 0.06771527600000127,
+    "exit": 0
+  }
+}
