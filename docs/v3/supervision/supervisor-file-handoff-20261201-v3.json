@@ -1,0 +1,17 @@
+{
+  "id": "supervisor-file-handoff-20261201-v3",
+  "status": "START",
+  "scheduled_for": "2026-12-01T05:40:25+00:00",
+  "actual_trigger": "scheduled supervisor notification",
+  "context_version": "990d542bc580ccdd5168b4e72d2e43856b1c0775e8596a289783872a047d95ea",
+  "started_utc": "2026-12-01T05:41:26.866Z",
+  "platform_thread": "6b0aaac4-f960-83ea-99eb-c941684010c3",
+  "platform_turn": "01a2301f-01be-74b8-8e0b-b86b960f6ae9",
+  "ledger_ref": "896dd12fdb2e145f2c4f3d7f8c73d7a15d17e9f3",
+  "active_count": 0,
+  "checkpoint_text": "workstation-file-handoff-v3\n",
+  "notification": {
+    "incident_id": "supervisor-file-handoff-20261201-v3",
+    "state": "not_sent"
+  }
+}
