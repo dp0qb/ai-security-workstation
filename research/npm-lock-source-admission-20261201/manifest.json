@@ -1,0 +1,32 @@
+[
+  {
+    "path": "research/npm-lock-source-admission-20261201/REPORT.md",
+    "bytes": 3669,
+    "sha256": "bc247a5d4f7041d645d5ba1bd78e373cfca79d33f54bcdf603ca7387b97d749d"
+  },
+  {
+    "path": "research/npm-lock-source-admission-20261201/inventory.py",
+    "bytes": 1780,
+    "sha256": "c1025f23dd43c79cda66bfe1c0c51924250a2f529c83b5bbafaab501b6119c93"
+  },
+  {
+    "path": "research/npm-lock-source-admission-20261201/inventory.json",
+    "bytes": 2684,
+    "sha256": "4fe0e34eade0c8a4471bd20c08a153cc905a2c3be976983f2319f62abb2635f1"
+  },
+  {
+    "path": "research/npm-lock-source-admission-20261201/STAGE1.sha256",
+    "bytes": 160,
+    "sha256": "6771c79d55636d6d523027a7de74449685c281cbc1985b4c90dd054a2c13e70d"
+  },
+  {
+    "path": "research/npm-lock-source-admission-20261201/verify_samples.py",
+    "bytes": 1596,
+    "sha256": "7ea164bae64e3a43c62ac9b9f2049c6a7ce5395b150b90f75084b0b16bdb252e"
+  },
+  {
+    "path": "research/npm-lock-source-admission-20261201/samples.json",
+    "bytes": 1522,
+    "sha256": "19d27ae43c16f1c16807ecb7ce5e259530141446f9f570154d0edbc6e9c8e19a"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "metadata": {
+      "name": "abbrev",
+      "version": "5.0.0",
+      "dist": {
+        "integrity": "sha512-/XrFJgzQQQHpti1raDJC6m4ws6aNktmjBlhk8Fdlk7LwCEuDoieEJJY9OFHjfiFJFFRM2tK+Ky/IsfbbmlMu1w==",
+        "tarball": "https://registry.npmjs.org/abbrev/-/abbrev-5.0.0.tgz"
+      }
+    },
+    "paths": [
+      "node_modules/abbrev"
+    ],
+    "bytes": 2496,
+    "sha256": "615bcaab97a7148c07bc4dd7412401ae7f304c19adef9cd6f173a5af4b353720",
+    "observed": "sha512-/XrFJgzQQQHpti1raDJC6m4ws6aNktmjBlhk8Fdlk7LwCEuDoieEJJY9OFHjfiFJFFRM2tK+Ky/IsfbbmlMu1w==",
+    "changed_first_byte": "sha512-znaTNsBnSKfssSTmGfklny8OVb0pFAhuHDoxuz8M0RMJ1RilPaTjCODD13aeV7VLrr/wwFTECbm6oRbfUr1A3g==",
+    "changed_rejected": true,
+    "swapped_rejected": true
+  },
+  {
+    "metadata": {
+      "name": "entities",
+      "version": "6.0.1",
+      "dist": {
+        "integrity": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==",
+        "tarball": "https://registry.npmjs.org/entities/-/entities-6.0.1.tgz"
+      }
+    },
+    "paths": [
+      "docs/node_modules/entities"
+    ],
+    "bytes": 112438,
+    "sha256": "a4de957ab0852f6c91eae59a6000ced5a25a04f0b6e1c3062fbad732a6b5479d",
+    "observed": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==",
+    "changed_first_byte": "sha512-hVa/Haxs48bx5eFbCK+Y3vQHCuqwe1/AVhc7XwtKMCq3W7xl+hEOTuwd6MwHPBVAvRpeNaL27OSmMP3gQjyZWQ==",
+    "changed_rejected": true,
+    "swapped_rejected": true
+  }
+]
