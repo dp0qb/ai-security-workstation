@@ -122,3 +122,9 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 
 - 现有 Dot、Work、Codex Cloud 额度允许正常使用，不要求预查实时余额，也不常规汇报额度。平台实际提示耗尽、购买、充值或升级时才发资源通知；不新增付费承诺。
 - [Python 锁文件依赖验收](https://chatgpt.com/c/6b0e74b3-8030-83ec-981b-e7edf67ea0a6) 已通过 Codex Cloud 保存环境实际启动并读到 inProgress。执行 ID `01a23077-f515-764a-b6f0-e200ba8792ab`，固定仓库输入 `10f4466b7797ce7952035c51424d30e3418384ff`。依赖标记、目标平台和具体 wheel 的准入结果仍待任务回传与验收。
+
+
+### 2026-12-01：独立依赖研究完成 / PR #8 实验待启动
+
+- [Python 锁文件研究](https://github.com/dp0qb/ai-security-workstation/blob/e5a4fa33d70570d253be70a7597d6596f0679044/tracks/hackerone/pylock-artifact-admission/REPORT.md) 的原始 Codex turn 回传 completed（365.888 秒）。远端研究分支和 13 个原件大小均回读，父侧独立核对清单和测试输出 SHA-256；二进制原件的内容哈希由产出任务核验。两个 CPython 3.12 目标选出同版本不同 wheel，Windows 额外一项条件依赖，实际 4 个原件字节与上游摘要一致。只针对锁子集，没有安装或执行 wheel。
+- [PR #8 双 runner 工作流草稿](https://github.com/dp0qb/ai-security-workstation/blob/9a99f4b3e4404883fdcd74b21dbd4e2c75b8a8d8/docs/stability/pr8-native-ref-lab/README.zh-CN.md) 已在私有测试分支以惰性 `.example` 保存，实际 workflow runs = 0。一次实验已批准，等待 GitHub 防超额扣费确认；继续保持正式不变。

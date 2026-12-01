@@ -1038,7 +1038,8 @@
       "checkpoint": {
         "pr": 8,
         "sha": "1daef8fe1089a043eecc54a57aa8becf0082e59e",
-        "report": "docs/stability/formal-admission/README.zh-CN.md"
+        "report": "docs/stability/formal-admission/README.zh-CN.md",
+        "lab_staged_sha": "9a99f4b3e4404883fdcd74b21dbd4e2c75b8a8d8"
       },
       "result": {
         "full_offline_tests_passed": 39,
@@ -1049,14 +1050,14 @@
         "rulesets_http": 403,
         "production_touched": false
       },
-      "next": "Native authentication, two-runtime create-only, and publisher gates remain. New owner resource authorization supersedes the old balance preflight; supply-chain work has started separately.",
+      "next": "Owner approved one isolated GitHub Actions dual-runner lab. Inert fixture archived; waiting for GitHub overage stop confirmation, not a renewed approval. No run to date; no change to formal runtime.",
       "retry_policy": "no CISA repeat or reviewed-block retry",
       "notice_required": false
     },
     {
       "task_id": "pylock-artifact-admission-20261201",
       "kind": "defensive_supply_chain_research",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "trigger": "owner request Sentinel_10ddf31fdeac819193e018c9d660bfa0",
         "thread_id": "6b0e74b3-8030-83ec-981b-e7edf67ea0a6",
@@ -1064,18 +1065,29 @@
       },
       "execution_id": "01a23077-f515-764a-b6f0-e200ba8792ab",
       "started_at": "2026-12-01T07:18:22.000Z",
-      "last_progress_at": "2026-12-01T07:19:32.259Z",
+      "last_progress_at": "2026-12-01T07:24:28.000Z",
       "deadline_at": "2026-12-01T08:34:32.259Z",
-      "stage": "Admitted in native saved-config Codex Cloud; original task read returned actual inProgress",
+      "stage": "Real native completion callback; private branch, manifest and output read back; manifest and result SHA-256 matched",
       "checkpoint": {
         "source_sha": "10f4466b7797ce7952035c51424d30e3418384ff",
         "source_branch": "defensive-benchmark-python",
-        "planned_output_branch": "research/pylock-artifact-admission-20261201"
+        "planned_output_branch": "research/pylock-artifact-admission-20261201",
+        "output_sha": "e5a4fa33d70570d253be70a7597d6596f0679044",
+        "manifest": "tracks/hackerone/pylock-artifact-admission/manifest.json",
+        "manifest_sha256": "607a06bd4f4e6b95d640f599c0e085a8b63253f0a14206e4f7716f85d23e8f65"
       },
       "finish_condition": "Actual independent offline cross-platform comparison and evidence byte manifest with verified archive",
-      "next": "Read completion callback/original thread before attempting any recovery; no duplicate.",
+      "next": "Completed; no replay. Consider artifact-first admission check for future defensive research.",
       "retry_policy": "No retry on platform denial; follow original task and accepted checkpoints.",
-      "notice_required": false
+      "notice_required": false,
+      "result": {
+        "duration_ms": 365888,
+        "locked_wheels_verified_by_producer": 4,
+        "target_models": 2,
+        "parent_verified_tree_sizes": 13,
+        "parent_verified_text_hashes": 2,
+        "production_touched": false
+      }
     }
   ]
 }
