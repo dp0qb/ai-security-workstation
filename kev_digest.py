@@ -2,14 +2,18 @@
 import argparse
 from contextlib import closing, contextmanager
 import datetime as dt
+import errno
 import hashlib
-from http.client import HTTPException
+from http.client import HTTPConnection, HTTPException, IncompleteRead, RemoteDisconnected
 import json
 import os
 from pathlib import Path
 import re
+import socket
 import sqlite3
+import ssl
 import stat
+import sys
 import tempfile
 import time
 import unicodedata
@@ -31,6 +35,9 @@ PINNED_RELEASES = {
 }
 SOURCES = {*URLS.values(), "offline"}
 LIMIT = 8 * 1024 * 1024
+DOWNLOAD_BUDGET_SECONDS = 30
+DOWNLOAD_SOCKET_TIMEOUT_SECONDS = 5
+PROXY_RETRY_COOLOFF_SECONDS = 0.1
 MAX_ROWS = 10000
 MAX_ATTEMPTS = 3
 CVE = re.compile(r"CVE-[0-9]{4}-[0-9]{4,19}")
@@ -107,20 +114,97 @@ def offline(path):
     return data
 
 
-def download(url):
+def download_error(started, stage, category, code=None):
+    """Allowlisted labels and numeric signals only; never serialize exceptions."""
+    result = {"stage": stage, "category": category,
+              "elapsed_ms": round((time.monotonic() - started) * 1000, 3)}
+    if type(code) is int:
+        result["code"] = code
+    return result
+
+
+def in_proxy_connect(exc):
+    """Recognize a stdlib CONNECT phase without logging any traceback data."""
+    if not isinstance(exc, BaseException):
+        return False
+    trace = exc.__traceback__
+    tunnel = getattr(HTTPConnection._tunnel, "__code__", None)
+    while tunnel is not None and trace:
+        if trace.tb_frame.f_code is tunnel:
+            return True
+        trace = trace.tb_next
+    return False
+
+
+def transport_error(started, stage, exc):
+    reason = exc.reason if isinstance(exc, URLError) else exc
+    code = getattr(reason, "errno", None)
+    if stage == "request_open" and (in_proxy_connect(reason) or in_proxy_connect(exc)):
+        stage = "proxy_connect"
+    if isinstance(reason, socket.gaierror):
+        return download_error(started, "dns", "resolution", code)
+    if isinstance(reason, ssl.SSLCertVerificationError):
+        return download_error(started, "tls", "certificate", getattr(reason, "verify_code", None))
+    if isinstance(reason, ssl.SSLError):
+        return download_error(started, "tls", "ssl", code)
+    if isinstance(reason, IncompleteRead):
+        return download_error(started, stage, "incomplete")
+    if isinstance(reason, RemoteDisconnected):
+        return download_error(started, stage, "peer_disconnected")
+    if isinstance(reason, TimeoutError) or code == errno.ETIMEDOUT:
+        return download_error(started, stage, "timeout", code)
+    if isinstance(reason, ConnectionResetError) or code == errno.ECONNRESET:
+        return download_error(started, stage, "connection_reset", code)
+    if code in (errno.ECONNREFUSED, errno.ENETUNREACH, errno.EHOSTUNREACH):
+        return download_error(started, stage, "connectivity", code)
+    category = ("http_protocol" if isinstance(reason, HTTPException)
+                else "io" if isinstance(reason, OSError) else "url_transport")
+    return download_error(started, stage, category, code)
+
+
+def download(url, *, proxy_connect_retry=False, retry_observer=None):
     if url not in URLS.values():
         raise Invalid("source_denied")
-    deadline = time.monotonic() + 30
-    data = bytearray()
+    started = time.monotonic()
+    deadline = started + DOWNLOAD_BUDGET_SECONDS
     try:
-        with build_opener(NoRedirect()).open(url, timeout=5) as response:
+        return _download_once(url, started, deadline)
+    except Invalid as failure:
+        diagnostic = getattr(failure, "download_diagnostic", {})
+        if not (proxy_connect_retry and str(failure) == "download_failed"
+                and diagnostic.get("stage") == "proxy_connect"
+                and diagnostic.get("category") == "timeout"):
+            raise
+        # During CONNECT there is no origin TLS session or response body to reuse.
+        # Admit a fresh attempt only if the original deadline can still cover it.
+        if deadline - time.monotonic() < PROXY_RETRY_COOLOFF_SECONDS + DOWNLOAD_SOCKET_TIMEOUT_SECONDS:
+            raise
+        time.sleep(PROXY_RETRY_COOLOFF_SECONDS)
+        if deadline - time.monotonic() < DOWNLOAD_SOCKET_TIMEOUT_SECONDS:
+            raise
+    try:
+        return _download_once(url, started, deadline)
+    finally:
+        if retry_observer is not None:
+            retry_observer(diagnostic)
+
+
+def _download_once(url, started, deadline):
+    data = bytearray()
+    stage = "request_open"
+    try:
+        with build_opener(NoRedirect()).open(url, timeout=DOWNLOAD_SOCKET_TIMEOUT_SECONDS) as response:
+            stage = "response_headers"
             if response.status != 200:
-                raise Invalid(f"http_{response.status}")
+                exc = Invalid(f"http_{response.status}")
+                exc.download_diagnostic = download_error(started, stage, "http_status", response.status)
+                raise exc
             length = response.length
             if length is not None and length > LIMIT:
                 raise Invalid("input_too_large")
             if length is not None and length < 0:
                 raise Invalid("incomplete_download")
+            stage = "response_body"
             while True:
                 if time.monotonic() >= deadline:
                     raise Invalid("download_timeout")
@@ -132,13 +216,25 @@ def download(url):
                 data.extend(chunk)
                 if len(data) > LIMIT:
                     raise Invalid("input_too_large")
-            if length is not None and len(data) != length:
+            if length is not None and length != len(data):
                 raise Invalid("incomplete_download")
     except HTTPError as exc:
         exc.close()
-        raise Invalid(f"http_{exc.code}") from None
-    except (URLError, OSError, HTTPException):
-        raise Invalid("download_failed") from None
+        failure = Invalid(f"http_{exc.code}")
+        failure.download_diagnostic = download_error(started, "response_headers", "http_status", exc.code)
+        raise failure from None
+    except (URLError, OSError, HTTPException) as exc:
+        failure = Invalid("download_failed")
+        failure.download_diagnostic = transport_error(started, stage, exc)
+        raise failure from None
+    except Invalid as exc:
+        if not hasattr(exc, "download_diagnostic"):
+            category = {"redirect_denied": "redirect", "input_too_large": "size_limit",
+                        "incomplete_download": "incomplete", "download_timeout": "timeout"}.get(str(exc))
+            if category is not None:
+                exc.download_diagnostic = download_error(
+                    started, "response_headers" if category == "redirect" else stage, category)
+        raise
     return bytes(data)
 
 
@@ -308,7 +404,7 @@ def snapshot(db, key):
     return json.loads(db.execute("SELECT entries FROM snapshots WHERE id = ?", (key,)).fetchone()[0])
 
 
-def process(db):
+def process(db, *, download_diagnostics=False, proxy_connect_retry=False):
     with transaction(db):
         job = db.execute(
             "SELECT id, source, path, attempts FROM queue WHERE status = 'pending' ORDER BY id LIMIT 1"
@@ -320,13 +416,24 @@ def process(db):
         row = db.execute("SELECT snapshot FROM current WHERE singleton = 1").fetchone()
         previous = row[0] if row else None
         try:
-            raw = offline(path) if source == "offline" else download(source)
+            if source == "offline":
+                raw = offline(path)
+            elif proxy_connect_retry and attempt == 1:
+                def observe_retry(diagnostic):
+                    if download_diagnostics:
+                        print(canonical({"event": "proxy_connect_retry", **diagnostic}), file=sys.stderr)
+                raw = download(source, proxy_connect_retry=True, retry_observer=observe_retry)
+            else:
+                raw = download(source)
             document = decode(raw)
             entries = normalize(document)
             key = digest(entries)
             incoming = evidence(document, raw, key) if source == CURRENT else None
             check_progress(source, previous, key, live_evidence(db), incoming)
         except Invalid as exc:
+            diagnostic = getattr(exc, "download_diagnostic", None)
+            if download_diagnostics and diagnostic is not None:
+                print(canonical(diagnostic), file=sys.stderr)
             db.execute("INSERT INTO runs VALUES (?, ?, ?, 'failed', ?, NULL, NULL, NULL)",
                        (job_id, attempt, source, str(exc)))
             db.execute("UPDATE queue SET status = 'failed', attempts = ? WHERE id = ?", (attempt, job_id))
@@ -590,8 +697,14 @@ def parser():
     source = add.add_mutually_exclusive_group(required=True)
     source.add_argument("--public", choices=sorted(URLS))
     source.add_argument("--file")
-    for name in ("run", "status"):
-        commands.add_parser(name)
+    run = commands.add_parser("run")
+    run.add_argument(
+        "--download-diagnostics", action="store_true",
+        help="emit sanitized download failure fields to stderr; keep logs private")
+    run.add_argument(
+        "--proxy-connect-retry", action="store_true",
+        help="candidate: retry a proxy CONNECT timeout once; do not stack with a queue retry")
+    commands.add_parser("status")
     for name in ("retry", "report"):
         cmd = commands.add_parser(name)
         cmd.add_argument("job", type=int)
@@ -614,7 +727,8 @@ def main():
                 job_id = db.execute("INSERT INTO queue(source, path) VALUES (?, ?)", (source, path)).lastrowid
                 result = {"queue_id": job_id, "outcome": "pending"}
             elif args.command == "run":
-                result = process(db) or {"outcome": "idle"}
+                result = process(db, download_diagnostics=args.download_diagnostics,
+                                 proxy_connect_retry=args.proxy_connect_retry) or {"outcome": "idle"}
             elif args.command == "retry":
                 updated = db.execute(
                     "UPDATE queue SET status = 'pending' WHERE id = ? AND status = 'failed' AND attempts < ?",

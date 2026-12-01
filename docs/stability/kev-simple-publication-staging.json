@@ -1,0 +1,137 @@
+{
+  "initial": {
+    "fixture": true,
+    "staging_branch": "staging/kev-simple-publication-20261201",
+    "baseline": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+    "prior_named_hashes_verified": true,
+    "act": [
+      [
+        "failed_receipt",
+        {
+          "status": "invalid_bundle"
+        }
+      ],
+      [
+        "same_previous_tip_contenders",
+        [
+          {
+            "status": "state_changed",
+            "candidate": "ec61ad2866739873097b7a6704d8d5ff13b3a1cc",
+            "start": "2026-12-01T07:40:17.065Z",
+            "end": "2026-12-01T07:41:19.194Z"
+          },
+          {
+            "status": "published",
+            "candidate": "fab301739aaa3502afafad8fdce60fae9eb5dcc3",
+            "acknowledged": true,
+            "start": "2026-12-01T07:40:17.488Z",
+            "end": "2026-12-01T07:41:18.172Z"
+          }
+        ]
+      ],
+      [
+        "exact_replay",
+        {
+          "status": "already_published",
+          "commit": "fab301739aaa3502afafad8fdce60fae9eb5dcc3"
+        }
+      ],
+      [
+        "same_day_different_artifacts",
+        {
+          "status": "same_day_conflict"
+        }
+      ],
+      [
+        "newer_payload_stale_expected_tip",
+        {
+          "status": "state_changed"
+        }
+      ],
+      [
+        "older_day_at_current_tip",
+        {
+          "status": "older_than_published"
+        }
+      ],
+      [
+        "corrupt_bytes",
+        {
+          "status": "invalid_bundle"
+        }
+      ],
+      [
+        "lost_ack_replay",
+        {
+          "lost": {
+            "status": "publish_unconfirmed",
+            "candidate": "3a832965e1d2882a06fccd871b8bf3645c7aab02"
+          },
+          "replay": {
+            "status": "already_published",
+            "commit": "3a832965e1d2882a06fccd871b8bf3645c7aab02"
+          },
+          "write_calls": 1,
+          "actual_first_ack": true
+        }
+      ]
+    ],
+    "actual_ops_state": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+    "actual_staging_tip": "3a832965e1d2882a06fccd871b8bf3645c7aab02",
+    "recorded_utc": "2026-12-01T07:42:36.912Z"
+  },
+  "final": {
+    "baseline": "3a832965e1d2882a06fccd871b8bf3645c7aab02",
+    "branch": "staging/kev-simple-publication-20261201",
+    "missing_audit_hash": {
+      "status": "invalid_bundle"
+    },
+    "actual_contenders": [
+      {
+        "status": "published",
+        "candidate": "526f47696f0f214f161ef8827b40d11d75b9faae",
+        "acknowledged": false,
+        "start": "2026-12-01T07:43:43.789Z",
+        "end": "2026-12-01T07:44:31.528Z"
+      },
+      {
+        "status": "state_changed",
+        "candidate": "770ad3d678a5aed6fd7ef08831e63869fde40a63",
+        "start": "2026-12-01T07:43:44.237Z",
+        "end": "2026-12-01T07:45:12.065Z"
+      }
+    ],
+    "replayed": {
+      "status": "already_published",
+      "commit": "526f47696f0f214f161ef8827b40d11d75b9faae"
+    },
+    "mismatched_manifest": {
+      "status": "same_day_conflict"
+    },
+    "stale_newer": {
+      "status": "state_changed"
+    },
+    "older": {
+      "status": "older_than_published"
+    },
+    "updates": [
+      {
+        "sha": "526f47696f0f214f161ef8827b40d11d75b9faae",
+        "expected": "3a832965e1d2882a06fccd871b8bf3645c7aab02",
+        "force": false,
+        "accepted": true,
+        "error": false
+      },
+      {
+        "sha": "770ad3d678a5aed6fd7ef08831e63869fde40a63",
+        "expected": "3a832965e1d2882a06fccd871b8bf3645c7aab02",
+        "force": false,
+        "accepted": false,
+        "error": true
+      }
+    ],
+    "staging_tip": "526f47696f0f214f161ef8827b40d11d75b9faae",
+    "unchanged_ops_state": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+    "recorded_utc": "2026-12-01T07:45:43.850Z"
+  }
+}
