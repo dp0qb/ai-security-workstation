@@ -1,6 +1,6 @@
 {
   "id": "supervisor-file-handoff-20261201-v3",
-  "status": "START",
+  "status": "FAILURE_OBSERVED",
   "scheduled_for": "2026-12-01T05:40:25+00:00",
   "actual_trigger": "scheduled supervisor notification",
   "context_version": "990d542bc580ccdd5168b4e72d2e43856b1c0775e8596a289783872a047d95ea",
@@ -13,5 +13,18 @@
   "notification": {
     "incident_id": "supervisor-file-handoff-20261201-v3",
     "state": "not_sent"
+  },
+  "start_commit": "5ff262b0d2aa7590df19adb33cf37cba99dddda6",
+  "phase_a": {
+    "stage": "failure_observed",
+    "started_utc": "2026-12-01T05:42:01.087811+00:00",
+    "ended_utc": "2026-12-01T05:42:01.118416+00:00",
+    "elapsed_s": 0.030622,
+    "exit": 17,
+    "stdout": "",
+    "stderr": "",
+    "observed_ended": true,
+    "checkpoint_sha256": "dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7",
+    "checkpoint_bytes": 28
   }
 }
