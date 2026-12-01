@@ -1,0 +1,18 @@
+{
+  "validate.py": {
+    "bytes": 3412,
+    "sha256": "b2af1665784cf864177f8641639d9637fceb974099b57126abed223119e33eef"
+  },
+  "experiment.stdout": {
+    "bytes": 880,
+    "sha256": "a01a3672680bba2baa434134597b599514d425939f681c3a4935ad9a850fa85f"
+  },
+  "experiment.stderr": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "experiment.exit": {
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+}

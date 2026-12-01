@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "admitted": true,
+      "date": "2026-12-01",
+      "failed": "download_failed",
+      "job": 8,
+      "last_good_equal": true,
+      "opens": 2,
+      "process_exit": 17
+    },
+    {
+      "admitted": false,
+      "date": "2026-12-01",
+      "job": 8,
+      "last_good_equal": true,
+      "opens": 0,
+      "process_exit": 0
+    },
+    {
+      "admitted": true,
+      "date": "2026-12-02",
+      "failed": "download_failed",
+      "job": 8,
+      "last_good_equal": true,
+      "opens": 2,
+      "process_exit": 0
+    }
+  ],
+  "admissions": [
+    [
+      "2026-12-01",
+      "reserved"
+    ],
+    [
+      "2026-12-02",
+      "terminal"
+    ]
+  ],
+  "last_good_source_sha256": "2bfa419dce456dcae5308951258935b2eb727747b90fd512f2c79b64c081a4cd",
+  "real_network_calls": 0,
+  "mode": "offline local boundary control, not production two-worker evidence"
+}
