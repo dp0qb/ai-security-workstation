@@ -1049,8 +1049,32 @@
         "rulesets_http": 403,
         "production_touched": false
       },
-      "next": "Read-only review allowed. Do not deploy until existing approved native credential path and two-runtime create-only plus state publisher acceptance. Independent substantive Work waiting for fresh included balance.",
+      "next": "Native authentication, two-runtime create-only, and publisher gates remain. New owner resource authorization supersedes the old balance preflight; supply-chain work has started separately.",
       "retry_policy": "no CISA repeat or reviewed-block retry",
+      "notice_required": false
+    },
+    {
+      "task_id": "pylock-artifact-admission-20261201",
+      "kind": "defensive_supply_chain_research",
+      "state": "running",
+      "origin": {
+        "trigger": "owner request Sentinel_10ddf31fdeac819193e018c9d660bfa0",
+        "thread_id": "6b0e74b3-8030-83ec-981b-e7edf67ea0a6",
+        "platform_turn_id": "01a23077-f515-764a-b6f0-e200ba8792ab"
+      },
+      "execution_id": "01a23077-f515-764a-b6f0-e200ba8792ab",
+      "started_at": "2026-12-01T07:18:22.000Z",
+      "last_progress_at": "2026-12-01T07:19:32.259Z",
+      "deadline_at": "2026-12-01T08:34:32.259Z",
+      "stage": "Admitted in native saved-config Codex Cloud; original task read returned actual inProgress",
+      "checkpoint": {
+        "source_sha": "10f4466b7797ce7952035c51424d30e3418384ff",
+        "source_branch": "defensive-benchmark-python",
+        "planned_output_branch": "research/pylock-artifact-admission-20261201"
+      },
+      "finish_condition": "Actual independent offline cross-platform comparison and evidence byte manifest with verified archive",
+      "next": "Read completion callback/original thread before attempting any recovery; no duplicate.",
+      "retry_policy": "No retry on platform denial; follow original task and accepted checkpoints.",
       "notice_required": false
     }
   ]

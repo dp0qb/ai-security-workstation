@@ -115,4 +115,10 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 ### 2026-12-01：CISA 正式接入门控
 
 - [草稿 PR #8](https://github.com/dp0qb/ai-security-workstation/pull/8)，固定候选 [1daef8fe](https://github.com/dp0qb/ai-security-workstation/commit/1daef8fe1089a043eecc54a57aa8becf0082e59e)；正式版本不变。真实私有 GitHub 同日重叠创建 1 成功、1 GitHub 422；不是双云证明。新增入口及全量离线 39/39；独立 Agent 审查已归档。
-- CISA 正式接入：等待受支持的认证、真正双云争抢及现行发布器验收，不重复已有 HTTPS 和监督演练。下一项供应链研究的独立 Work 待可核验包含额度；没有排队或启动虚报。
+- CISA 正式接入：等待受支持的认证、真正双云争抢及现行发布器验收，不重复已有 HTTPS 和监督演练。后续资源授权与任务启动见下方增量。
+
+
+### 2026-12-01：资源授权与独立供应链研究
+
+- 现有 Dot、Work、Codex Cloud 额度允许正常使用，不要求预查实时余额，也不常规汇报额度。平台实际提示耗尽、购买、充值或升级时才发资源通知；不新增付费承诺。
+- [Python 锁文件依赖验收](https://chatgpt.com/c/6b0e74b3-8030-83ec-981b-e7edf67ea0a6) 已通过 Codex Cloud 保存环境实际启动并读到 inProgress。执行 ID `01a23077-f515-764a-b6f0-e200ba8792ab`，固定仓库输入 `10f4466b7797ce7952035c51424d30e3418384ff`。依赖标记、目标平台和具体 wheel 的准入结果仍待任务回传与验收。

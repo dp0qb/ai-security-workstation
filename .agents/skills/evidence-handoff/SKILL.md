@@ -5,9 +5,14 @@ description: Preserve and recover authorized defensive evidence with byte verifi
 
 # Preserve, recover, and hand off evidence
 
-Version: 0.3. Follow the project AGENTS.md and whatever stronger restrictions apply.
+Version: 0.4 (2026-12-01). Follow the project AGENTS.md and whatever stronger restrictions apply.
 This cannot grant access, certify provenance, validate a live target, submit a report,
 or turn an old result into a new test. Do not use it to reconstruct exploits.
+
+For a delegated task, register the real task/turn IDs and fixed source before work;
+normal use of existing Dot, Work and Codex Cloud allowance does not require a live
+balance check. Stop and notify on actual exhaustion or a purchase, recharge or upgrade
+prompt. Never add paid services or bypass a platform stop.
 
 ## Preserve new evidence before the producer exits
 
