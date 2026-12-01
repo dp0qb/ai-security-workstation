@@ -12,7 +12,11 @@
   "checkpoint_text": "workstation-file-handoff-v3\n",
   "notification": {
     "incident_id": "supervisor-file-handoff-20261201-v3",
-    "state": "reserved"
+    "state": "accepted",
+    "channel": "chatgpt",
+    "message_id": "Sentinel_8956884777a481919dc4c21623e8a721",
+    "accepted_utc": "2026-12-01T05:43:47.922817+00:00",
+    "user_read_not_observed": true
   },
   "start_commit": "5ff262b0d2aa7590df19adb33cf37cba99dddda6",
   "phase_a": {
@@ -40,7 +44,7 @@
     "restored_sha256": "dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7",
     "restored_bytes": 28
   },
-  "outcome": "real_canary_passed_notification_pending",
+  "outcome": "real_canary_passed_notification_accepted",
   "terminal_utc": "2026-12-01T05:43:18.737Z",
   "recovery_commit": "998334c46677c6b50621ca64f7cc9f7be5c7e1df",
   "phase_b": {
@@ -63,5 +67,6 @@
     "deliberate benign missing file",
     "both subprocesses in same managed cloud host",
     "does not cover unreceived wake, platform stop or independent Work process loss"
-  ]
+  ],
+  "terminal_evidence_commit": "017bb5e52629fecb801603acda35bec17f2f9661"
 }
