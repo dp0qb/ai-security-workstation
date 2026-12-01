@@ -833,7 +833,7 @@
       "notice_required": true,
       "resume_trigger": "2026-11-30T09:40:25+00:00",
       "incident_id": "wagtail-editorial-workflow-20261130-platform-stop",
-      "notification_state": "sent_receipt_id_not_observed",
+      "notification_state": "accepted",
       "observation": {
         "original_run_stopped_at_utc": "2026-11-30T09:42:37Z",
         "tool_last_confirmed": "Official PyPI dry-run resolver exited 0; wheel download/verification command started; last contemporaneous local snapshot found 16 wheel files, not verified complete",
@@ -841,6 +841,10 @@
         "local_checkpoint_recoverable": false,
         "verified_runtime_output": false,
         "independent_review_possible": false
+      },
+      "notification": {
+        "message_id": "Sentinel_1edea79fedc08191b9ae7b93aa704ee8",
+        "created_at": "2026-11-30T16:22:52+00:00"
       }
     },
     {
@@ -883,6 +887,29 @@
       "recovery_attempts": 1,
       "notice_required": false,
       "next": "independent native provenance consumer verification; separate builder trust and source/build parameter policy from authentication"
+    },
+    {
+      "task_id": "slsa-verifier-release-proof-20261201",
+      "execution_id": "dot:slsa-verifier-release-proof-20261201",
+      "origin": {
+        "thread_id": "6b0aaac4-f960-83ea-99eb-c941684010c3",
+        "platform_turn_id": "01a22f61-72aa-744a-adaf-e4846cbc8488",
+        "scheduled_for": null,
+        "trigger": "direct user resume after 00:40 preparation with no verified worker"
+      },
+      "kind": "public_defensive_verification",
+      "state": "running",
+      "started_at": "2026-12-01T02:14:39.517Z",
+      "last_progress_at": "2026-12-01T02:14:39.517Z",
+      "deadline_at": "2026-12-01T02:34:39.517Z",
+      "stage": "pinned native release and independently maintained GCB example, awaiting verifier availability",
+      "checkpoint": {
+        "upstream": "ea584f4502babc6f60d9bc799dbbb13c1caa9ee6",
+        "tag": "v2.7.1"
+      },
+      "finish_condition": "native signed build proof verification, or archive exact blockage with distinct verified evidence and no claims of success",
+      "recovery_attempts": 0,
+      "notice_required": false
     }
   ]
 }
