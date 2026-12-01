@@ -1,0 +1,67 @@
+[
+  {
+    "path": "REPORT.md",
+    "size": 3640,
+    "sha256": "59cfbbb234178eb86e318d5fb124412a82a18481e592bc0e5f351840ad592996"
+  },
+  {
+    "path": "inputs/LICENSE-pydantic",
+    "size": 1129,
+    "sha256": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+  },
+  {
+    "path": "inputs/charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "size": 145268,
+    "sha256": "bc2722592d8998c870fa4e290c2eec2c1569b87fe58618e67d38b4665dfa680d"
+  },
+  {
+    "path": "inputs/charset_normalizer-3.4.1-cp312-cp312-win_amd64.whl",
+    "size": 102785,
+    "sha256": "6ff8a4a60c227ad87030d76e99cd1698345d4491638dfa6673027c48b3cd395f"
+  },
+  {
+    "path": "inputs/click-8.1.8-py3-none-any.whl",
+    "size": 98188,
+    "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2"
+  },
+  {
+    "path": "inputs/colorama-0.4.6-py2.py3-none-any.whl",
+    "size": 25335,
+    "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+  },
+  {
+    "path": "inputs/pep-0751.rst",
+    "size": 62581,
+    "sha256": "f72e50b7c1d1148742ae5a3c938c42eb89d8d8ab0285fe72365917f4c7c57f96"
+  },
+  {
+    "path": "inputs/uv.lock",
+    "size": 448356,
+    "sha256": "e2ab3ba625b301039f22f2c5fa85e9c870102d00bfa39ac84f9bb0f518a70498"
+  },
+  {
+    "path": "inputs.sha256",
+    "size": 749,
+    "sha256": "a1e9f4e266694574092192c90319eb71da808ca5e8fc4d8868bf422669b16ebf"
+  },
+  {
+    "path": "prepare.py",
+    "size": 1604,
+    "sha256": "c69eda9fb82bc0e88814f3f7a8d57c2366b511068211255c1852ba3b2ccd1342"
+  },
+  {
+    "path": "pylock.study.toml",
+    "size": 1234,
+    "sha256": "4c2164b4d0c4650636f063011bd61e8c88a40aeead3043b88098315700b421b2"
+  },
+  {
+    "path": "results.txt",
+    "size": 1596,
+    "sha256": "a18d46722bb565351d8312cd7d60417025498c119192df0e936046aae9cacec7"
+  },
+  {
+    "path": "verify.py",
+    "size": 3492,
+    "sha256": "190e1af762349bfe0d555f110245a8bc4af42fce1123662ff9c2f55af4afae15"
+  }
+]

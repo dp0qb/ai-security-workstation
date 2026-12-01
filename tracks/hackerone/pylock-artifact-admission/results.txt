@@ -1,0 +1,15 @@
+Python 3.12.14 packaging 26.3
+Click wheel METADATA: colorama; platform_system == "Windows"
+linux ['charset-normalizer', 'click']
+ PASS charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 145268 bc2722592d8998c870fa4e290c2eec2c1569b87fe58618e67d38b4665dfa680d
+ REJECT other platform despite matching name and version: charset_normalizer-3.4.1-cp312-cp312-win_amd64.whl
+ REJECT same filename and size, byte 0 XOR 1: 892a56c5c54786909a4b1d214620defdc7a2044e66ecd401b6d28cbc2d805158
+ PASS click-8.1.8-py3-none-any.whl 98188 63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2
+ REJECT no compatible locked wheel: No wheel found matching the provided tags for package 'charset-normalizer' at packages[0], and no sdist available as a fallback
+win32 ['charset-normalizer', 'click', 'colorama']
+ PASS charset_normalizer-3.4.1-cp312-cp312-win_amd64.whl 102785 6ff8a4a60c227ad87030d76e99cd1698345d4491638dfa6673027c48b3cd395f
+ REJECT other platform despite matching name and version: charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+ REJECT same filename and size, byte 0 XOR 1: 62dbf600fbb68e3625b4b776ea55217285db076f0e9d72a898ccd96d7746b0f8
+ PASS click-8.1.8-py3-none-any.whl 98188 63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2
+ PASS colorama-0.4.6-py2.py3-none-any.whl 25335 4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
+ REJECT no compatible locked wheel: No wheel found matching the provided tags for package 'charset-normalizer' at packages[0], and no sdist available as a fallback
