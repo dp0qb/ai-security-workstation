@@ -1027,7 +1027,7 @@
     {
       "task_id": "cisa-formal-admission-pr8-20261201",
       "kind": "formal_cisa_cutover_preparation",
-      "state": "blocked",
+      "state": "superseded",
       "stage": "Draft PR and offline tests completed; native authenticated dual-runtime and publisher acceptance not verified",
       "origin": {
         "trigger": "owner request Sentinel_093b2c7f5b0881919fe59eeadc013745",
@@ -1039,7 +1039,8 @@
         "pr": 8,
         "sha": "1daef8fe1089a043eecc54a57aa8becf0082e59e",
         "report": "docs/stability/formal-admission/README.zh-CN.md",
-        "lab_staged_sha": "9a99f4b3e4404883fdcd74b21dbd4e2c75b8a8d8"
+        "lab_staged_sha": "9a99f4b3e4404883fdcd74b21dbd4e2c75b8a8d8",
+        "cancelled_actions_sha": "514627a806df243cbbdedff74784323fe3bcf891"
       },
       "result": {
         "full_offline_tests_passed": 39,
@@ -1050,7 +1051,7 @@
         "rulesets_http": 403,
         "production_touched": false
       },
-      "next": "Owner approved one isolated GitHub Actions dual-runner lab. Inert fixture archived; waiting for GitHub overage stop confirmation, not a renewed approval. No run to date; no change to formal runtime.",
+      "next": "Superseded by owner. No native-lock, auth or ruleset gate; no Actions. Exact prior code and fixture remain archived.",
       "retry_policy": "no CISA repeat or reviewed-block retry",
       "notice_required": false
     },
@@ -1087,6 +1088,55 @@
         "parent_verified_tree_sizes": 13,
         "parent_verified_text_hashes": 2,
         "production_touched": false
+      }
+    },
+    {
+      "task_id": "kev-simplified-shadow-20261201",
+      "state": "awaiting_evidence",
+      "origin": {
+        "thread_id": "6b0e791b-dd60-83ec-9f70-3911dd7ab0ab",
+        "platform_turn_id": "01a23089-2636-775d-9999-72e7e9a7bcb3",
+        "trigger": "owner simplification instruction; 07:40Z oversight reconciled actual terminal events"
+      },
+      "started_at": "2026-12-01T07:37:09.000Z",
+      "last_progress_at": "2026-12-01T07:39:56.000Z",
+      "stage": "Platform completed; producer locally verified artifacts. Exact remote handoff requested; not yet archived by parent.",
+      "checkpoint": {
+        "producer_local_commit": "e1d145e011860e0ff5b7e02dc20a67c038dd9c63"
+      },
+      "next": "Read original thread artifact handoff; no re-execution.",
+      "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
+      "result": {
+        "https_shadow_success": true,
+        "steps_zero": 9,
+        "total_cves": 1810,
+        "new": 2,
+        "code": "1daef8fe1089a043eecc54a57aa8becf0082e59e",
+        "no_formal_write": true
+      }
+    },
+    {
+      "task_id": "npm-lock-source-admission-20261201",
+      "state": "awaiting_evidence",
+      "origin": {
+        "thread_id": "6b0e7908-c8f0-83ec-8255-4a17fa27d0ac",
+        "platform_turn_id": "01a23088-dd21-71e7-a3d5-82da8b8c6a22",
+        "trigger": "owner simplification instruction; 07:40Z oversight reconciled actual terminal events"
+      },
+      "started_at": "2026-12-01T07:36:50.000Z",
+      "last_progress_at": "2026-12-01T07:40:01.000Z",
+      "stage": "Platform completed; producer locally verified artifacts. Exact remote handoff requested; not yet archived by parent.",
+      "checkpoint": {
+        "producer_local_commit": "69e999acb3dca65efe92091b88158318a3d7ca35"
+      },
+      "next": "Read original thread artifact handoff; no re-execution.",
+      "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
+      "result": {
+        "lock_records": 1202,
+        "registry_records": 394,
+        "tarballs_verified": 2,
+        "workspace_links_reviewed": 16,
+        "no_packages_run": true
       }
     }
   ]

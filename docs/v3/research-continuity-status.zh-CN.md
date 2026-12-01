@@ -128,3 +128,10 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 
 - [Python 锁文件研究](https://github.com/dp0qb/ai-security-workstation/blob/e5a4fa33d70570d253be70a7597d6596f0679044/tracks/hackerone/pylock-artifact-admission/REPORT.md) 的原始 Codex turn 回传 completed（365.888 秒）。远端研究分支和 13 个原件大小均回读，父侧独立核对清单和测试输出 SHA-256；二进制原件的内容哈希由产出任务核验。两个 CPython 3.12 目标选出同版本不同 wheel，Windows 额外一项条件依赖，实际 4 个原件字节与上游摘要一致。只针对锁子集，没有安装或执行 wheel。
 - [PR #8 双 runner 工作流草稿](https://github.com/dp0qb/ai-security-workstation/blob/9a99f4b3e4404883fdcd74b21dbd4e2c75b8a8d8/docs/stability/pr8-native-ref-lab/README.zh-CN.md) 已在私有测试分支以惰性 `.example` 保存，实际 workflow runs = 0。一次实验已批准，等待 GitHub 防超额扣费确认；继续保持正式不变。
+
+
+### 2026-12-01：简化 CISA 恢复接续
+
+- 已取消从未启动的 Actions 实验，运行数 0；[停用记录](https://github.com/dp0qb/ai-security-workstation/commit/514627a806df243cbbdedff74784323fe3bcf891)。不再以原生认证、日期锁或 Rulesets 为门槛。以前的代码和证据留在固定归档。
+- [CISA 隔离采集](https://chatgpt.com/c/6b0e791b-dd60-83ec-9f70-3911dd7ab0ab)：Codex Cloud 已终态回传，指定 HTTPS 和真实九步成功，1,810 条，恢复逐字节一致；原件持久归档待接手，正式未发布。
+- [npm 来源研究](https://chatgpt.com/c/6b0e7908-c8f0-83ec-8255-4a17fa27d0ac)：Codex Cloud 已终态回传，固定锁 1,202 条记录；两份公开 tarball SHA-512 SRI 验证通过，四次负对照拒绝。原件移交请求已发出，不重跑。
