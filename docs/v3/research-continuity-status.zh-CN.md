@@ -110,3 +110,9 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - 独立 Work 终态实际回传；原证据已归档在 `docs/v3/supervision/cisa-offline-pilot/`。同一原线程下一个实际执行 ID `01a2300f-9798-7493-b899-2e91efe50f2b`，验证唯一重试所有者。
 
 - 原 Work 接续实测完成，六项故障对照见 `docs/v3/supervision/cisa-offline-pilot/single-owner/`；实际生产调用方禁止叠加重试仍为接入门槛。
+
+
+### 2026-12-01：CISA 正式接入门控
+
+- [草稿 PR #8](https://github.com/dp0qb/ai-security-workstation/pull/8)，固定候选 [1daef8fe](https://github.com/dp0qb/ai-security-workstation/commit/1daef8fe1089a043eecc54a57aa8becf0082e59e)；正式版本不变。真实私有 GitHub 同日重叠创建 1 成功、1 GitHub 422；不是双云证明。新增入口及全量离线 39/39；独立 Agent 审查已归档。
+- CISA 正式接入：等待受支持的认证、真正双云争抢及现行发布器验收，不重复已有 HTTPS 和监督演练。下一项供应链研究的独立 Work 待可核验包含额度；没有排队或启动虚报。

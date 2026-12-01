@@ -1023,6 +1023,35 @@
         "candidate_sha": "d10e844b14bc716319f35345e2bf219a6e539497",
         "manifest": "docs/v3/supervision/cisa-offline-pilot/single-owner/manifest.json"
       }
+    },
+    {
+      "task_id": "cisa-formal-admission-pr8-20261201",
+      "kind": "formal_cisa_cutover_preparation",
+      "state": "blocked",
+      "stage": "Draft PR and offline tests completed; native authenticated dual-runtime and publisher acceptance not verified",
+      "origin": {
+        "trigger": "owner request Sentinel_093b2c7f5b0881919fe59eeadc013745",
+        "supervisor_scheduled_for": "2026-12-01T07:10:25Z"
+      },
+      "started_at": "2026-12-01T07:04:22.515Z",
+      "last_progress_at": "2026-12-01T07:10:21.273Z",
+      "checkpoint": {
+        "pr": 8,
+        "sha": "1daef8fe1089a043eecc54a57aa8becf0082e59e",
+        "report": "docs/stability/formal-admission/README.zh-CN.md"
+      },
+      "result": {
+        "full_offline_tests_passed": 39,
+        "same_ref_create_succeeded": 1,
+        "same_ref_github_422": 1,
+        "duplicate_late_blocked_by_review": true,
+        "distinct_runtime_verified": false,
+        "rulesets_http": 403,
+        "production_touched": false
+      },
+      "next": "Read-only review allowed. Do not deploy until existing approved native credential path and two-runtime create-only plus state publisher acceptance. Independent substantive Work waiting for fresh included balance.",
+      "retry_policy": "no CISA repeat or reviewed-block retry",
+      "notice_required": false
     }
   ]
 }
