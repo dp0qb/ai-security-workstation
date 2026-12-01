@@ -1,0 +1,35 @@
+lock-version = "1.0"
+created-by = "offline-admission-study"
+
+[[packages]]
+name = "charset-normalizer"
+version = "3.4.1"
+[[packages.wheels]]
+name = "charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+path = "inputs/charset_normalizer-3.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+size = 145268
+hashes = {sha256 = "bc2722592d8998c870fa4e290c2eec2c1569b87fe58618e67d38b4665dfa680d"}
+[[packages.wheels]]
+name = "charset_normalizer-3.4.1-cp312-cp312-win_amd64.whl"
+path = "inputs/charset_normalizer-3.4.1-cp312-cp312-win_amd64.whl"
+size = 102785
+hashes = {sha256 = "6ff8a4a60c227ad87030d76e99cd1698345d4491638dfa6673027c48b3cd395f"}
+
+[[packages]]
+name = "click"
+version = "8.1.8"
+[[packages.wheels]]
+name = "click-8.1.8-py3-none-any.whl"
+path = "inputs/click-8.1.8-py3-none-any.whl"
+size = 98188
+hashes = {sha256 = "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2"}
+
+[[packages]]
+name = "colorama"
+version = "0.4.6"
+marker = "sys_platform == 'win32'"
+[[packages.wheels]]
+name = "colorama-0.4.6-py2.py3-none-any.whl"
+path = "inputs/colorama-0.4.6-py2.py3-none-any.whl"
+size = 25335
+hashes = {sha256 = "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"}
