@@ -898,18 +898,46 @@
         "trigger": "direct user resume after 00:40 preparation with no verified worker"
       },
       "kind": "public_defensive_verification",
-      "state": "running",
+      "state": "blocked",
       "started_at": "2026-12-01T02:14:39.517Z",
-      "last_progress_at": "2026-12-01T02:14:39.517Z",
+      "last_progress_at": "2026-12-01T02:38:09.931Z",
       "deadline_at": "2026-12-01T02:34:39.517Z",
-      "stage": "pinned native release and independently maintained GCB example, awaiting verifier availability",
+      "stage": "original platform turn stopped during verifier preparation; no native invocation or result was observed",
       "checkpoint": {
         "upstream": "ea584f4502babc6f60d9bc799dbbb13c1caa9ee6",
         "tag": "v2.7.1"
       },
       "finish_condition": "native signed build proof verification, or archive exact blockage with distinct verified evidence and no claims of success",
       "recovery_attempts": 0,
-      "notice_required": false
+      "notice_required": false,
+      "observation": {
+        "original_turn_ended_utc": "2026-12-01T02:15:14Z",
+        "checkpoints": [
+          "upstream release metadata",
+          "official fixture Git identities"
+        ],
+        "native_process_observed": false,
+        "verifier_install_exit_observed": false,
+        "verification_output_observed": false
+      },
+      "next": "do not retry the platform-stopped operation; continue distinct public metadata and dependency evidence checks"
+    },
+    {
+      "task_id": "rez-public-proof-materials-20261201",
+      "kind": "public_defensive_artifact_review",
+      "state": "completed",
+      "last_progress_at": "2026-12-01T02:38:09.931Z",
+      "stage": "downloaded public wheel as bytes and read two public provenance statements; evidence scope verified",
+      "checkpoint": {
+        "path": "tracks/hackerone/rez-published-provenance/manifest.json"
+      },
+      "result": {
+        "wheel_bytes": 2551154,
+        "predicates": 2,
+        "build_resolved_materials": 1,
+        "build_frontend_present": false,
+        "signature_verified": false
+      }
     }
   ]
 }

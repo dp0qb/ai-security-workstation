@@ -1,0 +1,35 @@
+{
+  "wheel_sha256": "44b291558f48fea61cc59d32cd72633599f6d07a24b586abe42ef432851d50ec",
+  "wheel_bytes": 2551154,
+  "public_provenance_sha256": "d2b1849889099a05214abe0ad791e8dac29906a9fc995c7a595ec9d8462d1a9a",
+  "statements": [
+    {
+      "predicate_type": "https://docs.pypi.org/attestations/publish/v1",
+      "publisher": {
+        "environment": null,
+        "kind": "GitHub",
+        "repository": "AcademySoftwareFoundation/rez",
+        "workflow": "pypi.yaml"
+      },
+      "subject_digest": "44b291558f48fea61cc59d32cd72633599f6d07a24b586abe42ef432851d50ec",
+      "builder_id": null,
+      "resolved_materials_count": 0,
+      "build_frontend_material": []
+    },
+    {
+      "predicate_type": "https://slsa.dev/provenance/v1",
+      "publisher": {
+        "environment": null,
+        "kind": "GitHub",
+        "repository": "AcademySoftwareFoundation/rez",
+        "workflow": "pypi.yaml"
+      },
+      "subject_digest": "44b291558f48fea61cc59d32cd72633599f6d07a24b586abe42ef432851d50ec",
+      "builder_id": "https://github.com/AcademySoftwareFoundation/rez/.github/workflows/pypi.yaml@refs/tags/3.5.0",
+      "resolved_materials_count": 1,
+      "build_frontend_material": []
+    }
+  ],
+  "signature_verified": false,
+  "wheel_executed": false
+}
