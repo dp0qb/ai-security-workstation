@@ -1,0 +1,12 @@
+{
+  "task_id": "supervisor-checkpoint-smoke-20261201-v2",
+  "status": "START",
+  "source": "actual scheduled notification",
+  "automation_id": "6b0ab865105c8191a9475c6df0edf624",
+  "context_version": "723238ee995ff5eadb340a7e40fa3b8c5974e8f1bf974d7c1377845ebbe31a92",
+  "scheduled_for": "2026-12-01T03:10:25+00:00",
+  "started_at": "2026-12-01T03:10:04.267Z",
+  "thread_id": "6b0aaac4-f960-83ea-99eb-c941684010c3",
+  "recorded_turn_id": "01a22f91-2350-7791-ba6a-e8aaf7a8b8ab",
+  "branch_before": "2ecc797c901c32d7ea1af65ef39499ff4bc59a62"
+}
