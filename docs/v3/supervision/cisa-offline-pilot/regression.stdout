@@ -1,0 +1,3 @@
+candidate_tests 8 passed
+opt_in 0 opens 1 1 total 2 run_exits 1 1 last_good_equal true
+opt_in 1 opens 2 1 total 3 run_exits 1 1 last_good_equal true

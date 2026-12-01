@@ -964,9 +964,9 @@
     {
       "task_id": "cisa-offline-work-pilot-20261201",
       "kind": "independent_defensive_review",
-      "state": "running",
+      "state": "completed",
       "started_at": "2026-12-01T05:19:33.000Z",
-      "last_progress_at": "2026-12-01T05:20:08.922Z",
+      "last_progress_at": "2026-12-01T05:24:37.723Z",
       "deadline_at": "2026-12-01T06:05:08.922Z",
       "origin": {
         "thread_id": "6b0e58df-4af4-83ec-b409-bf5da9cb202a",
@@ -975,14 +975,41 @@
       },
       "execution_id": "01a2300b-3ae9-7073-ab16-b9ae86cc5952",
       "environment": "Work standard on Dot managed cloud; not native saved-config Codex Cloud",
-      "stage": "confirmed platform started, original thread reads and supports follow-up",
+      "stage": "Work terminal callback received, parent read original turn and independently hash-matched original files",
       "finish_condition": "fixed source and offline bounded retries including real caller count, staged artifacts and independent readback",
       "checkpoint": {
         "candidate_sha": "d10e844b14bc716319f35345e2bf219a6e539497",
-        "allowlisted_artifacts": "docs/v3/supervision/cisa-offline-pilot"
+        "manifest": "docs/v3/supervision/cisa-offline-pilot/manifest.json"
       },
       "next": "await worker handoff, verify stdout/exit and bytes, index evidence and select follow-up; do not duplicate",
       "recovery_attempts": 0,
+      "notice_required": false,
+      "result": {
+        "offline_tests": 8,
+        "baseline_opens": 2,
+        "combined_opens": 3,
+        "last_success_preserved": true,
+        "late_body_rejected": true,
+        "network_calls": 0,
+        "real_follow_up_turn": "01a2300f-9798-7493-b899-2e91efe50f2b",
+        "platform_duration_ms": 243210
+      }
+    },
+    {
+      "task_id": "cisa-single-retry-owner-work-20261201",
+      "kind": "independent_defensive_follow_up",
+      "state": "running",
+      "origin": {
+        "thread_id": "6b0e58df-4af4-83ec-b409-bf5da9cb202a",
+        "platform_turn_id": "01a2300f-9798-7493-b899-2e91efe50f2b"
+      },
+      "execution_id": "01a2300f-9798-7493-b899-2e91efe50f2b",
+      "started_at": "2026-12-01T05:24:37.723Z",
+      "last_progress_at": "2026-12-01T05:24:37.723Z",
+      "deadline_at": "2026-12-01T06:09:37.723Z",
+      "stage": "platform admitted same-thread follow-up after verified terminal result",
+      "next": "produce one-owner offline integration candidate and preserve new artifacts",
+      "retry_policy": "no live fetch or formal config changes",
       "notice_required": false
     }
   ]

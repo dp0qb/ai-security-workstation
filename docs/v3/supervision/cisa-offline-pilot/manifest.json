@@ -1,0 +1,14 @@
+{
+  "inputs.stdout": {
+    "bytes": 189,
+    "sha256": "db0090f51853d6133af939967014c8667aa9df8682b40fd16d5cc408b9cd157e"
+  },
+  "regression.stdout": {
+    "bytes": 149,
+    "sha256": "4b4f05e9a5e07ffc2bfe9f41183c31294dda79bc1d5150e46af578d41cdbf1f0"
+  },
+  "replay.py": {
+    "bytes": 2451,
+    "sha256": "345a4848928cbface8125c8e821c876ca0b47b08deddd89f7799b83d0b30f3b5"
+  }
+}
