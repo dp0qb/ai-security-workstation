@@ -981,7 +981,7 @@
         "candidate_sha": "d10e844b14bc716319f35345e2bf219a6e539497",
         "manifest": "docs/v3/supervision/cisa-offline-pilot/manifest.json"
       },
-      "next": "await worker handoff, verify stdout/exit and bytes, index evidence and select follow-up; do not duplicate",
+      "next": "closed: callback, original archive, and same-thread follow-up all verified; do not await or duplicate",
       "recovery_attempts": 0,
       "notice_required": false,
       "result": {
@@ -1008,7 +1008,7 @@
       "last_progress_at": "2026-12-01T05:26:30.008Z",
       "deadline_at": "2026-12-01T06:09:37.723Z",
       "stage": "same-thread completion callback received and three producer originals independently verified",
-      "next": "PR readiness: review actual scheduled caller requeue policy; do not enable candidate or stack retry",
+      "next": "offline stage closed; production admission blocked pending approved runner integration and no-reenqueue proof",
       "retry_policy": "no live fetch or formal config changes",
       "notice_required": false,
       "result": {
