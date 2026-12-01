@@ -1,0 +1,21 @@
+{
+  "version": "1.0-integration-preview",
+  "profiles": {
+    "application": [
+      "defensive-patch-verification",
+      "evidence-handoff"
+    ],
+    "report": [
+      "security-report-writing",
+      "evidence-handoff"
+    ],
+    "resume": [
+      "evidence-handoff"
+    ],
+    "source": [
+      "defensive-source-review",
+      "evidence-handoff"
+    ]
+  },
+  "managed_directory": ".agents/skills"
+}

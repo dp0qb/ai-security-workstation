@@ -1,0 +1,1427 @@
+{
+  "snapshot_utc": "2026-11-30T04:38:56.560Z",
+  "initial_refs": 29,
+  "initial_prs": 6,
+  "core_refs": 5,
+  "contained_historical": 16,
+  "independent_historical": 8,
+  "main_sha": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+  "research_sha": "7ac3d54ed2f75d9479d13fe10ec49d2157e192ab",
+  "main_files": 41,
+  "research_files": 643,
+  "only_added": 602,
+  "modified": 0,
+  "removed": 0,
+  "method": "Complete branch and PR pages; fixed comparisons by both core SHAs. Independent list is intersection of branch commits absent from main and active research. Exact tree objects for path counts.",
+  "rows": [
+    {
+      "branch": "a2-a3-defensive-digest",
+      "tip": "a1ebd85f169e4fff51ac6ea2f3b19237e6419664",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/a1ebd85f169e4fff51ac6ea2f3b19237e6419664",
+      "ahead_of_main": 0,
+      "behind_main": 11,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "a4-live-defensive-pilot",
+      "tip": "a32171d64fc52aee9dd9605d565a124724378116",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/a32171d64fc52aee9dd9605d565a124724378116",
+      "ahead_of_main": 0,
+      "behind_main": 8,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留：已合并 PR #2 与历史项目通知保留旧分支名链接",
+      "known_ref_dependency": "https://github.com/dp0qb/ai-security-workstation/pull/2",
+      "fixed_replacements": [
+        "https://github.com/dp0qb/ai-security-workstation/blob/a32171d64fc52aee9dd9605d565a124724378116/docs/a4-pilot.md",
+        "https://github.com/dp0qb/ai-security-workstation/blob/a32171d64fc52aee9dd9605d565a124724378116/reports/patch-decisions.zh-TW.md",
+        "https://github.com/dp0qb/ai-security-workstation/blob/a32171d64fc52aee9dd9605d565a124724378116/docs/roadmap.md"
+      ]
+    },
+    {
+      "branch": "a8-blind-comparator-preflight",
+      "tip": "23c691b131902af43f1e4a23351d218adcd7b0bc",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/23c691b131902af43f1e4a23351d218adcd7b0bc",
+      "ahead_of_main": 10,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "a8-internal-timed-pilot",
+      "tip": "8322583ba6d68f1c07568bd44ed256f2b2362b4c",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/8322583ba6d68f1c07568bd44ed256f2b2362b4c",
+      "ahead_of_main": 11,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "asvs-reference-review",
+      "tip": "f48b915fe9f5db6d441837d074a9d7495c038fc3",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/f48b915fe9f5db6d441837d074a9d7495c038fc3",
+      "ahead_of_main": 1,
+      "behind_main": 0,
+      "ahead_of_research": 1,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "f48b915fe9f5db6d441837d074a9d7495c038fc3",
+          "subject": "Record offline review of 13 pinned response-header samples"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "reviews/b89384dd/RUN.md"
+        ],
+        [
+          "added",
+          "reviews/b89384dd/headers_add.json"
+        ],
+        [
+          "added",
+          "reviews/b89384dd/headers_remove.json"
+        ],
+        [
+          "added",
+          "reviews/b89384dd/input.json"
+        ],
+        [
+          "added",
+          "reviews/b89384dd/results.json"
+        ],
+        [
+          "added",
+          "reviews/b89384dd/review.py"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/f48b915fe9f5db6d441837d074a9d7495c038fc3/reviews/b89384dd/RUN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "defensive-benchmark-python",
+      "tip": "7ac3d54ed2f75d9479d13fe10ec49d2157e192ab",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/7ac3d54ed2f75d9479d13fe10ec49d2157e192ab",
+      "ahead_of_main": 108,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "保留运行或验收 ref",
+      "special_reason": "当前研发、监督和证据索引；不改",
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/7ac3d54ed2f75d9479d13fe10ec49d2157e192ab/docs/v3/research-continuity-status.zh-CN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "h1-defensive-e2e",
+      "tip": "c4503a7a7c1c669c0c654525bab46a8e9c439d02",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/c4503a7a7c1c669c0c654525bab46a8e9c439d02",
+      "ahead_of_main": 1,
+      "behind_main": 0,
+      "ahead_of_research": 1,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "c4503a7a7c1c669c0c654525bab46a8e9c439d02",
+          "subject": "Validate pinned synthetic audit controls through the offline review queue"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          ".agents/skills/offline-config-review/SKILL.md"
+        ],
+        [
+          "modified",
+          "tests/test_hackerone_governance.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/README.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/RUN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/governance.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.en.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.zh.md"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/官方规则.md"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/c4503a7a7c1c669c0c654525bab46a8e9c439d02/tracks/hackerone/RUN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "h1-defensive-e2e-acceptance",
+      "tip": "f14ac618babf818dd6114239ee290588d644a5d7",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/f14ac618babf818dd6114239ee290588d644a5d7",
+      "ahead_of_main": 18,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "h1-isolated-web-defense",
+      "tip": "c877b3194e2166080658d3812e557dda0908d3ab",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/c877b3194e2166080658d3812e557dda0908d3ab",
+      "ahead_of_main": 2,
+      "behind_main": 0,
+      "ahead_of_research": 2,
+      "category": "有独立提交，保留",
+      "special_reason": "PR #6 base；保留",
+      "independent_commits": [
+        {
+          "sha": "c4503a7a7c1c669c0c654525bab46a8e9c439d02",
+          "subject": "Validate pinned synthetic audit controls through the offline review queue"
+        },
+        {
+          "sha": "c877b3194e2166080658d3812e557dda0908d3ab",
+          "subject": "Record isolated loopback HTTP defense observations and SQLite recovery"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          ".agents/skills/offline-config-review/SKILL.md"
+        ],
+        [
+          "modified",
+          "tests/test_hackerone_governance.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/README.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/RUN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/governance.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.en.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.zh.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/REPORT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/approval.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/observe.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/rejected.log"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/triage.log"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/verify.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/官方规则.md"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/c877b3194e2166080658d3812e557dda0908d3ab/tracks/hackerone/web/REPORT.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "h1-keyed-log-bench",
+      "tip": "a2900c0b3a241c1eb818f896fc0ef57d97e041a5",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/a2900c0b3a241c1eb818f896fc0ef57d97e041a5",
+      "ahead_of_main": 15,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "h1-pilot-readiness-v1",
+      "tip": "1951ffc32a7ca1ebb6a8a29b1e7b3a097ccfa667",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/1951ffc32a7ca1ebb6a8a29b1e7b3a097ccfa667",
+      "ahead_of_main": 30,
+      "behind_main": 0,
+      "ahead_of_research": 1,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "1951ffc32a7ca1ebb6a8a29b1e7b3a097ccfa667",
+          "subject": "Record public-policy-only HackerOne participation readiness"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "tracks/hackerone/pilot-v1/参与准备.zh-CN.md"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/1951ffc32a7ca1ebb6a8a29b1e7b3a097ccfa667/tracks/hackerone/pilot-v1/%E5%8F%82%E4%B8%8E%E5%87%86%E5%A4%87.zh-CN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "h1-public-materials-review",
+      "tip": "97ec1f7f49cf10fb09032fe2f1f38ff4bbb23345",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/97ec1f7f49cf10fb09032fe2f1f38ff4bbb23345",
+      "ahead_of_main": 32,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "h1-report-engineering",
+      "tip": "fa79bb986e65da7f24165135a7cfb7d4aaa31e00",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/fa79bb986e65da7f24165135a7cfb7d4aaa31e00",
+      "ahead_of_main": 16,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "h1-rfc9110-evidence-review",
+      "tip": "a4968756bd0d5ebe5650b42d3d57ad51c2e27aeb",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/a4968756bd0d5ebe5650b42d3d57ad51c2e27aeb",
+      "ahead_of_main": 12,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "h1-socketless-web-app-defense",
+      "tip": "a1ff584a38312e9dc13b322650d4544d12e62768",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/a1ff584a38312e9dc13b322650d4544d12e62768",
+      "ahead_of_main": 11,
+      "behind_main": 0,
+      "ahead_of_research": 11,
+      "category": "有独立提交，保留",
+      "special_reason": "PR #6 head；保留",
+      "independent_commits": [
+        {
+          "sha": "c4503a7a7c1c669c0c654525bab46a8e9c439d02",
+          "subject": "Validate pinned synthetic audit controls through the offline review queue"
+        },
+        {
+          "sha": "c877b3194e2166080658d3812e557dda0908d3ab",
+          "subject": "Record isolated loopback HTTP defense observations and SQLite recovery"
+        },
+        {
+          "sha": "bc71d7760cb8fe417cda8ef77697487c02165899",
+          "subject": "Verify isolated socketless Web app and durable defensive evidence"
+        },
+        {
+          "sha": "0d5cc5fb787f50556719b1a9eae599c504d318e0",
+          "subject": "Prove bounded cloud curl interoperability with an isolated app"
+        },
+        {
+          "sha": "25e6a2767707a71fe241f014dfb3ad20daf34346",
+          "subject": "Correct socketless acceptance description and refresh source hash"
+        },
+        {
+          "sha": "be0a64965bc188492b98d03fe512fa0630bd9626",
+          "subject": "Verify owned HTML encoding and require exact measured evidence"
+        },
+        {
+          "sha": "abe78e491a9deee9baed4e7e3e4a95b0019f7e8d",
+          "subject": "Measure offline owned audit-review benchmark with frozen labels"
+        },
+        {
+          "sha": "59bd57a2cd26b77d7ff71026396f5b12242c680d",
+          "subject": "Verify bounded defensive workflow, evidence gating and restorative handoff"
+        },
+        {
+          "sha": "d25e2f43bb6b6724d958c4c73333a7f28fad38ff",
+          "subject": "Prove narrow explicit two-return audit field review and preserve history"
+        },
+        {
+          "sha": "1fd8ba940d4e904f8794135693243073e0fbd6a3",
+          "subject": "Run pinned upstream FastAPI application in isolated defensive compatibility check"
+        },
+        {
+          "sha": "a1ff584a38312e9dc13b322650d4544d12e62768",
+          "subject": "Run maintained package index in isolated WSGI and reconcile native logs"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          ".agents/skills/offline-config-review/SKILL.md"
+        ],
+        [
+          "modified",
+          "tests/test_hackerone_governance.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/README.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/RUN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/controls.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/governance.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.en.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/sample.zh.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/ENCODING-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/ENCODING.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/REPORT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/TRANSPORT-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/TRANSPORT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/accept.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/BRANCH-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/BRANCH.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/FROZEN-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/branch-exit.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/branch-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b01.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b02.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b03.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b04.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b05.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b06.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b07.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b08.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b09.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/cases/b10.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/evaluator.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/expected.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/branch-review/verify.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/encoding-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/encoding-proof.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/encoding-run.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/loopback.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/COMPATIBILITY-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/COMPATIBILITY.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/UPSTREAM-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/compatibility-exit.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/compatibility-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/compatibility.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/pypiserver-compat/upstream-source.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/FROZEN-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/REVIEW-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/REVIEW.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/benchmark.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c01.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c02.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c03.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c04.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c05.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c06.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c07.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c08.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/config/c09.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/evaluator.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/expected.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/review-exit.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/review-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s01.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s02.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s03.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s04.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s05.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s06.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s07.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s08.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/review-fixtures/source/s09.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/transport-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/COMPATIBILITY-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/COMPATIBILITY.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/UPSTREAM-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/compatibility-exit.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/compatibility-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/compatibility.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/upstream-compat/upstream-source.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/HANDOFF.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/WORKFLOW-SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/WORKFLOW.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/accept-workflow.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/handoff.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/workflow-ledger.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/socketless-web/workflow/workflow-observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/REPORT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/SHA256SUMS"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/approval.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/observe.py"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/observed.json"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/rejected.log"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/triage.log"
+        ],
+        [
+          "added",
+          "tracks/hackerone/web/verify.py"
+        ],
+        [
+          "modified",
+          "tracks/hackerone/官方规则.md"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/a1ff584a38312e9dc13b322650d4544d12e62768/tracks/hackerone/socketless-web/REPORT.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "h1-standards-readiness",
+      "tip": "336912552d1ddd650eca0a037b02a125de2ce8a0",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/336912552d1ddd650eca0a037b02a125de2ce8a0",
+      "ahead_of_main": 2,
+      "behind_main": 0,
+      "ahead_of_research": 2,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "a9287d6f5da67c2a873a53aa1806d3c9fe0b7ff2",
+          "subject": "Record scoped ASVS evidence and Hacker101 human handoff boundaries"
+        },
+        {
+          "sha": "336912552d1ddd650eca0a037b02a125de2ce8a0",
+          "subject": "Map measured third-party log limits and checkpoint recovery to readiness"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "docs/hackerone-standards-readiness.zh-CN.md"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/336912552d1ddd650eca0a037b02a125de2ce8a0/docs/hackerone-standards-readiness.zh-CN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "hackerone-governance-foundation",
+      "tip": "b61d725fb7ff42f171a724c84d53ca41e6731257",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/b61d725fb7ff42f171a724c84d53ca41e6731257",
+      "ahead_of_main": 0,
+      "behind_main": 9,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留：main 课程文档实际 git fetch 回退使用旧分支名",
+      "known_ref_dependency": "https://github.com/dp0qb/ai-security-workstation/blob/ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e/docs/stability/course.md#L7-L13"
+    },
+    {
+      "branch": "main",
+      "tip": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+      "ahead_of_main": 0,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "保留运行或验收 ref",
+      "special_reason": "正式代码固定快照；不改",
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e/README.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "ops-lightweight-runner",
+      "tip": "80f5d777228ea8168846b3d0603414499e410601",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/80f5d777228ea8168846b3d0603414499e410601",
+      "ahead_of_main": 2,
+      "behind_main": 0,
+      "ahead_of_research": 2,
+      "category": "保留运行或验收 ref",
+      "special_reason": "PR #5 候选；保留",
+      "independent_commits": [
+        {
+          "sha": "99af7c5fb230f6f13ce7e3770382587c91b3b02a",
+          "subject": "Stage verified current KEV bytes through the offline v3 runner"
+        },
+        {
+          "sha": "80f5d777228ea8168846b3d0603414499e410601",
+          "subject": "Stage dated KEV receipts and reject conflicting same-day replay"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "docs/ops-runner.md"
+        ],
+        [
+          "modified",
+          "kev_digest.py"
+        ],
+        [
+          "added",
+          "ops_runner.py"
+        ],
+        [
+          "added",
+          "tests/test_ops_runner.py"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/80f5d777228ea8168846b3d0603414499e410601/docs/ops-runner.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "ops-receipt-staging",
+      "tip": "32c0a203972b9fbbca8646a6b73bfbc699b2c742",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/32c0a203972b9fbbca8646a6b73bfbc699b2c742",
+      "ahead_of_main": 2,
+      "behind_main": 10,
+      "ahead_of_research": 2,
+      "category": "保留运行或验收 ref",
+      "special_reason": "PR #5 验收写入演练；保留",
+      "independent_commits": [
+        {
+          "sha": "703b3911abe2446cf7bff5ea75049fd5dbe8cfd6",
+          "subject": "Record isolated defensive intake rehearsal"
+        },
+        {
+          "sha": "32c0a203972b9fbbca8646a6b73bfbc699b2c742",
+          "subject": "Staging-only writer rehearsal: accepted"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "ops/checkpoint.json"
+        ],
+        [
+          "added",
+          "ops/latest.zh-TW.md"
+        ],
+        [
+          "added",
+          "ops/manifest.json"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/32c0a203972b9fbbca8646a6b73bfbc699b2c742/ops/manifest.json",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "ops-state",
+      "tip": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/d5feae462fc6ff52e021954a81f73d751dbbe837",
+      "ahead_of_main": 3,
+      "behind_main": 10,
+      "ahead_of_research": 3,
+      "category": "保留运行或验收 ref",
+      "special_reason": "正式状态；不改",
+      "independent_commits": [
+        {
+          "sha": "703b3911abe2446cf7bff5ea75049fd5dbe8cfd6",
+          "subject": "Record isolated defensive intake rehearsal"
+        },
+        {
+          "sha": "39482a9dca59e4993da4eaf58c4d3125b169f3c1",
+          "subject": "Archive official KEV run kev-2026-11-29"
+        },
+        {
+          "sha": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+          "subject": "Archive formal CISA KEV intake for 2026-11-30"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "ops/checkpoint.json"
+        ],
+        [
+          "added",
+          "ops/latest.zh-TW.md"
+        ],
+        [
+          "added",
+          "ops/manifest.json"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/d5feae462fc6ff52e021954a81f73d751dbbe837/ops/manifest.json",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "research-capability-matrix",
+      "tip": "3f36cc5e12677d8945c6444edfa2e324373476d7",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/3f36cc5e12677d8945c6444edfa2e324373476d7",
+      "ahead_of_main": 22,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "stability-commercial-validation",
+      "tip": "0a10d646aba14bba2646a2c53904cf988dd1cd42",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/0a10d646aba14bba2646a2c53904cf988dd1cd42",
+      "ahead_of_main": 0,
+      "behind_main": 7,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "v3-workflow-skills",
+      "tip": "cdc76ffa347980166ae47267ec2437a1e19f047c",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/cdc76ffa347980166ae47267ec2437a1e19f047c",
+      "ahead_of_main": 29,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "wp-cli-defensive-rd",
+      "tip": "ceeae16b1cdd00c6a3051cbbc3308a3523ad203c",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/ceeae16b1cdd00c6a3051cbbc3308a3523ad203c",
+      "ahead_of_main": 33,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "wp-cli-dot-php-runtime",
+      "tip": "70f37a2e567d774b8ac31b2806029f70a2910d6d",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/70f37a2e567d774b8ac31b2806029f70a2910d6d",
+      "ahead_of_main": 43,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    },
+    {
+      "branch": "wp-cli-php-cloud-env",
+      "tip": "ca6dcee3c74026407b065c3d027b0b3791865011",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/ca6dcee3c74026407b065c3d027b0b3791865011",
+      "ahead_of_main": 36,
+      "behind_main": 0,
+      "ahead_of_research": 3,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "62e11d4f3536673d1e37b3be8aad4d493cb96655",
+          "subject": "Document isolated Codex PHP provisioning and offline verification"
+        },
+        {
+          "sha": "8cedbf00e4d661719d2a88af1254fa2affb9981b",
+          "subject": "Record observed PHP draft, signed package gate and Legacy availability"
+        },
+        {
+          "sha": "ca6dcee3c74026407b065c3d027b0b3791865011",
+          "subject": "Record approved PHP setup attempt and verified draft rollback"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/INSTALL-ATTEMPT.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/OBSERVATION.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/PROVISIONING.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/README.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/UI-PROMPT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/draft-checks.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verification-negative.stderr"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verify-runtime-v2.sh"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verify-runtime.sh"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/ca6dcee3c74026407b065c3d027b0b3791865011/tracks/hackerone/wp-cli-defensive/cloud-php/INSTALL-ATTEMPT.zh-CN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "wp-cli-php-smoke-ci",
+      "tip": "fe22393805a25bc6a8fc706759990d99387760ac",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/fe22393805a25bc6a8fc706759990d99387760ac",
+      "ahead_of_main": 37,
+      "behind_main": 0,
+      "ahead_of_research": 4,
+      "category": "有独立提交，保留",
+      "special_reason": null,
+      "independent_commits": [
+        {
+          "sha": "62e11d4f3536673d1e37b3be8aad4d493cb96655",
+          "subject": "Document isolated Codex PHP provisioning and offline verification"
+        },
+        {
+          "sha": "8cedbf00e4d661719d2a88af1254fa2affb9981b",
+          "subject": "Record observed PHP draft, signed package gate and Legacy availability"
+        },
+        {
+          "sha": "ca6dcee3c74026407b065c3d027b0b3791865011",
+          "subject": "Record approved PHP setup attempt and verified draft rollback"
+        },
+        {
+          "sha": "fe22393805a25bc6a8fc706759990d99387760ac",
+          "subject": "Stage a non-triggering fixed PHP runner adapter"
+        }
+      ],
+      "independent_changed_paths": [
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/INSTALL-ATTEMPT.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/OBSERVATION.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/PROVISIONING.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/README.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/UI-PROMPT.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/draft-checks.txt"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verification-negative.stderr"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verify-runtime-v2.sh"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/cloud-php/verify-runtime.sh"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/runner-options/README.zh-CN.md"
+        ],
+        [
+          "added",
+          "tracks/hackerone/wp-cli-defensive/runner-options/wp-cli-php-smoke.yml.in"
+        ]
+      ],
+      "key_artifact": "https://github.com/dp0qb/ai-security-workstation/blob/fe22393805a25bc6a8fc706759990d99387760ac/tracks/hackerone/wp-cli-defensive/runner-options/README.zh-CN.md",
+      "key_artifact_verified": true,
+      "api_reported_protected": false,
+      "cleanup_gate": "保留"
+    },
+    {
+      "branch": "wp-cli-safe-invocation-review",
+      "tip": "1d82cf15138ff521777cd6622ffaeb90dfa20581",
+      "recovery": "https://github.com/dp0qb/ai-security-workstation/commit/1d82cf15138ff521777cd6622ffaeb90dfa20581",
+      "ahead_of_main": 34,
+      "behind_main": 0,
+      "ahead_of_research": 0,
+      "category": "已包含，候选",
+      "special_reason": null,
+      "independent_commits": [],
+      "independent_changed_paths": [],
+      "key_artifact": null,
+      "key_artifact_verified": null,
+      "api_reported_protected": false,
+      "cleanup_gate": "暂列候选；审批前完成引用复核和固定归档入口验证"
+    }
+  ],
+  "prs": [
+    {
+      "number": 6,
+      "title": "防御实验：隔离 Web 应用与本机 HTTP 客户端验收",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "base": "h1-isolated-web-defense",
+      "base_sha": "c877b3194e2166080658d3812e557dda0908d3ab",
+      "head": "h1-socketless-web-app-defense",
+      "head_sha": "a1ff584a38312e9dc13b322650d4544d12e62768",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/6"
+    },
+    {
+      "number": 5,
+      "title": "候选：无需每日启动 Codex 的官方 CISA 摄取入口",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "base": "main",
+      "base_sha": "ec66bd11a1ac0c5c04b2f8735cf73b0a81cfd92e",
+      "head": "ops-lightweight-runner",
+      "head_sha": "80f5d777228ea8168846b3d0603414499e410601",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/5"
+    },
+    {
+      "number": 4,
+      "title": "稳定运行验收、七日中文课程与修补决策包对照",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-28T11:57:38Z",
+      "base": "main",
+      "base_sha": "6d7851cec5b191c29d109c714bcfa42ecfaca76b",
+      "head": "stability-commercial-validation",
+      "head_sha": "0a10d646aba14bba2646a2c53904cf988dd1cd42",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/4"
+    },
+    {
+      "number": 3,
+      "title": "HackerOne：加入离线合规研究工作台",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-28T11:57:25Z",
+      "base": "main",
+      "base_sha": "65e4520f65b641c744a7db3402b03db3efe29a8b",
+      "head": "hackerone-governance-foundation",
+      "head_sha": "b61d725fb7ff42f171a724c84d53ca41e6731257",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/3"
+    },
+    {
+      "number": 2,
+      "title": "A4/A8：最新 CISA KEV 试跑与中文修补决策包",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-28T11:57:02Z",
+      "base": "main",
+      "base_sha": "65e4520f65b641c744a7db3402b03db3efe29a8b",
+      "head": "a4-live-defensive-pilot",
+      "head_sha": "a32171d64fc52aee9dd9605d565a124724378116",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/2"
+    },
+    {
+      "number": 1,
+      "title": "A2/A3：导入公开 CISA KEV、生成修补报告并恢复队列",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-11-28T11:54:49Z",
+      "base": "main",
+      "base_sha": "93abcc8db4907f3ca6d328e7df42bdbfd944569d",
+      "head": "a2-a3-defensive-digest",
+      "head_sha": "a1ebd85f169e4fff51ac6ea2f3b19237e6419664",
+      "url": "https://github.com/dp0qb/ai-security-workstation/pull/1"
+    }
+  ],
+  "local_ref_review": {
+    "scanned": [
+      ".agents/skills/defensive-source-review/references/field-notes.zh-CN.md",
+      "AGENTS.md",
+      "tracks/hackerone/README.md",
+      ".agents/skills/defensive-patch-verification/references/field-notes.zh-CN.md",
+      ".agents/skills/defensive-source-review/SKILL.md",
+      ".agents/skills/defensive-kev-digest/SKILL.md",
+      ".agents/skills/defensive-patch-verification/SKILL.md",
+      "README.md",
+      ".agents/skills/owned-app-session-lifecycle/SKILL.md",
+      ".agents/skills/independent-defense-benchmark/SKILL.md",
+      ".agents/skills/independent-defense-benchmark/references/field-notes.zh-CN.md",
+      ".agents/skills/security-report-writing/SKILL.md",
+      ".agents/skills/security-report-writing/references/field-notes.zh-CN.md",
+      ".agents/skills/wp-cli-offline-baseline/SKILL.md",
+      ".agents/skills/evidence-handoff/SKILL.md",
+      ".agents/skills/user-runtime-management/SKILL.md",
+      "docs/v3/research-workflow.zh-CN.md",
+      "docs/v3/research-skills.json",
+      "docs/v3/research-continuity-status.zh-CN.md",
+      "docs/v3/acceptance-result.zh-CN.md",
+      "docs/v3/rolling-defensive-queue.zh-CN.md",
+      "docs/v3/recovery-acceptance.zh-CN.md",
+      "docs/v3/load-research-skills.py",
+      "docs/v3/maintenance.zh-CN.md",
+      "docs/v3/supervision/known-good.txt",
+      "docs/v3/supervision/supervisor-drill-20261130-01.json",
+      "docs/stability/compare.py",
+      "docs/stability/README.md",
+      "docs/v3/skills-index.zh-CN.md",
+      "docs/stability/cases.csv",
+      "docs/stability/course.md",
+      "docs/v3/supervision/active.json",
+      "docs/stability/ledger.md",
+      "docs/stability/key.csv"
+    ],
+    "hits": [],
+    "errors": []
+  },
+  "independent_verification": {
+    "all_branches_recursive_tree_complete": 29,
+    "repo_workflow_paths_observed": 0,
+    "independent_documents_examined": 171,
+    "open_pr_dependency_heads_and_bases_pinned": true,
+    "limitations": "account-visible task listing does not expose checkout branches; unknown external bookmarks and private references not ruled out. No delete performed."
+  },
+  "pr6_review": {
+    "scope": "historical evidence; not merge candidate",
+    "delta_commits": 9,
+    "delta_files": 78,
+    "delta_paths_present_active": 0
+  },
+  "clear_candidate_count": 14
+}
