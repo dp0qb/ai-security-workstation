@@ -1,0 +1,22 @@
+{
+  "date_asia_taipei": "2026-12-01",
+  "scheduled_for": "2026-12-01T10:00:00Z",
+  "verdict": "fail",
+  "consecutive_days": 0,
+  "proof": {
+    "unchanged_ops_state": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+    "last_success": "kev-2026-11-30",
+    "failed_backfill_commit": "2ecc797c901c32d7ea1af65ef39499ff4bc59a62",
+    "queue_id": 8,
+    "download_failures": 2,
+    "recovery_exit": 1
+  },
+  "not_counted": [
+    "shadow success",
+    "deployment configuration"
+  ],
+  "first_scheduled_cutover_collection": "2026-12-02T08:00:00+08:00",
+  "first_independent_cutover_audit": "2026-12-02T18:00:00+08:00",
+  "earliest_possible_seventh_day": "2026-12-08",
+  "authorization": "Existing scheduled audit directs: 将每日验收写入 /user_notes/projects/workstation-stability.md 和可核验的私有记录，以日期去重，失败重计连续 7 天。 This is the dated private audit record, not an ops-state or schedule change."
+}
