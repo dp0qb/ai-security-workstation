@@ -1126,13 +1126,13 @@
         "trigger": "owner simplification instruction; 07:40Z oversight reconciled actual terminal events"
       },
       "started_at": "2026-12-01T07:36:50.000Z",
-      "last_progress_at": "2026-12-01T07:40:01.000Z",
-      "stage": "Native completed; producer uploaded original ZIP and verified manifest, root attachment not readable; receipt available in original task.",
+      "last_progress_at": "2026-12-01T08:12:47.232Z",
+      "stage": "Original execution remains completed. Existing thread started read-only tiny text handoff from fixed local commit; no batch replay or new scan.",
       "checkpoint": {
         "producer_local_commit": "69e999acb3dca65efe92091b88158318a3d7ca35",
         "zip_sha256": "d0162d5d646bd3e831a7e351199f863c3026373e5ef2da6ada7769653d0eae6f"
       },
-      "next": "Evidence transfer pending; do not repeat metered run or bypass prior tool denial.",
+      "next": "Read actual handoff turn terminal; independently check exact text hashes and archive to approved GitHub; never repeat the underlying research.",
       "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
       "result": {
         "lock_records": 1202,
@@ -1140,6 +1140,14 @@
         "tarballs_verified": 2,
         "workspace_links_reviewed": 16,
         "no_packages_run": true
+      },
+      "handoff": {
+        "thread_id": "6b0e7908-c8f0-83ec-8255-4a17fa27d0ac",
+        "platform_turn_id": "01a230a9-90c4-7503-8aa2-b6962207ca4e",
+        "trigger_scheduled_for": "2026-12-01T08:10:25Z",
+        "verified_prior_producer_state": "completed",
+        "started_checked_at": "2026-12-01T08:12:47.232Z",
+        "expected_manifest_sha256": "03ec30e744771e95a293d8223561b37f2f7e97ae112843e3e020e2c5b942a814"
       }
     },
     {
