@@ -1092,7 +1092,7 @@
     },
     {
       "task_id": "kev-simplified-shadow-20261201",
-      "state": "awaiting_evidence",
+      "state": "completed",
       "origin": {
         "thread_id": "6b0e791b-dd60-83ec-9f70-3911dd7ab0ab",
         "platform_turn_id": "01a23089-2636-775d-9999-72e7e9a7bcb3",
@@ -1100,11 +1100,13 @@
       },
       "started_at": "2026-12-01T07:37:09.000Z",
       "last_progress_at": "2026-12-01T07:39:56.000Z",
-      "stage": "Platform completed; producer locally verified artifacts. Exact remote handoff requested; not yet archived by parent.",
+      "stage": "Direct HTTPS completed and four original receipt files individually digest-verified and read back from GitHub. Full producer ZIP retained; parent Library materialization not available.",
       "checkpoint": {
-        "producer_local_commit": "e1d145e011860e0ff5b7e02dc20a67c038dd9c63"
+        "producer_local_commit": "e1d145e011860e0ff5b7e02dc20a67c038dd9c63",
+        "receipts_github": "16d7c568fa8cc1df71112872456937fa8f00176e",
+        "zip_sha256": "295c5182437cd1a9c5c5e7c3f35e7489de9d7070307ed7d446629a51fbf75365"
       },
-      "next": "Read original thread artifact handoff; no re-execution.",
+      "next": "No more shadow downloads. Candidate submitted to owner deployment review.",
       "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
       "result": {
         "https_shadow_success": true,
@@ -1125,11 +1127,12 @@
       },
       "started_at": "2026-12-01T07:36:50.000Z",
       "last_progress_at": "2026-12-01T07:40:01.000Z",
-      "stage": "Platform completed; producer locally verified artifacts. Exact remote handoff requested; not yet archived by parent.",
+      "stage": "Native completed; producer uploaded original ZIP and verified manifest, root attachment not readable; receipt available in original task.",
       "checkpoint": {
-        "producer_local_commit": "69e999acb3dca65efe92091b88158318a3d7ca35"
+        "producer_local_commit": "69e999acb3dca65efe92091b88158318a3d7ca35",
+        "zip_sha256": "d0162d5d646bd3e831a7e351199f863c3026373e5ef2da6ada7769653d0eae6f"
       },
-      "next": "Read original thread artifact handoff; no re-execution.",
+      "next": "Evidence transfer pending; do not repeat metered run or bypass prior tool denial.",
       "retry_policy": "Evidence transfer only; no rerun of HTTPS or analysis.",
       "result": {
         "lock_records": 1202,
@@ -1138,6 +1141,28 @@
         "workspace_links_reviewed": 16,
         "no_packages_run": true
       }
+    },
+    {
+      "task_id": "kev-simplified-deploy-review-20261201",
+      "kind": "formal_cisa_deployment_review",
+      "state": "waiting_for_owner",
+      "stage": "Qualified shadow and final connector staging test; fixed simplified PR #8 awaiting deployment approval",
+      "checkpoint": {
+        "pr": 8,
+        "candidate": "f04075f0de1baffbef0fc29a5d2089973a6627d1",
+        "https_evidence": "16d7c568fa8cc1df71112872456937fa8f00176e",
+        "actual_staging_tip": "526f47696f0f214f161ef8827b40d11d75b9faae"
+      },
+      "result": {
+        "offline_tests": 31,
+        "shadow_real_https": true,
+        "shadow_cli_steps": 9,
+        "staging_successful_writes_same_base": 1,
+        "exact_replay_writes": 0,
+        "production_touched": false
+      },
+      "next": "Only after owner approval of fixed head, switch existing 08:00 task's collector/version and connector publisher; independent 18:00 audit; no Actions or auth work.",
+      "notice_required": false
     }
   ]
 }

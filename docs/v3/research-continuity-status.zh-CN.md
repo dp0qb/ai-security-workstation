@@ -135,3 +135,5 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - 已取消从未启动的 Actions 实验，运行数 0；[停用记录](https://github.com/dp0qb/ai-security-workstation/commit/514627a806df243cbbdedff74784323fe3bcf891)。不再以原生认证、日期锁或 Rulesets 为门槛。以前的代码和证据留在固定归档。
 - [CISA 隔离采集](https://chatgpt.com/c/6b0e791b-dd60-83ec-9f70-3911dd7ab0ab)：Codex Cloud 已终态回传，指定 HTTPS 和真实九步成功，1,810 条，恢复逐字节一致；原件持久归档待接手，正式未发布。
 - [npm 来源研究](https://chatgpt.com/c/6b0e7908-c8f0-83ec-8255-4a17fa27d0ac)：Codex Cloud 已终态回传，固定锁 1,202 条记录；两份公开 tarball SHA-512 SRI 验证通过，四次负对照拒绝。原件移交请求已发出，不重跑。
+
+- [简化 PR #8](https://github.com/dp0qb/ai-security-workstation/pull/8) 已提交部署审核（固定 f04075f0de1baffbef0fc29a5d2089973a6627d1）。[隔离发布验收](https://github.com/dp0qb/ai-security-workstation/blob/f04075f0de1baffbef0fc29a5d2089973a6627d1/docs/stability/kev-simple-publication-staging.json)实际只接受一个竞争写入；丢确认后读回三件，精确重复零写入。31 项离线回归通过。[HTTPS 原件](https://github.com/dp0qb/ai-security-workstation/tree/16d7c568fa8cc1df71112872456937fa8f00176e/docs/stability/kev-simplified-shadow)中四份已由父任务验证 SHA-256 和回读。正式状态与排程不变。
