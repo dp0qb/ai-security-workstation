@@ -1,6 +1,6 @@
 {
   "task_id": "supervisor-checkpoint-smoke-20261201-v2",
-  "status": "START",
+  "status": "TERMINAL",
   "source": "actual scheduled notification",
   "automation_id": "6b0ab865105c8191a9475c6df0edf624",
   "context_version": "723238ee995ff5eadb340a7e40fa3b8c5974e8f1bf974d7c1377845ebbe31a92",
@@ -8,5 +8,39 @@
   "started_at": "2026-12-01T03:10:04.267Z",
   "thread_id": "6b0aaac4-f960-83ea-99eb-c941684010c3",
   "recorded_turn_id": "01a22f91-2350-7791-ba6a-e8aaf7a8b8ab",
-  "branch_before": "2ecc797c901c32d7ea1af65ef39499ff4bc59a62"
+  "branch_before": "2ecc797c901c32d7ea1af65ef39499ff4bc59a62",
+  "outcome": "passed",
+  "start_receipt_commit": "0d46692dd3838751bce94561cd6184b6c16d73b6",
+  "recovered_once": true,
+  "phases": {
+    "environment": {
+      "at": "2026-12-01T03:10:43.223Z",
+      "used": "in-memory work in existing Dot turn; no shell or cloud desktop needed"
+    },
+    "github_read": {
+      "at": "2026-12-01T03:10:43.581Z",
+      "active_json_ref": "0d46692dd3838751bce94561cd6184b6c16d73b6",
+      "entries": 36,
+      "unresolved_execution_count": 0
+    },
+    "canary": {
+      "simulated": "missing fixed local value",
+      "initially_missing": true,
+      "restored": {
+        "value": "receipt-smoke-v2",
+        "marker": 271
+      },
+      "verification": "JSON round-trip and exact value and integer checks",
+      "at": "2026-12-01T03:10:43.581Z"
+    },
+    "handoff": {
+      "launched": false,
+      "reason": "bounded supervisor canary; no external child or real research restart"
+    },
+    "notification": {
+      "sent": false,
+      "reason": "ordinary successful synthetic recovery; notification delivery not part of this test"
+    }
+  },
+  "terminal_at": "2026-12-01T03:10:43.581Z"
 }
