@@ -1185,22 +1185,33 @@
     {
       "task_id": "npm-bundled-artifact-20261201",
       "kind": "bounded_defensive_supply_chain_research",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b0e941e-21dc-83ec-bb96-c1988d7ba01b",
         "platform_turn_id": "01a230f2-aa95-7173-b4b7-21253495d578"
       },
       "started_at": "2026-12-01T09:32:21.000Z",
-      "last_progress_at": "2026-12-01T09:32:36.846Z",
+      "last_progress_at": "2026-12-01T09:36:05.464Z",
       "deadline_at": "2026-12-01T10:27:36.846Z",
-      "stage": "Saved native Cloud task admitted and read: inProgress; not a CISA rehearsal",
+      "stage": "Actual native completion with independently verified three archive SHA-256s and byte sizes",
       "checkpoint": {
         "source_sha": "a9475ba89a5bf45898993aee9934fe4ccb47fcf6",
-        "upstream_sha": "787f1520fa412e91a5792468f1c7f25b166867a6"
+        "upstream_sha": "787f1520fa412e91a5792468f1c7f25b166867a6",
+        "archive_sha": "e6b45e14bb2e2f8e4d67aef089c2c9c80590bbd1",
+        "archive_path": "research/npm-bundled-artifact-20261201",
+        "independent_matched": 3
       },
-      "next": "Read original native callback; verify parent tarball evidence and only two scoped comparisons, no duplicate or repeat standalone investigation.",
+      "next": "Closed representative cross-artifact check; no repetition necessary.",
       "retry_policy": "No bypass of a platform denial and no re-extraction unless needed for authorized handoff.",
-      "notice_required": false
+      "notice_required": false,
+      "result": {
+        "parent_compressed_bytes": 3072353,
+        "parent_sri_match_by_producer": true,
+        "exact_files_matched_abbrev": 3,
+        "missing_readme_bytes": 499,
+        "other_bundle_proven_present": true,
+        "identity_verified": false
+      }
     }
   ]
 }

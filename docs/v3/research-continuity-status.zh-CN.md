@@ -145,3 +145,5 @@ ASGI 官方规范已核对；继续项和条件待办见[滚动队列](rolling-d
 - 首轮是 2026-12-02 08:00 Asia/Taipei，须回读完整原件和正式三件套；现有 18:00 独立核验。此项是配置切换而非正式日更通过，也不更改既有七天验收。
 
 - [npm 研究原件](https://github.com/dp0qb/ai-security-workstation/blob/a9475ba89a5bf45898993aee9934fe4ccb47fcf6/research/npm-lock-source-admission-20261201/REPORT.md)已逐份核对 3 份原件 SHA-256 并从固定 GitHub 提交回读，原生产者全量 ZIP 未由父侧物化。不重跑研究。
+
+- [npm 捆绑依赖实测](https://github.com/dp0qb/ai-security-workstation/blob/e6b45e14bb2e2f8e4d67aef089c2c9c80590bbd1/research/npm-bundled-artifact-20261201/REPORT.md)；真实 Codex Cloud 终态，父归档 3,072,353 字节经产出任务验证 SRI；abbrev 三个文件与独立包字节相同但缺 README；另一个无独立摘要的成员实际随父包交付。父任务从固定提交重新验证三个文件的字节数与 SHA-256。不声称验证发布者身份。
