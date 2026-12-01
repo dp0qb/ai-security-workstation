@@ -25,5 +25,3 @@
 ## 移除
 
 無。
-
-<!-- second staging contender -->
