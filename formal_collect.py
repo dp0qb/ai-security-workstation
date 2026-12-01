@@ -1,9 +1,7 @@
 """Collect once after the formal coordinator acquires the GitHub date claim."""
-import argparse
 from contextlib import closing
 import os
 from pathlib import Path
-import sqlite3
 import tempfile
 
 import kev_digest as digest
@@ -46,21 +44,3 @@ def collect(input_checkpoint, output_dir):
         os.rename(staging, output)
     return result
 
-
-def main():
-    parser = digest.DigestParser(description=__doc__)
-    parser.add_argument("--input-checkpoint", required=True)
-    parser.add_argument("--output-dir", required=True)
-    args = parser.parse_args()
-    try:
-        result = collect(args.input_checkpoint, args.output_dir)
-    except digest.Invalid as exc:
-        result = {"outcome": "failed", "error": str(exc)}
-    except (OSError, OverflowError, sqlite3.Error):
-        result = {"outcome": "failed", "error": "local_operation_failed"}
-    print(digest.canonical(result))
-    return 1 if result["outcome"] == "failed" else 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
