@@ -1,6 +1,6 @@
 {
   "id": "supervisor-file-handoff-20261201-v3",
-  "status": "RECOVERED",
+  "status": "TERMINAL",
   "scheduled_for": "2026-12-01T05:40:25+00:00",
   "actual_trigger": "scheduled supervisor notification",
   "context_version": "990d542bc580ccdd5168b4e72d2e43856b1c0775e8596a289783872a047d95ea",
@@ -12,7 +12,7 @@
   "checkpoint_text": "workstation-file-handoff-v3\n",
   "notification": {
     "incident_id": "supervisor-file-handoff-20261201-v3",
-    "state": "not_sent"
+    "state": "reserved"
   },
   "start_commit": "5ff262b0d2aa7590df19adb33cf37cba99dddda6",
   "phase_a": {
@@ -39,5 +39,29 @@
     "stderr": "",
     "restored_sha256": "dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7",
     "restored_bytes": 28
-  }
+  },
+  "outcome": "real_canary_passed_notification_pending",
+  "terminal_utc": "2026-12-01T05:43:18.737Z",
+  "recovery_commit": "998334c46677c6b50621ca64f7cc9f7be5c7e1df",
+  "phase_b": {
+    "stage": "handoff_checked",
+    "started_utc": "2026-12-01T05:43:13.668103+00:00",
+    "ended_utc": "2026-12-01T05:43:13.695553+00:00",
+    "elapsed_s": 0.027465,
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "handoff_receipt_sha256": "f2e8b067b38932cebed6ae0dc2d0c3ceeb42a47da4f68d4879bc11e8d3e217f0",
+    "handoff_receipt_bytes": 165,
+    "handoff_receipt_raw": "{\"input_bytes\": 28, \"input_sha256\": \"dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7\", \"result\": \"accepted\", \"type\": \"independent_process_handoff\"}\n"
+  },
+  "cost": {
+    "new_paid_services": 0,
+    "attributable_platform_usage": null
+  },
+  "limitations": [
+    "deliberate benign missing file",
+    "both subprocesses in same managed cloud host",
+    "does not cover unreceived wake, platform stop or independent Work process loss"
+  ]
 }
