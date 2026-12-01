@@ -1,0 +1,12 @@
+test_body_deadline_and_size_unchanged (test_download_diagnostics.DownloadDiagnostics.test_body_deadline_and_size_unchanged) ... ok
+test_body_reset_classified_at_read (test_download_diagnostics.DownloadDiagnostics.test_body_reset_classified_at_read) ... ok
+test_http_error_close_and_code_without_message_or_headers (test_download_diagnostics.DownloadDiagnostics.test_http_error_close_and_code_without_message_or_headers) ... ok
+test_proxy_connect_timeout_from_stdlib_frames_only (test_download_diagnostics.DownloadDiagnostics.test_proxy_connect_timeout_from_stdlib_frames_only) ... ok
+test_safe_transport_classifications (test_download_diagnostics.DownloadDiagnostics.test_safe_transport_classifications) ... ok
+test_short_body_or_protocol_incomplete (test_download_diagnostics.DownloadDiagnostics.test_short_body_or_protocol_incomplete) ... ok
+test_source_and_default_no_diagnostics (test_download_diagnostics.DownloadDiagnostics.test_source_and_default_no_diagnostics) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK

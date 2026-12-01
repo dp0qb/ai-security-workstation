@@ -1,0 +1,27 @@
+{
+  "elapsed_ms": 5018.32,
+  "stages": [
+    {
+      "phase": "resolver_on_configured_route",
+      "ok": true,
+      "elapsed_ms": 0.03
+    },
+    {
+      "phase": "tcp_on_configured_route",
+      "ok": true,
+      "elapsed_ms": 0.39
+    },
+    {
+      "phase": "proxy_connect",
+      "ok": false,
+      "class": "TimeoutError",
+      "errno": null,
+      "elapsed_ms": 5005.21
+    }
+  ],
+  "result": {
+    "outer": "URLError",
+    "inner": "TimeoutError",
+    "errno": null
+  }
+}
