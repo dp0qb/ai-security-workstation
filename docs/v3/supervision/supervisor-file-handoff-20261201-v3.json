@@ -1,6 +1,6 @@
 {
   "id": "supervisor-file-handoff-20261201-v3",
-  "status": "FAILURE_OBSERVED",
+  "status": "RECOVERED",
   "scheduled_for": "2026-12-01T05:40:25+00:00",
   "actual_trigger": "scheduled supervisor notification",
   "context_version": "990d542bc580ccdd5168b4e72d2e43856b1c0775e8596a289783872a047d95ea",
@@ -26,5 +26,18 @@
     "observed_ended": true,
     "checkpoint_sha256": "dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7",
     "checkpoint_bytes": 28
+  },
+  "failure_commit": "10dedfab197ac4cff7c3b9c16d12d5601bdcdaf9",
+  "restore": {
+    "stage": "restored",
+    "attempts": 1,
+    "started_utc": "2026-12-01T05:42:37.840917+00:00",
+    "ended_utc": "2026-12-01T05:42:37.866320+00:00",
+    "elapsed_s": 0.025422,
+    "exit": 0,
+    "stdout": "workstation-file-handoff-v3\n",
+    "stderr": "",
+    "restored_sha256": "dc3b79b36c2887a2e95febed6a0ca4686e3c3101f4e68ef12772a3592f8311d7",
+    "restored_bytes": 28
   }
 }
