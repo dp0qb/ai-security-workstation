@@ -1,0 +1,141 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "results": [
+    {
+      "case": "parallel-ab",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/parallel-ab.json",
+        "--output",
+        "research/inventory-ambiguities/raw/parallel-ab.md"
+      ],
+      "exit_code": 1,
+      "report_created": false,
+      "rows": []
+    },
+    {
+      "case": "parallel-ba",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/parallel-ba.json",
+        "--output",
+        "research/inventory-ambiguities/raw/parallel-ba.md"
+      ],
+      "exit_code": 1,
+      "report_created": false,
+      "rows": []
+    },
+    {
+      "case": "partial-inventory",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/partial-inventory.json",
+        "--output",
+        "research/inventory-ambiguities/raw/partial-inventory.md"
+      ],
+      "exit_code": 0,
+      "report_created": true,
+      "rows": [
+        "| 排入確認 | 虚构仓储站 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-12-18 | 已達此歷史公告下限（10.6.24，上游 10.6 下限 10.6.23，安裝記錄 WEST-primary，完成記錄 TKT-103）。 | [凍結廠商公告](https://www.drupal.org/sa-core-2026-019) |"
+      ]
+    },
+    {
+      "case": "previous-completion",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/previous-completion.json",
+        "--output",
+        "research/inventory-ambiguities/raw/previous-completion.md"
+      ],
+      "exit_code": 0,
+      "report_created": true,
+      "rows": [
+        "| 排入確認 | 虚构仓储站 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-12-18 | 待核實：核對對應本次安裝及廠商必要更新步驟的完成記錄（10.6.24，上游 10.6 下限 10.6.23，安裝記錄 WEST-primary）。 | [凍結廠商公告](https://www.drupal.org/sa-core-2026-019) |"
+      ]
+    },
+    {
+      "case": "rollback",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/rollback.json",
+        "--output",
+        "research/inventory-ambiguities/raw/rollback.md"
+      ],
+      "exit_code": 0,
+      "report_created": true,
+      "rows": [
+        "| 排入確認 | 虚构仓储站 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-12-18 | 低於此公告修補下限，列為修補候選（10.6.21，上游 10.6 下限 10.6.23，安裝記錄 WEST-secondary）。 | [凍結廠商公告](https://www.drupal.org/sa-core-2026-019) |"
+      ]
+    },
+    {
+      "case": "conflicting-versions",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/conflicting-versions.json",
+        "--output",
+        "research/inventory-ambiguities/raw/conflicting-versions.md"
+      ],
+      "exit_code": 0,
+      "report_created": true,
+      "rows": [
+        "| 排入確認 | 虚构仓储站 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-12-18 | 待核實：核對現行套件識別碼及完整正式版本記錄。 | [凍結廠商公告](https://www.drupal.org/sa-core-2026-019) |"
+      ]
+    },
+    {
+      "case": "conflicting-completion",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "patch_decisions.py",
+        "--catalog",
+        "research/inventory-ambiguities/raw/synthetic-catalog.json",
+        "--checkpoint",
+        "research/inventory-ambiguities/raw/synthetic-checkpoint.json",
+        "--evidence-inventory",
+        "research/inventory-ambiguities/raw/conflicting-completion.json",
+        "--output",
+        "research/inventory-ambiguities/raw/conflicting-completion.md"
+      ],
+      "exit_code": 0,
+      "report_created": true,
+      "rows": [
+        "| 排入確認 | 虚构仓储站 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-12-18 | 待核實：核對對應本次安裝及廠商必要更新步驟的完成記錄（10.6.24，上游 10.6 下限 10.6.23，安裝記錄 WEST-primary）。 | [凍結廠商公告](https://www.drupal.org/sa-core-2026-019) |"
+      ]
+    }
+  ]
+}

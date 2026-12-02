@@ -1,0 +1,24 @@
+[
+  {
+    "asset": "虚构仓储站",
+    "vendor": "Drupal",
+    "product": "Core",
+    "installed": {
+      "record": "WEST-primary",
+      "component": "composer:drupal/core",
+      "version": "10.6.24",
+      "line": "10.6",
+      "channel": "upstream"
+    },
+    "completion": {
+      "record": "TKT-103",
+      "advisory": "CVE-2026-136716",
+      "component": "composer:drupal/core",
+      "version": "10.6.24",
+      "installation": "WEST-primary",
+      "step": "vendor-update-completion",
+      "completed": true
+    },
+    "update_completed": false
+  }
+]

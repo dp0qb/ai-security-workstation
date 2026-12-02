@@ -1,0 +1,17 @@
+{
+  "count": 1,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2026-136716",
+      "vendorProject": "Drupal",
+      "product": "Core",
+      "vulnerabilityName": "Synthetic CLI transport",
+      "shortDescription": "Synthetic one-entry catalog",
+      "requiredAction": "Fixture only",
+      "notes": "Not an official catalog snapshot",
+      "dateAdded": "2026-11-27",
+      "dueDate": "2026-12-18",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}
