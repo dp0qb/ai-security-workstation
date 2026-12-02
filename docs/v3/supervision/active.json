@@ -1265,6 +1265,29 @@
         }
       },
       "notification_state": "sent"
+    },
+    {
+      "task_id": "sqlite-publication-rollback-20261202",
+      "kind": "independent_defensive_storage_regression",
+      "state": "running",
+      "origin": {
+        "trigger": "Sentinel_9c327de6c4248191887574721bac35b5",
+        "thread_id": "6b1016db-3f80-83ec-aea1-6ff74ea40017",
+        "platform_turn_id": "01a236d9-5e94-76a1-87a1-3a6b09558f12",
+        "task_link": "https://chatgpt.com/c/6b1016db-3f80-83ec-aea1-6ff74ea40017"
+      },
+      "started_at": "2026-12-02T13:02:25.000Z",
+      "last_progress_at": "2026-12-02T13:03:00.162Z",
+      "deadline_at": "2026-12-02T14:02:25.000Z",
+      "stage": "Native Codex turn confirmed inProgress; actual regression outputs not yet available.",
+      "checkpoint": {
+        "research_commit": "932ae90cffcc107b419401c1898fbc833289a7e0"
+      },
+      "finish_condition": "Executable offline regression with raw results for rollback, independent prior-state readback, and normal retry; distinguish actual component and any test injectors.",
+      "next": "On native completion read original outputs, verify archive, and select a different runnable defensive task; do not resume WooCommerce Docker.",
+      "retry_policy": "Inspect the original task first; do not duplicate a running turn or retry a platform stop.",
+      "notice_required": false,
+      "execution_id": "01a236d9-5e94-76a1-87a1-3a6b09558f12"
     }
   ]
 }
