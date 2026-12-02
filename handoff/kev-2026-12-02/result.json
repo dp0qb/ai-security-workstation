@@ -1,0 +1,293 @@
+{
+  "run_id": "kev-2026-12-02",
+  "checkout": "d33bd7ae2f11d10ea9aed4661bc4a79613f88d96",
+  "tree": "528bf0496bef284ad2ad1cb399c734e7b1351af3",
+  "baseline": {
+    "bytes": 299671,
+    "sha256": "2bfa419dce456dcae5308951258935b2eb727747b90fd512f2c79b64c081a4cd"
+  },
+  "cwd": "/workspace/scratch/kev-2026-12-02",
+  "steps": [
+    {
+      "name": "restore",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "restore",
+        "baseline.json"
+      ],
+      "start_utc": "2026-12-02T00:06:52.553969+00:00",
+      "end_utc": "2026-12-02T00:06:52.693403+00:00",
+      "elapsed_seconds": 0.13944112899999084,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 23,
+        "sha256": "9fd987ec4a48fa35074901977c30a2e78a614f401426795501b7cf665f287bee"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "enqueue",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "enqueue",
+        "--public",
+        "current"
+      ],
+      "start_utc": "2026-12-02T00:06:52.694108+00:00",
+      "end_utc": "2026-12-02T00:06:52.817725+00:00",
+      "elapsed_seconds": 0.12363203499999997,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 35,
+        "sha256": "0bb4199b56b90ac2a3e657866c7ffe658dc0d509a1e3059934e0a970576f7803"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "run",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "run",
+        "--download-diagnostics",
+        "--proxy-connect-retry"
+      ],
+      "start_utc": "2026-12-02T00:06:52.818454+00:00",
+      "end_utc": "2026-12-02T00:06:53.454158+00:00",
+      "elapsed_seconds": 0.6357204850000073,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 601,
+        "sha256": "8968915e5ae4275ad798177cec275cc05a4f46ebe4c3afe392dbbf36a1e8a7b9"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "status",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "status"
+      ],
+      "start_utc": "2026-12-02T00:06:53.454813+00:00",
+      "end_utc": "2026-12-02T00:06:53.531637+00:00",
+      "elapsed_seconds": 0.07684089900000401,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 229,
+        "sha256": "a1b7f63c124289a8d3be9f920985a97d5b7b152efa594983f55a0fe86bba89aa"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "checkpoint",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "checkpoint",
+        "--output",
+        "handoff/checkpoint.json"
+      ],
+      "start_utc": "2026-12-02T00:06:53.532243+00:00",
+      "end_utc": "2026-12-02T00:06:53.650201+00:00",
+      "elapsed_seconds": 0.11797367399999814,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 22,
+        "sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "report",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "live.sqlite",
+        "report",
+        "8",
+        "--output",
+        "handoff/latest.zh-TW.md"
+      ],
+      "start_utc": "2026-12-02T00:06:53.651006+00:00",
+      "end_utc": "2026-12-02T00:06:53.730076+00:00",
+      "elapsed_seconds": 0.0790857869999968,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 22,
+        "sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "restore2",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "replay.sqlite",
+        "restore",
+        "handoff/checkpoint.json"
+      ],
+      "start_utc": "2026-12-02T00:06:53.730821+00:00",
+      "end_utc": "2026-12-02T00:06:53.840598+00:00",
+      "elapsed_seconds": 0.10979530800000248,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 23,
+        "sha256": "9fd987ec4a48fa35074901977c30a2e78a614f401426795501b7cf665f287bee"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "report2",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "replay.sqlite",
+        "report",
+        "8",
+        "--output",
+        "replay.md"
+      ],
+      "start_utc": "2026-12-02T00:06:53.841281+00:00",
+      "end_utc": "2026-12-02T00:06:53.931514+00:00",
+      "elapsed_seconds": 0.09025080299998933,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 22,
+        "sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "name": "checkpoint2",
+      "argv": [
+        "python3",
+        "/workspace/ai-security-workstation/kev_digest.py",
+        "--db",
+        "replay.sqlite",
+        "checkpoint",
+        "--output",
+        "replay.json"
+      ],
+      "start_utc": "2026-12-02T00:06:53.932709+00:00",
+      "end_utc": "2026-12-02T00:06:54.042046+00:00",
+      "elapsed_seconds": 0.1092195030000056,
+      "exit_code": 0,
+      "stdout": {
+        "bytes": 22,
+        "sha256": "57a521f1e7b03e40ffb170411394068ca673a1c26f4f00eaec4458126c4045d2"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "checkpoint": {
+    "bytes": 598858,
+    "sha256": "db41b6e657b38b79174a0c7a2f3e022b1c7279f35497a151572750a9217bf5f4"
+  },
+  "report": {
+    "bytes": 1259,
+    "sha256": "5e8f8311da33213137c2ff822296a85d2fe236ccd204859a881c2a6444f0769e"
+  },
+  "provenance": {
+    "catalog_version": "2026.11.30",
+    "fetched_utc": "2026-12-02T00:06:53.428211+00:00",
+    "raw_sha256": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+    "released_utc": "2026-11-30T19:44:39.273300+00:00",
+    "snapshot": "26b4900f07b1db32af2e03c6d9171f92706a29959d56b3521776801a2086d8b4",
+    "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "source_count": 1810
+  },
+  "queue_cursor": 8,
+  "run": {
+    "attempt": 1,
+    "changes": {
+      "changed": [],
+      "new": [
+        "CVE-2026-125160",
+        "CVE-2026-61500"
+      ],
+      "removed": []
+    },
+    "outcome": "imported",
+    "previous": "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89",
+    "queue_id": 8,
+    "snapshot": "26b4900f07b1db32af2e03c6d9171f92706a29959d56b3521776801a2086d8b4",
+    "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json"
+  },
+  "status": {
+    "history": [
+      [
+        7,
+        1,
+        "unchanged",
+        null,
+        "af9f6e6d370e2943db8bafb5e55b9c41043d7ed544b3d47293ecfaf8c03ecc89"
+      ],
+      [
+        8,
+        1,
+        "imported",
+        null,
+        "26b4900f07b1db32af2e03c6d9171f92706a29959d56b3521776801a2086d8b4"
+      ]
+    ],
+    "queue": [
+      [
+        7,
+        "done",
+        1
+      ],
+      [
+        8,
+        "done",
+        1
+      ]
+    ]
+  },
+  "checkpoint_replay_equal": true,
+  "report_replay_equal": true,
+  "outcome": "success"
+}
