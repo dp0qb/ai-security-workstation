@@ -11,3 +11,9 @@
 - 来源：项目所有者登录 HackerOne 后核实并确认。身份、18 岁年龄检查及 WordPress 试用报告资格已确认，不再重复核查。
 - 页面要求过去一年 Signal ≥ 1.0。目前个人 Signal 尚未计算（需要 3 份已关闭报告），不等于达到正式门槛；页面当前允许使用 trial report。WP-CLI 官方源码为 In scope / Eligible。
 - 试用机会有限。不将加固建议、普通缺陷或证据不足的异常作为试用提交。任何拟提交发现须有实际安全影响及可核查证据，经独立复核及专业人工验证，并交由所有者最终审核；未经审核不提交。参与资格不构成真实资产测试授权，不重试或绕过此前的安全中止。
+
+## WP-CLI 3.0.0：区分当前版本与 2.12.0 实验记录
+
+- [上游 12 月 1 日发布说明](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/)及 GitHub 官方标签核对：`wp-cli/wp-cli` v3.0.0 源码固定提交为 `68f81d13ca62e9004e2b296a9a624bbea8e5f5cf`。公开文档确认默认执行上下文从 `cli` 改为 `auto`，SQLite 支持内建，自更新必须校验 SHA-512。2.12.0 的 SQLite、配置和上下文实验保留原结论，不外推到 3.0.0。
+- [旧版 Composer 清单](https://github.com/wp-cli/wp-cli-bundle/blob/v2.12.0/composer.json)的 `wp-cli/package-command` 位于 `require`；[新版固定清单](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/composer.json)将它移到 `require-dev`。发布说明确认官方 Phar 仍含 `wp package`，并另起 Composer 子进程。后续复用证据时分别记录 Phar 与 Composer 安装方式，不假设命令集或执行边界一致。
+- [官方发布附件](https://github.com/wp-cli/wp-cli/releases/expanded_assets/v3.0.0)列出版本化 Phar、分离签名与 SHA-512 校验文件。页面列出的 Phar SHA-256 为 `c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99`。仅核对公开发布记录和固定源码；本轮未实测发布物字节、验证 GPG 签名或运行新版，无新增漏洞结论，无账户复查。
