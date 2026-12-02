@@ -1,0 +1,37 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 1978,
+    "sha256": "142175f5b8bffde0e00ee6d163889051336d65daaf23e0e90d8e837fee6ac530"
+  },
+  {
+    "path": "accounting.js",
+    "bytes": 13475,
+    "sha256": "f6fea1ae6e92a1e7a6b6682fc38d3fed6d951af6e86c221ee7b750acfbf99890"
+  },
+  {
+    "path": "cases.cjs",
+    "bytes": 729,
+    "sha256": "f3e54592062f26ae4d884395e4ad8b8d519dd2e67fcc1a0024dc765113dab2c9"
+  },
+  {
+    "path": "exit.log",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "provenance.log",
+    "bytes": 197,
+    "sha256": "f69580383e0a1cf83f6fc3c7aa796ce70a5a81239bf9a5faf06979f3ccafbc56"
+  },
+  {
+    "path": "stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "stdout.log",
+    "bytes": 652,
+    "sha256": "824640a9fd33dee3e4dfd6ac368d4f0eee16e2e39460104bbe377c9fbb677342"
+  }
+]
