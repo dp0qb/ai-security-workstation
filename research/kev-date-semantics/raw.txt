@@ -1,0 +1,257 @@
+Synthetic fixture; all source links simulated. No network access.
+{"argv": ["kev_digest.py", "--db", "sample.db", "enqueue", "--public", "current"], "stdout": "{\"outcome\":\"pending\",\"queue_id\":1}\n", "stderr": "", "exit": 0}
+{"argv": ["kev_digest.py", "--db", "sample.db", "run"], "stdout": "{\"attempt\":1,\"changed\":0,\"count\":2,\"new\":2,\"outcome\":\"imported\",\"provenance\":{\"catalog_version\":\"2099.01.02\",\"fetched_utc\":\"2099-01-03T01:00:00.000000+00:00\",\"raw_sha256\":\"42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519\",\"released_utc\":\"2099-01-02T18:00:00.000000+00:00\",\"snapshot\":\"42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415\",\"source\":\"https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json\",\"source_count\":3},\"queue_id\":1,\"removed\":0,\"snapshot\":\"42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415\"}\n", "stderr": "", "exit": 0}
+{"argv": ["kev_digest.py", "--db", "sample.db", "checkpoint", "--output", "proof.json"], "stdout": "{\"outcome\":\"written\"}\n", "stderr": "", "exit": 0}
+UTC 2099-01-19T18:00:00+00:00 local 2099-01-19T18:00:00+00:00
+{"argv": ["kev_digest.py", "--db", "sample.db", "report", "1", "--output", "digest.md"], "stdout": "{\"outcome\":\"written\"}\n", "stderr": "", "exit": 0}
+{"argv": ["patch_decisions.py", "--catalog", "catalog.json", "--checkpoint", "proof.json", "--output", "decisions.md"], "stdout": "", "stderr": "", "exit": 0}
+digest.md 7627be13953bcebb1d2c591b0e77c35d962e68dbaeff991c05e6e0cc0c16199a
+# CISA KEV 公告修補摘要
+
+- 佇列編號：1
+- CISA 目錄版本：2099.01.02
+- 發布時間（UTC）：2099-01-02T18:00:00.000000+00:00
+- 擷取時間（UTC）：2099-01-03T01:00:00.000000+00:00
+- 來源檔案 SHA-256：`42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`
+- 資料來源：https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json
+- 前次目錄：`無`（0 筆）
+- 本次目錄：`42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415`（2 筆）
+- 新增 2 筆，變更 0 筆，移除 0 筆。
+
+本摘要僅描述 CISA KEV 目錄。實際資產是否受影響、是否遭利用及修補狀態均未評估。
+
+請由資產管理人員在核准流程內確認適用版本，依供應商指引安排更新或緩解措施，並驗證修補結果。目錄期限供排程參考。目錄移除僅表示本次資料中無該項目，請先確認修補狀態再結案。
+
+## 新增
+
+- `CVE-2099-1001` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+- `CVE-2099-1002` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+
+## 變更
+
+無。
+
+## 移除
+
+無。
+decisions.md 091daf74e5bd517003963fc05c2308d401643b2ae2811978a777c77c6e5fa602
+# 中文修補決策包｜合成資產試閱
+
+適用對象為小型 IT 與 MSP 團隊。資產名稱均為合成資料，供值班人員演練分派及變更排程。
+
+- CISA KEV 版本 2099.01.02，發布於 2099-01-02T18:00:00.000000+00:00，擷取於 2099-01-03T01:00:00.000000+00:00（UTC）。
+- 來源共 2 個 CVE。[CISA 目錄](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [本次來源 JSON](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json)
+- 來源檔案 SHA-256 `42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`。
+
+## 值班處理順序
+
+先確認標記「優先確認」的項目。排序依 CISA 是否已知勒索軟體活動使用、目錄期限、CVE 編號。已知勒索軟體活動使用僅為 CISA 標記。目錄期限供排程參考，由團隊另訂內部期限。
+
+| 處理順序 | 合成資產 | 公告證據 | 加入日／目錄期限 | 版本／適用性／修補 | 接手人與下一步 |
+| --- | --- | --- | --- | --- | --- |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1001](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1001) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1002](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1002) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+
+## 無精確名稱匹配
+
+- DEMO-郵件閘道（Fortinet／FortiMail）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-內部資料庫（Microsoft／SQL Server）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-虛擬化主機（VMware／ESXi）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+
+## 交接與結案
+
+1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。
+2. 變更負責人對適用項填寫目標版本或緩解方案、預定窗口、驗證方式與回復條件。
+3. 執行後附上版本或設定驗證證據再結案。尚無證據的項目保留待辦。
+
+本次包含 2 筆資產與 CVE 候選配對及 3 筆無匹配資產。同廠牌的其他產品、產品別名及合併列名需要人工確認。
+UTC 2099-01-20T18:00:00+00:00 local 2099-01-20T18:00:00+00:00
+{"argv": ["kev_digest.py", "--db", "sample.db", "report", "1", "--output", "digest.md"], "stdout": "{\"outcome\":\"written\"}\n", "stderr": "", "exit": 0}
+{"argv": ["patch_decisions.py", "--catalog", "catalog.json", "--checkpoint", "proof.json", "--output", "decisions.md"], "stdout": "", "stderr": "", "exit": 0}
+digest.md 7627be13953bcebb1d2c591b0e77c35d962e68dbaeff991c05e6e0cc0c16199a
+# CISA KEV 公告修補摘要
+
+- 佇列編號：1
+- CISA 目錄版本：2099.01.02
+- 發布時間（UTC）：2099-01-02T18:00:00.000000+00:00
+- 擷取時間（UTC）：2099-01-03T01:00:00.000000+00:00
+- 來源檔案 SHA-256：`42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`
+- 資料來源：https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json
+- 前次目錄：`無`（0 筆）
+- 本次目錄：`42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415`（2 筆）
+- 新增 2 筆，變更 0 筆，移除 0 筆。
+
+本摘要僅描述 CISA KEV 目錄。實際資產是否受影響、是否遭利用及修補狀態均未評估。
+
+請由資產管理人員在核准流程內確認適用版本，依供應商指引安排更新或緩解措施，並驗證修補結果。目錄期限供排程參考。目錄移除僅表示本次資料中無該項目，請先確認修補狀態再結案。
+
+## 新增
+
+- `CVE-2099-1001` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+- `CVE-2099-1002` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+
+## 變更
+
+無。
+
+## 移除
+
+無。
+decisions.md 091daf74e5bd517003963fc05c2308d401643b2ae2811978a777c77c6e5fa602
+# 中文修補決策包｜合成資產試閱
+
+適用對象為小型 IT 與 MSP 團隊。資產名稱均為合成資料，供值班人員演練分派及變更排程。
+
+- CISA KEV 版本 2099.01.02，發布於 2099-01-02T18:00:00.000000+00:00，擷取於 2099-01-03T01:00:00.000000+00:00（UTC）。
+- 來源共 2 個 CVE。[CISA 目錄](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [本次來源 JSON](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json)
+- 來源檔案 SHA-256 `42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`。
+
+## 值班處理順序
+
+先確認標記「優先確認」的項目。排序依 CISA 是否已知勒索軟體活動使用、目錄期限、CVE 編號。已知勒索軟體活動使用僅為 CISA 標記。目錄期限供排程參考，由團隊另訂內部期限。
+
+| 處理順序 | 合成資產 | 公告證據 | 加入日／目錄期限 | 版本／適用性／修補 | 接手人與下一步 |
+| --- | --- | --- | --- | --- | --- |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1001](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1001) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1002](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1002) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+
+## 無精確名稱匹配
+
+- DEMO-郵件閘道（Fortinet／FortiMail）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-內部資料庫（Microsoft／SQL Server）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-虛擬化主機（VMware／ESXi）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+
+## 交接與結案
+
+1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。
+2. 變更負責人對適用項填寫目標版本或緩解方案、預定窗口、驗證方式與回復條件。
+3. 執行後附上版本或設定驗證證據再結案。尚無證據的項目保留待辦。
+
+本次包含 2 筆資產與 CVE 候選配對及 3 筆無匹配資產。同廠牌的其他產品、產品別名及合併列名需要人工確認。
+UTC 2099-01-21T18:00:00+00:00 local 2099-01-21T18:00:00+00:00
+{"argv": ["kev_digest.py", "--db", "sample.db", "report", "1", "--output", "digest.md"], "stdout": "{\"outcome\":\"written\"}\n", "stderr": "", "exit": 0}
+{"argv": ["patch_decisions.py", "--catalog", "catalog.json", "--checkpoint", "proof.json", "--output", "decisions.md"], "stdout": "", "stderr": "", "exit": 0}
+digest.md 7627be13953bcebb1d2c591b0e77c35d962e68dbaeff991c05e6e0cc0c16199a
+# CISA KEV 公告修補摘要
+
+- 佇列編號：1
+- CISA 目錄版本：2099.01.02
+- 發布時間（UTC）：2099-01-02T18:00:00.000000+00:00
+- 擷取時間（UTC）：2099-01-03T01:00:00.000000+00:00
+- 來源檔案 SHA-256：`42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`
+- 資料來源：https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json
+- 前次目錄：`無`（0 筆）
+- 本次目錄：`42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415`（2 筆）
+- 新增 2 筆，變更 0 筆，移除 0 筆。
+
+本摘要僅描述 CISA KEV 目錄。實際資產是否受影響、是否遭利用及修補狀態均未評估。
+
+請由資產管理人員在核准流程內確認適用版本，依供應商指引安排更新或緩解措施，並驗證修補結果。目錄期限供排程參考。目錄移除僅表示本次資料中無該項目，請先確認修補狀態再結案。
+
+## 新增
+
+- `CVE-2099-1001` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+- `CVE-2099-1002` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+
+## 變更
+
+無。
+
+## 移除
+
+無。
+decisions.md 091daf74e5bd517003963fc05c2308d401643b2ae2811978a777c77c6e5fa602
+# 中文修補決策包｜合成資產試閱
+
+適用對象為小型 IT 與 MSP 團隊。資產名稱均為合成資料，供值班人員演練分派及變更排程。
+
+- CISA KEV 版本 2099.01.02，發布於 2099-01-02T18:00:00.000000+00:00，擷取於 2099-01-03T01:00:00.000000+00:00（UTC）。
+- 來源共 2 個 CVE。[CISA 目錄](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [本次來源 JSON](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json)
+- 來源檔案 SHA-256 `42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`。
+
+## 值班處理順序
+
+先確認標記「優先確認」的項目。排序依 CISA 是否已知勒索軟體活動使用、目錄期限、CVE 編號。已知勒索軟體活動使用僅為 CISA 標記。目錄期限供排程參考，由團隊另訂內部期限。
+
+| 處理順序 | 合成資產 | 公告證據 | 加入日／目錄期限 | 版本／適用性／修補 | 接手人與下一步 |
+| --- | --- | --- | --- | --- | --- |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1001](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1001) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1002](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1002) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+
+## 無精確名稱匹配
+
+- DEMO-郵件閘道（Fortinet／FortiMail）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-內部資料庫（Microsoft／SQL Server）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-虛擬化主機（VMware／ESXi）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+
+## 交接與結案
+
+1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。
+2. 變更負責人對適用項填寫目標版本或緩解方案、預定窗口、驗證方式與回復條件。
+3. 執行後附上版本或設定驗證證據再結案。尚無證據的項目保留待辦。
+
+本次包含 2 筆資產與 CVE 候選配對及 3 筆無匹配資產。同廠牌的其他產品、產品別名及合併列名需要人工確認。
+UTC 2099-01-19T18:00:00+00:00 local 2099-01-20T02:00:00+08:00
+{"argv": ["kev_digest.py", "--db", "sample.db", "report", "1", "--output", "digest.md"], "stdout": "{\"outcome\":\"written\"}\n", "stderr": "", "exit": 0}
+{"argv": ["patch_decisions.py", "--catalog", "catalog.json", "--checkpoint", "proof.json", "--output", "decisions.md"], "stdout": "", "stderr": "", "exit": 0}
+digest.md 7627be13953bcebb1d2c591b0e77c35d962e68dbaeff991c05e6e0cc0c16199a
+# CISA KEV 公告修補摘要
+
+- 佇列編號：1
+- CISA 目錄版本：2099.01.02
+- 發布時間（UTC）：2099-01-02T18:00:00.000000+00:00
+- 擷取時間（UTC）：2099-01-03T01:00:00.000000+00:00
+- 來源檔案 SHA-256：`42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`
+- 資料來源：https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json
+- 前次目錄：`無`（0 筆）
+- 本次目錄：`42794fae4fb7b71fa5ce09d4abd8b38297ce240e18c3a0c68ee8433c2ba4f415`（2 筆）
+- 新增 2 筆，變更 0 筆，移除 0 筆。
+
+本摘要僅描述 CISA KEV 目錄。實際資產是否受影響、是否遭利用及修補狀態均未評估。
+
+請由資產管理人員在核准流程內確認適用版本，依供應商指引安排更新或緩解措施，並驗證修補結果。目錄期限供排程參考。目錄移除僅表示本次資料中無該項目，請先確認修補狀態再結案。
+
+## 新增
+
+- `CVE-2099-1001` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+- `CVE-2099-1002` · 目錄修補期限 2099-01-20 · 勒索軟體活動使用情形：未知
+
+## 變更
+
+無。
+
+## 移除
+
+無。
+decisions.md 091daf74e5bd517003963fc05c2308d401643b2ae2811978a777c77c6e5fa602
+# 中文修補決策包｜合成資產試閱
+
+適用對象為小型 IT 與 MSP 團隊。資產名稱均為合成資料，供值班人員演練分派及變更排程。
+
+- CISA KEV 版本 2099.01.02，發布於 2099-01-02T18:00:00.000000+00:00，擷取於 2099-01-03T01:00:00.000000+00:00（UTC）。
+- 來源共 2 個 CVE。[CISA 目錄](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) · [本次來源 JSON](https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json)
+- 來源檔案 SHA-256 `42c066904ee1327cc6a7832e727ae44c198fff0af0c32e6e1cb1551fdc611519`。
+
+## 值班處理順序
+
+先確認標記「優先確認」的項目。排序依 CISA 是否已知勒索軟體活動使用、目錄期限、CVE 編號。已知勒索軟體活動使用僅為 CISA 標記。目錄期限供排程參考，由團隊另訂內部期限。
+
+| 處理順序 | 合成資產 | 公告證據 | 加入日／目錄期限 | 版本／適用性／修補 | 接手人與下一步 |
+| --- | --- | --- | --- | --- | --- |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1001](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1001) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+| 排入確認 | DEMO-工單系統 | [CVE-2099-1002](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2099-1002) | 2099-01-01／2099-01-20 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |
+
+## 無精確名稱匹配
+
+- DEMO-郵件閘道（Fortinet／FortiMail）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-內部資料庫（Microsoft／SQL Server）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+- DEMO-虛擬化主機（VMware／ESXi）待資產負責人確認正式名稱。版本、適用性與修補均未評估。
+
+## 交接與結案
+
+1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。
+2. 變更負責人對適用項填寫目標版本或緩解方案、預定窗口、驗證方式與回復條件。
+3. 執行後附上版本或設定驗證證據再結案。尚無證據的項目保留待辦。
+
+本次包含 2 筆資產與 CVE 候選配對及 3 筆無匹配資產。同廠牌的其他產品、產品別名及合併列名需要人工確認。
+PASS: both complete report files identical across four runs
