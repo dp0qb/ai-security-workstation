@@ -1853,22 +1853,24 @@
     {
       "task_id": "httpx-owned-app-response-contract-20261202",
       "kind": "independent_defensive_application_integration",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b1036d5-146c-83ec-8f3b-2025a85ed012",
+        "platform_turn_id": "01a23756-4329-7140-92fa-e505d024f989",
+        "task_link": "https://chatgpt.com/c/6b1036d5-146c-83ec-8f3b-2025a85ed012"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T15:18:10.660Z",
+      "started_at": "2026-12-02T15:18:50.000Z",
+      "last_progress_at": "2026-12-02T15:19:03.259Z",
       "deadline_at": "2026-12-02T16:18:10.660Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "cec0c30d8446a6f81b6e25fad98fc0ded6a6f5eb"
       },
       "finish_condition": "Actual owned in-process app and HTTPX normal integration; compare operator outcomes and persistent job state when 202, 200 and ordinary unavailable occur.",
       "next": "Check original task, archive, and decide whether any demonstrated issue merits further work.",
       "retry_policy": "Do not duplicate or re-run a platform stop.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23756-4329-7140-92fa-e505d024f989"
     }
   ]
 }
