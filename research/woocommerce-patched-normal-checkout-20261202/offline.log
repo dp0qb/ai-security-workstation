@@ -1,0 +1,4 @@
+PASS static upstream provider row: allowed origin 'allowed', 'none', true, true
+PASS static upstream provider row: unknown origin valid token 'unknown', 'valid', true, false
+PASS static packaged credential guard and token/origin condition
+Official test file SHA-256: 423a597882076f7745971434c73305a9bc6a18b7981c62b9296371f334b53691

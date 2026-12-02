@@ -1,0 +1,62 @@
+[
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/README.md",
+    "bytes": 2462,
+    "sha256": "487eb5ec40ee576b2e01ee088a69280bad13272a10829d7b4fffc6abc156b5a9"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/db-image.log",
+    "bytes": 1296,
+    "sha256": "60561048066b067caf2cde30e439c4ab46ccf68860fac2a6dfdbd63051b91a6e"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/elapsed.log",
+    "bytes": 75,
+    "sha256": "4564315c9561d72100eae2564e9ec01bf3a1c0474a80ae0e176f35e6fc1b56ca"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/fixture-check.sh",
+    "bytes": 202,
+    "sha256": "14681822298458d3c5eaa3d413889429212965461005f8a1b24416debdfc24e7"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/fixture.log",
+    "bytes": 4352,
+    "sha256": "d6a3279a523a74eb930deabeb79cb190703c1d0611ed8ce8f056d4b30df59e4e"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/limits.log",
+    "bytes": 483,
+    "sha256": "67e52f0773142677b3c31565641efa1d287ef89e7d4b8c6a2694483e120d4f36"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/limits.sh",
+    "bytes": 253,
+    "sha256": "e4034685c9587a1e488ec9203a0eb1ffebad229263ca5b8cfe47806a5333dcfe"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/offline.log",
+    "bytes": 332,
+    "sha256": "0d629fe6d940deca814e8bd85f3a5c76ae968fd78feeba946ff534b4535d19b2"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/offline.py",
+    "bytes": 910,
+    "sha256": "832aa79c97f96a1e02126c99fee60ad91ec084c399381626c19daf9671180b1a"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/package.err",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/source-check.sh",
+    "bytes": 1043,
+    "sha256": "9d84e31f324b1ffb51c1a56292e91463d5feb3dff607c3b1c3ba3b8f7e611bc2"
+  },
+  {
+    "path": "research/woocommerce-patched-normal-checkout-20261202/source.log",
+    "bytes": 1148,
+    "sha256": "5868e00b2c25918b9c91c395e83d4257596470c94739a32ef8739ae24bd64667"
+  }
+]
