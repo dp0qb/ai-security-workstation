@@ -17,3 +17,9 @@
 **门槛和资料：** 未在上述七个付费方向中核实 Signal 为 Off；0.0 和 −1.0 都不是 Off。现有身份与年龄确认不变；不打开其他项目提交页，不假定试用配额或实际个人资格。值低于门槛的试用规则可能共享额度，详见[平台官方说明](https://docs.hackerone.com/en/articles/8505319-signal-requirements)。第三方 AI 仅用公开政策、官方已发布修补材料或自造数据。项目规则中的复现要求是人类审核/提交标准，不是本站代做漏洞利用或外测的授权。
 
 **第一项独立防御核对（文档，已完成）：** [WooCommerce 11.3.1 公告](https://developer.woocommerce.com/2026/11/19/woocommerce-11-3-1/)把带凭据的跨源 Store API 请求和不使用浏览器登录 Cookie 的购物车令牌路径区别对待；前者的新要求不能机械套到后者。[测试文档](https://developer.woocommerce.com/docs/contribution/testing/)把 PHP 单测与 Playwright 的 API / E2E 回归分开。故下一项只对已经修补的版本，用自造店铺数据做本地正常业务回归，独立记录登录购物和非登录购物路径；不运行旧漏洞路径、不启用真支付或邮件。尚未部署、运行或发现新漏洞。每个方向先限定一个问题；无法形成可核查的防御证据，记录原因并切换，不为单一项目重复版本/摘要核验。
+
+### WooCommerce：最小回归输入与证据类型
+
+[11.3.1 官方发行附件](https://github.com/woocommerce/woocommerce/releases/expanded_assets/11.3.1)有单独的可安装 `woocommerce.zip`（页面约 16.1 MB，公布 SHA-256：`8fe15ed36796eefd8aebc84363520ea10b95e034071353ba3e4773333f09f278`），不是源码 ZIP。本轮确认的是附件记录，未下载后复算。该补丁的[固定插件头](https://github.com/woocommerce/woocommerce/blob/89153b67a27a0bcbf983d4ffd020a86f90e493ec/plugins/woocommerce/woocommerce.php)标 WordPress ≥ 7.0、PHP ≥ 7.4。若有现成的一次性 WordPress + MySQL/MariaDB 环境，用固定官方插件包即可，不为单个正常流程重建 Node/pnpm 全量编译环境，也不把此前 SQLite 结果当作 WooCommerce 结果。[上游完整 E2E 配置](https://github.com/woocommerce/woocommerce/blob/89153b67a27a0bcbf983d4ffd020a86f90e493ec/plugins/woocommerce/.wp-env.e2e.json)包含未固定的核心与扩展输入，本次不直接照搬。
+
+[Playwright APIRequestContext](https://playwright.dev/docs/api/class-apirequestcontext)可与浏览器上下文共用 Cookie，但仍是独立 HTTP 客户端；它的结果只能支持服务端结论，不能代替真实页面的浏览器观测。未开始运行时实验或改变项目状态。后续若要部署，先确认所用版本仍受支持且已修补；11.3.1 是这份公开补丁证据的固定参考，不声称是最新发布。
