@@ -1,0 +1,71 @@
+{
+  "root": "httpx",
+  "required": [
+    "anyio",
+    "certifi",
+    "h11",
+    "httpcore",
+    "httpx",
+    "idna",
+    "typing-extensions"
+  ],
+  "edges": [
+    {
+      "parent": "httpx",
+      "requirement": "anyio",
+      "child": "anyio",
+      "installed": "4.14.2",
+      "status": "satisfied"
+    },
+    {
+      "parent": "httpx",
+      "requirement": "certifi",
+      "child": "certifi",
+      "installed": "2026.10.19",
+      "status": "satisfied"
+    },
+    {
+      "parent": "httpx",
+      "requirement": "httpcore==1.*",
+      "child": "httpcore",
+      "installed": "1.0.9",
+      "status": "satisfied"
+    },
+    {
+      "parent": "httpx",
+      "requirement": "idna",
+      "child": "idna",
+      "installed": "3.18",
+      "status": "satisfied"
+    },
+    {
+      "parent": "anyio",
+      "requirement": "idna>=2.8",
+      "child": "idna",
+      "installed": "3.18",
+      "status": "satisfied"
+    },
+    {
+      "parent": "anyio",
+      "requirement": "typing_extensions>=4.5; python_version < \"3.13\"",
+      "child": "typing-extensions",
+      "installed": "4.16.0",
+      "status": "satisfied"
+    },
+    {
+      "parent": "httpcore",
+      "requirement": "certifi",
+      "child": "certifi",
+      "installed": "2026.10.19",
+      "status": "satisfied"
+    },
+    {
+      "parent": "httpcore",
+      "requirement": "h11>=0.16",
+      "child": "h11",
+      "installed": "0.16.0",
+      "status": "satisfied"
+    }
+  ],
+  "problems": []
+}
