@@ -1,0 +1,23 @@
+{
+  "facts": [
+    {
+      "classification": "approved_public",
+      "fact": {
+        "fact_id": "F-01",
+        "statement": "The fictional reading room offered Sunday access.",
+        "source": "Fictional library bulletin, paragraph 2",
+        "conditions": [
+          "Pilot month only",
+          "Registered readers only"
+        ]
+      }
+    },
+    {
+      "raw_evidence": "SAMPLE-GREEN"
+    }
+  ],
+  "internal_id": "SAMPLE-BLUE",
+  "raw_evidence": [
+    "SAMPLE-GREEN"
+  ]
+}

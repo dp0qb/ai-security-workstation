@@ -1,0 +1,47 @@
+[
+  {
+    "case": "normal",
+    "command": "python3 -I export.py normal.json approved.json",
+    "exit": 0
+  },
+  {
+    "case": "repeat",
+    "command": "python3 -I export.py normal.json approved.json",
+    "exit": 0
+  },
+  {
+    "case": "unknown",
+    "command": "python3 -I export.py unknown.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "unknown-nested",
+    "command": "python3 -I export.py unknown-nested.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "internal",
+    "command": "python3 -I export.py internal.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "late-raw",
+    "command": "python3 -I export.py late-raw.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "unapproved-text",
+    "command": "python3 -I export.py unapproved-text.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "missing",
+    "command": "python3 -I export.py missing.json approved.json",
+    "exit": 2
+  },
+  {
+    "case": "partial",
+    "command": "python3 -I export.py partial.json approved.json",
+    "exit": 2
+  }
+]

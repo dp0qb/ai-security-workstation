@@ -1,0 +1,11 @@
+[
+  {
+    "fact_id": "F-01",
+    "statement": "The fictional reading room offered Sunday access.",
+    "source": "Fictional library bulletin, paragraph 2",
+    "conditions": [
+      "Pilot month only",
+      "Registered readers only"
+    ]
+  }
+]
