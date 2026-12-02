@@ -1609,24 +1609,51 @@
     {
       "task_id": "npm-release-contents-dry-run-20261202",
       "kind": "independent_defensive_build_artifact_control",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b102556-392c-83ec-8765-e16e3b01103d",
         "platform_turn_id": "01a23711-ec17-75eb-8fcf-988436f13127",
         "task_link": "https://chatgpt.com/c/6b102556-392c-83ec-8765-e16e3b01103d"
       },
       "started_at": "2026-12-02T14:04:11.000Z",
-      "last_progress_at": "2026-12-02T14:04:20.602Z",
+      "last_progress_at": "2026-12-02T14:07:43.000Z",
       "deadline_at": "2026-12-02T15:03:37.527Z",
-      "stage": "Native turn inProgress",
+      "stage": "Native completed; three npm dry-run file lists and exit records archived.",
       "checkpoint": {
-        "research_commit": "1dd8eb6f8c8036380f12637cf079e13ec3ba8f86"
+        "research_commit": "1dd8eb6f8c8036380f12637cf079e13ec3ba8f86",
+        "archive_commit": "9f5c8d8629029c6bbcab8808f202dc5124f2fe5e",
+        "archive_path": "research/npm-release-contents-dry-run-20261202"
       },
       "finish_condition": "Execute npm native local pack dry-run and compare declared file surface, ignore rules, and benign required distribution files.",
-      "next": "Read original worker and archive raw manifest and exit codes.",
+      "next": "Closed; retain rule for npm file list; move to Node local capability controls.",
       "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
       "notice_required": false,
-      "execution_id": "01a23711-ec17-75eb-8fcf-988436f13127"
+      "execution_id": "01a23711-ec17-75eb-8fcf-988436f13127",
+      "result": {
+        "platform_duration_ms": 211583,
+        "npm_runs_passed": 3,
+        "actual_registry_publication": false
+      }
+    },
+    {
+      "task_id": "node-permission-evidence-export-20261202",
+      "kind": "independent_defensive_app_control",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T14:08:09.514Z",
+      "deadline_at": "2026-12-02T15:08:09.514Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "1be92f4c5112e6d1f91ff140aa75f4a3434b349d"
+      },
+      "finish_condition": "Actual local Node process full normal export and documented allow/deny business observations, no sandbox bypass testing.",
+      "next": "Verify original runtime and ship supported configuration as a study only.",
+      "retry_policy": "Do not duplicate or bypass platform stops.",
+      "notice_required": false
     }
   ]
 }
