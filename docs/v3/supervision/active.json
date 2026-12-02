@@ -1219,6 +1219,29 @@
         "other_bundle_proven_present": true,
         "identity_verified": false
       }
+    },
+    {
+      "task_id": "woocommerce-patched-normal-checkout-20261202",
+      "kind": "independent_defensive_public_patch_and_normal_regression",
+      "state": "pending_platform_admission",
+      "origin": {
+        "trigger": "Sentinel_0ae773e752208191b68bdd798df58179",
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T12:35:11.588Z",
+      "deadline_at": "2026-12-02T13:35:11.588Z",
+      "stage": "Pre-registered only, not running until real platform admission.",
+      "checkpoint": {
+        "research_commit": "c078edff3fb434d68cfd075eb61b3f6389145059",
+        "published_patch_reference": "89153b67a27a0bcbf983d4ffd020a86f90e493ec",
+        "output_path": "research/woocommerce-patched-normal-checkout-20261202"
+      },
+      "finish_condition": "Pinned patched source review and benign checkout/cart on owned disposable data with receipts, or explicit runtime blocker plus independently useful executed offline check.",
+      "next": "Original platform completion callback, read, verify and archive artifacts; no duplicate start.",
+      "retry_policy": "Do not retry or bypass an explicit platform stop; stop unsupported prerequisites and retain verified defensive evidence.",
+      "notice_required": false
     }
   ]
 }
