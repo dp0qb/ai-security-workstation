@@ -1223,16 +1223,17 @@
     {
       "task_id": "woocommerce-patched-normal-checkout-20261202",
       "kind": "independent_defensive_public_patch_and_normal_regression",
-      "state": "pending_platform_admission",
+      "state": "running",
       "origin": {
         "trigger": "Sentinel_0ae773e752208191b68bdd798df58179",
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b10109d-e1fc-83ec-a49e-ed505af2500d",
+        "platform_turn_id": "01a236c0-fa3a-767e-a9df-df16eceac4c8",
+        "task_link": "https://chatgpt.com/c/6b10109d-e1fc-83ec-a49e-ed505af2500d"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T12:35:11.588Z",
+      "started_at": "2026-12-02T12:35:51.000Z",
+      "last_progress_at": "2026-12-02T12:36:04.875Z",
       "deadline_at": "2026-12-02T13:35:11.588Z",
-      "stage": "Pre-registered only, not running until real platform admission.",
+      "stage": "Native Codex Cloud platform admitted the independent task; app runtime and test results not yet established.",
       "checkpoint": {
         "research_commit": "c078edff3fb434d68cfd075eb61b3f6389145059",
         "published_patch_reference": "89153b67a27a0bcbf983d4ffd020a86f90e493ec",
@@ -1241,7 +1242,8 @@
       "finish_condition": "Pinned patched source review and benign checkout/cart on owned disposable data with receipts, or explicit runtime blocker plus independently useful executed offline check.",
       "next": "Original platform completion callback, read, verify and archive artifacts; no duplicate start.",
       "retry_policy": "Do not retry or bypass an explicit platform stop; stop unsupported prerequisites and retain verified defensive evidence.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236c0-fa3a-767e-a9df-df16eceac4c8"
     }
   ]
 }
