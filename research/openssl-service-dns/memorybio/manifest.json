@@ -1,0 +1,27 @@
+[
+  {
+    "path": "research/openssl-service-dns/memorybio/run.py",
+    "bytes": 4720,
+    "sha256": "31180ea4c03b5261a4faa9dd126ce66188f82af27b7f9665fc4986a5af9178b2"
+  },
+  {
+    "path": "research/openssl-service-dns/memorybio/README.md",
+    "bytes": 1312,
+    "sha256": "48706c13073e28f3bd25b512652694fbcb0ae07b9f36e3765e4237772d5d71ee"
+  },
+  {
+    "path": "research/openssl-service-dns/memorybio/stdout.jsonl",
+    "bytes": 2465,
+    "sha256": "ba2cf07357248411b8ba3ed2e6a17ffe1f9e6b2704c3d1ff03059a2d518583e6"
+  },
+  {
+    "path": "research/openssl-service-dns/memorybio/stderr.txt",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "research/openssl-service-dns/memorybio/exit.txt",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+]
