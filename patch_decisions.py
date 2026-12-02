@@ -77,7 +77,10 @@ def historical_row(asset, fact):
             or asset.get("update_completed", True) is not True or completion.get("completed") is not True
             or any(completion.get(k) != v for k, v in expected.items())):
         return f"待核實：核對對應本次安裝及廠商必要更新步驟的完成記錄（{basis}）。"
-    return f"已達此歷史公告下限（{basis}，完成記錄 {completion['record']}）。"
+    result = f"受檢安裝已達此歷史公告下限（{basis}，完成記錄 {completion['record']}）。"
+    if asset.get("inventory_complete") is not True:
+        result += "清冊完整性未證實，其他安裝待核實。"
+    return result
 
 
 def render(raw, checkpoint, inventory, *, evidence=False):

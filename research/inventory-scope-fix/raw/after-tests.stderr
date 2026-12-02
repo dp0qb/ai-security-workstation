@@ -1,0 +1,8 @@
+test_empty_file_argument_fails_without_queueing (test_live_pilot.LivePilot.test_empty_file_argument_fails_without_queueing) ... ok
+test_new_release_matching_and_tampered_bytes (test_live_pilot.LivePilot.test_new_release_matching_and_tampered_bytes) ... ok
+test_release_guard_survives_restore_and_preserves_last_good (test_live_pilot.LivePilot.test_release_guard_survives_restore_and_preserves_last_good) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.120s
+
+OK
