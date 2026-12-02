@@ -1977,24 +1977,52 @@
     {
       "task_id": "idna-config-normalization-20261202",
       "kind": "independent_defensive_runtime_dependency_behavior",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b103ee0-0388-83ec-a24c-5531ff029012",
         "platform_turn_id": "01a23775-ac33-72e8-8eed-f91f86f641db",
         "task_link": "https://chatgpt.com/c/6b103ee0-0388-83ec-a24c-5531ff029012"
       },
       "started_at": "2026-12-02T15:53:09.000Z",
-      "last_progress_at": "2026-12-02T15:53:20.823Z",
+      "last_progress_at": "2026-12-02T15:56:23.000Z",
       "deadline_at": "2026-12-02T16:52:31.179Z",
-      "stage": "Native turn inProgress",
+      "stage": "Six ordinary name cases confirmed on installed idna 3.18, no network.",
       "checkpoint": {
-        "research_commit": "a6fc9d9bcb8ca1453b7d40bbd33ceb064e5734a8"
+        "research_commit": "a6fc9d9bcb8ca1453b7d40bbd33ceb064e5734a8",
+        "archive_commit": "e184b2df86bf348ec7a03e471455fd231b836d22",
+        "archive_path": "research/idna-config"
       },
       "finish_condition": "Actually execute maintained IDNA package and runtime codecs in ordinary local configuration cases and report interoperability implications.",
-      "next": "Read original and archive. No target access or spoofing exercise.",
+      "next": "Close codec analysis; no TLS or DNS follow-on needed.",
       "retry_policy": "No duplicates or retry of platform stops.",
       "notice_required": false,
-      "execution_id": "01a23775-ac33-72e8-8eed-f91f86f641db"
+      "execution_id": "01a23775-ac33-72e8-8eed-f91f86f641db",
+      "result": {
+        "platform_duration_ms": 193873,
+        "ordinary_names": 6,
+        "real_network": false
+      }
+    },
+    {
+      "task_id": "woocommerce-node-component-20261202",
+      "kind": "independent_defensive_open_source_application_component",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:56:59.331Z",
+      "deadline_at": "2026-12-02T16:56:59.331Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "98e84253931f76b6cf0fd1aaf6dd4f8a527185ad",
+        "published_historical_woo_commit": "89153b67a27a0bcbf983d4ffd020a86f90e493ec"
+      },
+      "finish_condition": "Find a real released WooCommerce public JS component with a normal business invariant runnable in existing Node; execute directly using official unmodified source/built artifact, without deploy.",
+      "next": "Keep whole-app runtime blocked; independent JS only. Read actual outcome.",
+      "retry_policy": "No Docker or PHP install retries; no platform-stop bypass.",
+      "notice_required": false
     }
   ]
 }
