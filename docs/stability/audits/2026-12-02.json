@@ -1,0 +1,64 @@
+{
+  "date_asia_taipei": "2026-12-02",
+  "scheduled_for": "2026-12-02T10:00:00Z",
+  "verdict": "pass",
+  "scope": "Formal collection and durable publication evidence. Full unattended publishing is a separate unverified capability.",
+  "consecutive_days": 1,
+  "required_days": 7,
+  "earliest_possible_seventh_day": "2026-12-08",
+  "proof": {
+    "run_id": "kev-2026-12-02",
+    "formal_state": "03f875672c1f59129bca9ca04f816e4893cfbd4d",
+    "previous_state": "d5feae462fc6ff52e021954a81f73d751dbbe837",
+    "current_remote_tip_matches": true,
+    "one_commit_and_three_paths": true,
+    "previous_snapshot_preserved": true,
+    "approved_code": "d33bd7ae2f11d10ea9aed4661bc4a79613f88d96",
+    "approved_tree": "528bf0496bef284ad2ad1cb399c734e7b1351af3",
+    "collector_source": {
+      "bytes": 34580,
+      "sha256": "ed5d465164f6ae1591947644572a2191c5c741d5cedcb6a8880e89c13e3b2066"
+    },
+    "producer_handoff": "7921c963092647fc369dbe5e0271b606583cd2f4",
+    "thread_id": "6b0f60ca-dcf4-83ec-b88c-1e2af9481089",
+    "turn_id": "01a23412-305b-75c2-a6f3-9a38f10e61b9",
+    "source": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+    "fetched_utc": "2026-12-02T00:06:53.428211+00:00",
+    "catalog": "2026.11.30",
+    "counts": {
+      "total": 1810,
+      "new": 2,
+      "changed": 0,
+      "removed": 0
+    },
+    "run_exit": 0,
+    "successful_command_steps": 9,
+    "original_stdout_stderr_files_independently_hash_verified": 18,
+    "total_command_seconds": 1.4819596229999945,
+    "queue_id": 8,
+    "queue_attempt": 1,
+    "manifest": {
+      "bytes": 4372,
+      "sha256": "f5c7cb8903fa2a768d75a43b0905499dd0e59221cb7f3be438001a652f50db39"
+    },
+    "checkpoint": {
+      "bytes": 598858,
+      "sha256": "db41b6e657b38b79174a0c7a2f3e022b1c7279f35497a151572750a9217bf5f4"
+    },
+    "report": {
+      "bytes": 1259,
+      "sha256": "5e8f8311da33213137c2ff822296a85d2fe236ccd204859a881c2a6444f0769e"
+    },
+    "staged_equals_formal_bytes": true,
+    "producer_clean_sqlite_replay_confirmed_by_receipts": true,
+    "existing_platform_quota_and_no_additional_paid_service_recorded": true
+  },
+  "limitations": {
+    "publish_approval_pause_observed": true,
+    "unattended_publication": "not_verified",
+    "formal_concurrent_writers": "not exercised; one formal write observed; duplicate/stale-write controls predeployment only",
+    "raw_official_body": "hash from matching approved collector receipts; not fetched again by auditor",
+    "replay": "reviewed original producer outputs; audit did not rerun SQLite"
+  },
+  "next": "Continue existing schedule and record whether the next production publish encounters an approval gate. No staging rerun, no rollout change, no PR #5 or #7 merge."
+}
