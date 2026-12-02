@@ -1702,22 +1702,24 @@
     {
       "task_id": "node-package-api-surface-20261202",
       "kind": "independent_defensive_application_release_regression",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b102f57-0ca8-83ec-b50f-d68bbffe2022",
+        "platform_turn_id": "01a23738-ff1a-71a8-87e4-0009e690d9bb",
+        "task_link": "https://chatgpt.com/c/6b102f57-0ca8-83ec-b50f-d68bbffe2022"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:46:23.079Z",
+      "started_at": "2026-12-02T14:46:52.000Z",
+      "last_progress_at": "2026-12-02T14:47:03.847Z",
       "deadline_at": "2026-12-02T15:46:23.079Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "beaaa02dca1147f2cc15b47f7df67d9da6e89b3a"
       },
       "finish_condition": "Node normal consumer smoke tests across its documented public package API, prove intentional surfaces are present and internal paths not exported; distinguish packing from public API.",
       "next": "Verify native run and original output.",
       "retry_policy": "Do not duplicate or bypass platform stops.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23738-ff1a-71a8-87e4-0009e690d9bb"
     }
   ]
 }
