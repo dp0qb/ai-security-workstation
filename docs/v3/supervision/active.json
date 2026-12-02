@@ -2037,24 +2037,32 @@
     {
       "task_id": "npm-spdx-policy-eval-20261202",
       "kind": "independent_defensive_supply_chain_policy_regression",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b104100-a35c-83ec-b7b0-77323b4a9005",
         "platform_turn_id": "01a2377d-fc64-74fd-b2e9-717aa1859bb4",
         "task_link": "https://chatgpt.com/c/6b104100-a35c-83ec-b7b0-77323b4a9005"
       },
       "started_at": "2026-12-02T16:02:14.000Z",
-      "last_progress_at": "2026-12-02T16:02:26.360Z",
+      "last_progress_at": "2026-12-02T16:05:31.000Z",
       "deadline_at": "2026-12-02T17:01:36.449Z",
-      "stage": "Native turn inProgress",
+      "stage": "Native completed; original 11 parsed expression classifications and 6 substring baseline mismatches independently read back.",
       "checkpoint": {
-        "research_commit": "7e1167a88ae5dfb90d7d9135c70f0f61114509b6"
+        "research_commit": "7e1167a88ae5dfb90d7d9135c70f0f61114509b6",
+        "archive_commit": "4757cb264034acd84d1a5ec8df290f4814aa9f12",
+        "archive_path": "research/npm-spdx-policy-eval"
       },
       "finish_condition": "Use actual npm distribution SPDX parser and test expression semantics against explicitly hypothetical local admission rules.",
-      "next": "Read original evidence; never infer a real legal outcome.",
+      "next": "No second SPDX fixture or other low-value duplicate. Reconcile original task receipts via existing supervision; resume only on a distinct available official component or an authorized checkpoint for the parked full app/session study.",
       "retry_policy": "No retry of platform stops or duplicate executions.",
       "notice_required": false,
-      "execution_id": "01a2377d-fc64-74fd-b2e9-717aa1859bb4"
+      "execution_id": "01a2377d-fc64-74fd-b2e9-717aa1859bb4",
+      "result": {
+        "platform_duration_ms": 196708,
+        "controls_passed": 11,
+        "naive_baseline_mismatches": 6,
+        "legal_determination": false
+      }
     }
   ]
 }
