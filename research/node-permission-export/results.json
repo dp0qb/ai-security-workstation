@@ -1,0 +1,59 @@
+{
+  "node": "v24.22.3",
+  "runs": [
+    {
+      "case": "export",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/json-export-by6m1bsf/export/input.json",
+        "--allow-fs-write=/tmp/json-export-by6m1bsf/export/summary.json",
+        "/tmp/json-export-by6m1bsf/summarize.cjs",
+        "/tmp/json-export-by6m1bsf/export/input.json",
+        "/tmp/json-export-by6m1bsf/export/summary.json"
+      ],
+      "exit_code": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "output": "{\"count\":3,\"total\":12}\n",
+      "other_output": "{\"previous\":true}\n",
+      "passed": true
+    },
+    {
+      "case": "wrong-input",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/json-export-by6m1bsf/wrong-input/input.json",
+        "--allow-fs-write=/tmp/json-export-by6m1bsf/wrong-input/summary.json",
+        "/tmp/json-export-by6m1bsf/summarize.cjs",
+        "/tmp/json-export-by6m1bsf/wrong-input/other/input.json",
+        "/tmp/json-export-by6m1bsf/wrong-input/summary.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "node:fs:483\n    return binding.readFileUtf8(path, stringToFlags(options.flag));\n                   ^\n\nError: Access to this API has been restricted. Use --allow-fs-read to manage permissions.\n    at Object.readFileSync (node:fs:483:20)\n    at Object.<anonymous> (/tmp/json-export-by6m1bsf/summarize.cjs:3:31)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  code: 'ERR_ACCESS_DENIED',\n  permission: 'FileSystemRead',\n  resource: '/tmp/json-export-by6m1bsf/wrong-input/other/input.json'\n}\n\nNode.js v24.22.3\n",
+      "output": null,
+      "other_output": "{\"previous\":true}\n",
+      "passed": true
+    },
+    {
+      "case": "wrong-output",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/json-export-by6m1bsf/wrong-output/input.json",
+        "--allow-fs-write=/tmp/json-export-by6m1bsf/wrong-output/summary.json",
+        "/tmp/json-export-by6m1bsf/summarize.cjs",
+        "/tmp/json-export-by6m1bsf/wrong-output/input.json",
+        "/tmp/json-export-by6m1bsf/wrong-output/other/summary.json"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "node:fs:2482\n    return binding.writeFileUtf8(\n                   ^\n\nError: Access to this API has been restricted. Use --allow-fs-write to manage permissions.\n    at Object.writeFileSync (node:fs:2482:20)\n    at Object.<anonymous> (/tmp/json-export-by6m1bsf/summarize.cjs:5:4)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47 {\n  code: 'ERR_ACCESS_DENIED',\n  permission: 'FileSystemWrite',\n  resource: '/tmp/json-export-by6m1bsf/wrong-output/other/summary.json'\n}\n\nNode.js v24.22.3\n",
+      "output": null,
+      "other_output": "{\"previous\":true}\n",
+      "passed": true
+    }
+  ]
+}
