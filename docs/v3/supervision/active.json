@@ -1824,22 +1824,24 @@
     {
       "task_id": "local-tls-certificate-controls-20261202",
       "kind": "independent_defensive_tls_configuration_regression",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b1035bd-bac0-83ec-9a22-f56733505028",
+        "platform_turn_id": "01a23751-fdcd-71ad-b21d-96c6d6b0601f",
+        "task_link": "https://chatgpt.com/c/6b1035bd-bac0-83ec-9a22-f56733505028"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T15:13:40.317Z",
+      "started_at": "2026-12-02T15:14:11.000Z",
+      "last_progress_at": "2026-12-02T15:14:21.995Z",
       "deadline_at": "2026-12-02T16:13:40.317Z",
-      "stage": "Pre-registered; admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "dfe81d9f1aefb0f8f94a2e140ee8c851222fb4ad"
       },
       "finish_condition": "Actually exercise local TLS checks over own synthetic certificate identities; separate chain/hostname and do not expose key material.",
       "next": "Read original native output and close limited result.",
       "retry_policy": "Do not bypass platform restrictions or duplicate active work.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23751-fdcd-71ad-b21d-96c6d6b0601f"
     }
   ]
 }
