@@ -1,0 +1,163 @@
+{
+  "version": {
+    "argv": [
+      "openssl",
+      "version"
+    ],
+    "exit": 0,
+    "stdout": "OpenSSL 3.5.7 9 Jun 2026 (Library: OpenSSL 3.5.7 9 Jun 2026)\n",
+    "stderr": ""
+  },
+  "certificates": [
+    {
+      "argv": [
+        "openssl",
+        "x509",
+        "-in",
+        "alpha.pem",
+        "-noout",
+        "-dates",
+        "-issuer",
+        "-ext",
+        "subjectAltName",
+        "-fingerprint",
+        "-sha256"
+      ],
+      "exit": 0,
+      "stdout": "notBefore=Dec  2 15:16:09 2026 GMT\nnotAfter=Dec  4 15:16:09 2026 GMT\nissuer=CN=issuer fixture CA\nX509v3 Subject Alternative Name: \n    DNS:alpha.test\nsha256 Fingerprint=A7:48:A9:7C:F1:65:E2:6F:FB:DE:86:21:1A:42:5C:12:D9:5D:40:10:81:F9:15:54:D1:D8:4C:1E:83:65:EE:0E\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "openssl",
+        "x509",
+        "-in",
+        "beta.pem",
+        "-noout",
+        "-dates",
+        "-issuer",
+        "-ext",
+        "subjectAltName",
+        "-fingerprint",
+        "-sha256"
+      ],
+      "exit": 0,
+      "stdout": "notBefore=Dec  2 15:16:09 2026 GMT\nnotAfter=Dec  4 15:16:09 2026 GMT\nissuer=CN=issuer fixture CA\nX509v3 Subject Alternative Name: \n    DNS:beta.test\nsha256 Fingerprint=AE:6A:4F:29:9E:47:35:1C:D3:45:73:B0:8C:6D:F0:1A:B9:1C:16:32:81:01:DE:D2:27:A8:46:C3:E1:E3:18:61\n",
+      "stderr": ""
+    }
+  ],
+  "checks": [
+    {
+      "label": "alpha baseline",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "issuer.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796224570",
+        "-verify_hostname",
+        "alpha.test",
+        "alpha.pem"
+      ],
+      "exit": 0,
+      "stdout": "alpha.pem: OK\n",
+      "stderr": ""
+    },
+    {
+      "label": "beta baseline",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "issuer.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796224570",
+        "-verify_hostname",
+        "beta.test",
+        "beta.pem"
+      ],
+      "exit": 0,
+      "stdout": "beta.pem: OK\n",
+      "stderr": ""
+    },
+    {
+      "label": "beta chain and purpose",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "issuer.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796224570",
+        "beta.pem"
+      ],
+      "exit": 0,
+      "stdout": "beta.pem: OK\n",
+      "stderr": ""
+    },
+    {
+      "label": "alpha configured with beta certificate",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "issuer.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796224570",
+        "-verify_hostname",
+        "alpha.test",
+        "beta.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=service fixture\nerror 62 at 0 depth lookup: hostname mismatch\nerror beta.pem: verification failed\n"
+    },
+    {
+      "label": "alpha with unrelated trust anchor",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "other.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796224570",
+        "-verify_hostname",
+        "alpha.test",
+        "alpha.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=service fixture\nerror 20 at 0 depth lookup: unable to get local issuer certificate\nerror alpha.pem: verification failed\n"
+    },
+    {
+      "label": "alpha after leaf expiry",
+      "argv": [
+        "openssl",
+        "verify",
+        "-trusted",
+        "issuer.pem",
+        "-purpose",
+        "sslserver",
+        "-attime",
+        "1796483770",
+        "-verify_hostname",
+        "alpha.test",
+        "alpha.pem"
+      ],
+      "exit": 2,
+      "stdout": "",
+      "stderr": "CN=service fixture\nerror 10 at 0 depth lookup: certificate has expired\nerror alpha.pem: verification failed\n"
+    }
+  ]
+}
