@@ -1671,22 +1671,24 @@
     {
       "task_id": "sqlite-wal-backup-recovery-20261202",
       "kind": "independent_defensive_application_recovery",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b102e27-869c-83ec-b3a9-dd0110c29037",
+        "platform_turn_id": "01a23734-5f60-705c-8a5b-0317fbae979f",
+        "task_link": "https://chatgpt.com/c/6b102e27-869c-83ec-b3a9-dd0110c29037"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:41:17.572Z",
+      "started_at": "2026-12-02T14:41:50.000Z",
+      "last_progress_at": "2026-12-02T14:42:00.694Z",
       "deadline_at": "2026-12-02T15:41:17.572Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d"
       },
       "finish_condition": "Exercise stock SQLite backup against a real offline component-owned database, verify restored business state while WAL is live, without altering production.",
       "next": "Read native result and archive.",
       "retry_policy": "No duplicate execution or retry of platform-stopped turns.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23734-5f60-705c-8a5b-0317fbae979f"
     }
   ]
 }
