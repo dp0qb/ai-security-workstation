@@ -1,0 +1,9 @@
+Metadata-Version: 2.3
+Name: control
+Version: 1
+Provides-Extra: test-group
+Requires-Dist: study-absent-base
+Requires-Dist: study-absent-extra; extra == "test-group"
+Requires-Dist: study-windows; sys_platform == "win32" and extra == "test-group"
+Requires-Dist: idna<1
+Requires-Dist: packaging; sys_platform == "linux" or extra == "test-group"

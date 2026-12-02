@@ -1,0 +1,51 @@
+{
+  "name": "control",
+  "version": "1",
+  "packaging": "26.3",
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.12.14",
+    "os_name": "posix",
+    "platform_machine": "x86_64",
+    "platform_release": "6.18.64",
+    "platform_system": "Linux",
+    "platform_version": "#1 SMP Fri Nov 20 00:21:14 UTC 2026",
+    "python_full_version": "3.12.14",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.12",
+    "sys_platform": "linux"
+  },
+  "selected": [],
+  "rows": [
+    {
+      "requirement": "study-absent-base",
+      "name": "study-absent-base",
+      "scope": "required",
+      "status": "missing"
+    },
+    {
+      "requirement": "study-absent-extra; extra == \"test-group\"",
+      "name": "study-absent-extra",
+      "scope": "unselected_extra"
+    },
+    {
+      "requirement": "study-windows; sys_platform == \"win32\" and extra == \"test-group\"",
+      "name": "study-windows",
+      "scope": "inapplicable_here"
+    },
+    {
+      "requirement": "idna<1",
+      "name": "idna",
+      "scope": "required",
+      "installed_version": "3.18",
+      "status": "version_mismatch"
+    },
+    {
+      "requirement": "packaging; sys_platform == \"linux\" or extra == \"test-group\"",
+      "name": "packaging",
+      "scope": "required",
+      "installed_version": "26.3",
+      "status": "satisfied"
+    }
+  ]
+}

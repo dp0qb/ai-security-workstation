@@ -1,0 +1,5 @@
+PASS /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python inventory.py --package anyio exit 0
+PASS /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python inventory.py --package anyio --extra trio exit 0
+PASS /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python inventory.py --dist-info control-1.dist-info exit 0
+PASS /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python inventory.py --dist-info control-1.dist-info --extra Test_Group exit 0
+PASS /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python inventory.py --package anyio --extra typo exit 2

@@ -1,0 +1,3 @@
+usage: inventory.py [-h] (--package PACKAGE | --dist-info DIST_INFO)
+                    [--extra EXTRA]
+inventory.py: error: undeclared extra: typo
