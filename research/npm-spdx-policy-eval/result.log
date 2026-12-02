@@ -1,0 +1,16 @@
+++ command -v npm
++ node check.cjs /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/npm
+{"node":"v24.22.3","npm":"11.19.1","parser":"4.0.0","entry":"/opt/codex/runtimes/codex-primary-runtime/dependencies/node/lib/node_modules/npm/node_modules/spdx-expression-parse/index.js"}
+{"expression":"MIT","expected":"pass","actual":"pass","baseline":"pass","ast":{"license":"MIT"}}
+{"expression":"GPL-2.0-only","expected":"hold","actual":"hold","baseline":"hold","ast":{"license":"GPL-2.0-only"}}
+{"expression":"LicenseRef-Fixture","expected":"review","actual":"review","baseline":"review","ast":{"license":"LicenseRef-Fixture"}}
+{"expression":"MIT AND GPL-2.0-only","expected":"hold","actual":"hold","baseline":"pass","ast":{"left":{"license":"MIT"},"conjunction":"and","right":{"license":"GPL-2.0-only"}}}
+{"expression":"MIT OR GPL-2.0-only","expected":"pass","actual":"pass","baseline":"pass","ast":{"left":{"license":"MIT"},"conjunction":"or","right":{"license":"GPL-2.0-only"}}}
+{"expression":"(MIT OR Apache-2.0) AND GPL-2.0-only","expected":"hold","actual":"hold","baseline":"pass","ast":{"left":{"left":{"license":"MIT"},"conjunction":"or","right":{"license":"Apache-2.0"}},"conjunction":"and","right":{"license":"GPL-2.0-only"}}}
+{"expression":"MIT OR (Apache-2.0 AND GPL-2.0-only)","expected":"pass","actual":"pass","baseline":"pass","ast":{"left":{"license":"MIT"},"conjunction":"or","right":{"left":{"license":"Apache-2.0"},"conjunction":"and","right":{"license":"GPL-2.0-only"}}}}
+{"expression":"GPL-2.0-only WITH Classpath-exception-2.0","expected":"pass","actual":"pass","baseline":"hold","ast":{"license":"GPL-2.0-only","exception":"Classpath-exception-2.0"}}
+{"expression":"(GPL-2.0-only WITH Classpath-exception-2.0 OR MIT) AND LicenseRef-Fixture","expected":"review","actual":"review","baseline":"pass","ast":{"left":{"left":{"license":"GPL-2.0-only","exception":"Classpath-exception-2.0"},"conjunction":"or","right":{"license":"MIT"}},"conjunction":"and","right":{"license":"LicenseRef-Fixture"}}}
+{"expression":"GPL-2.0-only WITH Bison-exception-2.2","expected":"review","actual":"review","baseline":"hold","ast":{"license":"GPL-2.0-only","exception":"Bison-exception-2.2"}}
+{"expression":"LicenseRef-Fixture OR GPL-2.0-only","expected":"review","actual":"review","baseline":"hold","ast":{"left":{"license":"LicenseRef-Fixture"},"conjunction":"or","right":{"license":"GPL-2.0-only"}}}
+{"cases":11,"mismatches":6}
+exit=0

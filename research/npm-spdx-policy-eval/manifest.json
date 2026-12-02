@@ -1,0 +1,18 @@
+{
+  "README.md": {
+    "bytes": 1237,
+    "sha256": "59318b86af57f99982e1660fc8c8e5b9e3607d1a2f32ca256471846576be168c"
+  },
+  "check.cjs": {
+    "bytes": 2183,
+    "sha256": "912cda3d365b2efd83242f99ddd7e21113771bc8743b52166b56eecddf30b778"
+  },
+  "run.sh": {
+    "bytes": 62,
+    "sha256": "c1a1d82135eb566de1c0a56da68da517b7a05df1d8a26148b0c322dadf5dbfc1"
+  },
+  "result.log": {
+    "bytes": 2447,
+    "sha256": "721cc0cf31040087c68c5e437e1d26a48c37f65a2a9a633a53a54ea9f0f7b569"
+  }
+}
