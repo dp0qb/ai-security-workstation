@@ -1761,25 +1761,55 @@
     {
       "task_id": "vendor-revision-report-integration-20261202",
       "kind": "independent_defensive_product_evidence_integration",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b1031ae-9084-83ec-9ba0-fe5c32b0d029",
         "platform_turn_id": "01a23742-23ba-707e-89d1-da9cd30287e7",
         "task_link": "https://chatgpt.com/c/6b1031ae-9084-83ec-9ba0-fe5c32b0d029"
       },
       "started_at": "2026-12-02T14:56:52.000Z",
-      "last_progress_at": "2026-12-02T14:57:06.171Z",
+      "last_progress_at": "2026-12-02T15:00:46.000Z",
       "deadline_at": "2026-12-02T15:56:21.411Z",
-      "stage": "Native turn inProgress",
+      "stage": "Narrow opt-in Ubuntu candidate rendered seven rows and preserved default output.",
       "checkpoint": {
         "research_commit": "4d7ab45fcde66f60867c9334e155daaf403fbb71",
-        "reference_commit": "8c211aeee56d7a679098547f635e859a6a8511b3"
+        "reference_commit": "8c211aeee56d7a679098547f635e859a6a8511b3",
+        "archive_commit": "cba8c108e9308aae96a88307a3084a2bfd222b47",
+        "archive_path": "research/ubuntu-8678-report"
       },
       "finish_condition": "Combine existing native Ubuntu comparison checks and real offline report entry on a narrowly supported historical notice; demonstrate clear and conservative rendered outputs.",
-      "next": "Check actual results and preserve independent candidate.",
+      "next": "Conclude scoped product candidate; do not expand to other packages without verified needs.",
       "retry_policy": "No duplicate active task and no retry of platform stopped tasks.",
       "notice_required": false,
-      "execution_id": "01a23742-23ba-707e-89d1-da9cd30287e7"
+      "execution_id": "01a23742-23ba-707e-89d1-da9cd30287e7",
+      "result": {
+        "platform_duration_ms": 234428,
+        "rows": 7,
+        "update_needed": 1,
+        "floor_met_reboot_unverified": 2,
+        "unknown": 4,
+        "merged": false
+      }
+    },
+    {
+      "task_id": "kev-due-date-business-boundary-20261202",
+      "kind": "independent_defensive_operator_output_regression",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:01:36.464Z",
+      "deadline_at": "2026-12-02T16:01:36.464Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "6a08636a1c7ce2d210d0666dc4a67d4be3117c42"
+      },
+      "finish_condition": "Actual user-visible output using a pinned public/local policy boundary and fictional data; distinguish vendor due date and operator deadline/date math.",
+      "next": "Read original result and archive.",
+      "retry_policy": "Do not duplicate or bypass a platform stop.",
+      "notice_required": false
     }
   ]
 }
