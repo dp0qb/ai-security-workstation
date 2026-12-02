@@ -1579,24 +1579,52 @@
     {
       "task_id": "evidence-handoff-data-minimization-20261202",
       "kind": "independent_defensive_artifact_release_control",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b102400-2b0c-83ec-8943-70e170263002",
         "platform_turn_id": "01a2370c-b353-709f-9eae-511418b1c21e",
         "task_link": "https://chatgpt.com/c/6b102400-2b0c-83ec-8943-70e170263002"
       },
       "started_at": "2026-12-02T13:58:29.000Z",
-      "last_progress_at": "2026-12-02T13:58:37.746Z",
+      "last_progress_at": "2026-12-02T14:03:12.000Z",
       "deadline_at": "2026-12-02T14:57:52.904Z",
-      "stage": "Native turn inProgress",
+      "stage": "Actual editor-export candidate passed two positive and seven refusal CLI cases; cases and exits read back.",
       "checkpoint": {
-        "research_commit": "067c607a7c790ce63144c48c36959d6f9f0f950f"
+        "research_commit": "067c607a7c790ce63144c48c36959d6f9f0f950f",
+        "archive_commit": "9cb6a0e154b0d5647e7b002277beb02798fe242f",
+        "archive_path": "research/editor-export"
       },
       "finish_condition": "Run actual offline staging control against an approved public-fact export and separate fictional internal material; show exact excluded and included field classes and rerun determinism.",
-      "next": "Confirm execution and archive original evidence.",
+      "next": "Close tested candidate scope, keep approvals external to tool; proceed to npm release contents.",
       "retry_policy": "Do not duplicate or bypass platform stops.",
       "notice_required": false,
-      "execution_id": "01a2370c-b353-709f-9eae-511418b1c21e"
+      "execution_id": "01a2370c-b353-709f-9eae-511418b1c21e",
+      "result": {
+        "platform_duration_ms": 283484,
+        "valid_runs": 2,
+        "refused_runs": 7,
+        "third_party_transfer": false
+      }
+    },
+    {
+      "task_id": "npm-release-contents-dry-run-20261202",
+      "kind": "independent_defensive_build_artifact_control",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T14:03:37.527Z",
+      "deadline_at": "2026-12-02T15:03:37.527Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "1dd8eb6f8c8036380f12637cf079e13ec3ba8f86"
+      },
+      "finish_condition": "Execute npm native local pack dry-run and compare declared file surface, ignore rules, and benign required distribution files.",
+      "next": "Read original worker and archive raw manifest and exit codes.",
+      "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
+      "notice_required": false
     }
   ]
 }
