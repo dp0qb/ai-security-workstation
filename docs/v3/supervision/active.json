@@ -1269,7 +1269,7 @@
     {
       "task_id": "sqlite-publication-rollback-20261202",
       "kind": "independent_defensive_storage_regression",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "trigger": "Sentinel_9c327de6c4248191887574721bac35b5",
         "thread_id": "6b1016db-3f80-83ec-aea1-6ff74ea40017",
@@ -1277,17 +1277,46 @@
         "task_link": "https://chatgpt.com/c/6b1016db-3f80-83ec-aea1-6ff74ea40017"
       },
       "started_at": "2026-12-02T13:02:25.000Z",
-      "last_progress_at": "2026-12-02T13:03:00.162Z",
+      "last_progress_at": "2026-12-02T13:07:33.000Z",
       "deadline_at": "2026-12-02T14:02:25.000Z",
-      "stage": "Native Codex turn confirmed inProgress; actual regression outputs not yet available.",
+      "stage": "Native task completed; archived raw CLI and independent process readback confirmed rollback and one successful retry.",
       "checkpoint": {
-        "research_commit": "932ae90cffcc107b419401c1898fbc833289a7e0"
+        "research_commit": "932ae90cffcc107b419401c1898fbc833289a7e0",
+        "archive_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d",
+        "archive_path": "research/sqlite-offline-commit-retry"
       },
       "finish_condition": "Executable offline regression with raw results for rollback, independent prior-state readback, and normal retry; distinguish actual component and any test injectors.",
-      "next": "On native completion read original outputs, verify archive, and select a different runnable defensive task; do not resume WooCommerce Docker.",
+      "next": "Closed. Continue with a distinct, offline dependency inventory validation.",
       "retry_policy": "Inspect the original task first; do not duplicate a running turn or retry a platform stop.",
       "notice_required": false,
-      "execution_id": "01a236d9-5e94-76a1-87a1-3a6b09558f12"
+      "execution_id": "01a236d9-5e94-76a1-87a1-3a6b09558f12",
+      "result": {
+        "platform_duration_ms": 308157,
+        "failed_cli_exit": 1,
+        "readback_tables_unchanged": 6,
+        "retry_success_rows": 1,
+        "post_retry_idle": true
+      }
+    },
+    {
+      "task_id": "python-dependency-inventory-20261202",
+      "kind": "independent_defensive_dependency_inventory",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T13:08:02.100Z",
+      "deadline_at": "2026-12-02T14:08:02.100Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d"
+      },
+      "finish_condition": "Actual offline validation of mandatory, optional and conditional dependencies with executable checks, raw evidence and conclusion.",
+      "next": "Confirm native thread admission and check original result on completion.",
+      "retry_policy": "Do not duplicate a running turn or retry a platform stop.",
+      "notice_required": false
     }
   ]
 }
