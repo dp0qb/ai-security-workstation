@@ -1422,22 +1422,24 @@
     {
       "task_id": "anyio-worker-shutdown-20261202",
       "kind": "independent_defensive_application_component_regression",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b101ec2-b58c-83ec-89de-0767a6d24033",
+        "platform_turn_id": "01a236f8-3e76-75b9-adc2-63e091cd75f3",
+        "task_link": "https://chatgpt.com/c/6b101ec2-b58c-83ec-89de-0767a6d24033"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T13:35:36.766Z",
+      "started_at": "2026-12-02T13:36:08.000Z",
+      "last_progress_at": "2026-12-02T13:36:22.738Z",
       "deadline_at": "2026-12-02T14:35:36.766Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn verified inProgress.",
       "checkpoint": {
         "research_commit": "da735986165bc259bc5bb81d880bfa9a1d2e55f6"
       },
       "finish_condition": "Execute existing AnyIO async task and stream components with benign synthetic jobs; account for completed and unresolved receipts under two shutdown cases.",
       "next": "Verify the matching original turn and archive.",
       "retry_policy": "No duplicate active execution, no retry of platform stops.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236f8-3e76-75b9-adc2-63e091cd75f3"
     }
   ]
 }
