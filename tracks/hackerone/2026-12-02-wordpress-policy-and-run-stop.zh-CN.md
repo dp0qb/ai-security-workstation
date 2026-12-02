@@ -17,3 +17,7 @@
 - [上游 12 月 1 日发布说明](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-0-release-notes/)及 GitHub 官方标签核对：`wp-cli/wp-cli` v3.0.0 源码固定提交为 `68f81d13ca62e9004e2b296a9a624bbea8e5f5cf`。公开文档确认默认执行上下文从 `cli` 改为 `auto`，SQLite 支持内建，自更新必须校验 SHA-512。2.12.0 的 SQLite、配置和上下文实验保留原结论，不外推到 3.0.0。
 - [旧版 Composer 清单](https://github.com/wp-cli/wp-cli-bundle/blob/v2.12.0/composer.json)的 `wp-cli/package-command` 位于 `require`；[新版固定清单](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/composer.json)将它移到 `require-dev`。发布说明确认官方 Phar 仍含 `wp package`，并另起 Composer 子进程。后续复用证据时分别记录 Phar 与 Composer 安装方式，不假设命令集或执行边界一致。
 - [官方发布附件](https://github.com/wp-cli/wp-cli/releases/expanded_assets/v3.0.0)列出版本化 Phar、分离签名与 SHA-512 校验文件。页面列出的 Phar SHA-256 为 `c34f478b7094c3495aa52b03dc8a1957cd8edbfe22c619b45d0796a1f3d35f99`。仅核对公开发布记录和固定源码；本轮未实测发布物字节、验证 GPG 签名或运行新版，无新增漏洞结论，无账户复查。
+
+### Phar 内部版本清单的覆盖范围
+
+[固定 bundle 锁文件](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/composer.lock)中，框架为 v3.0.0，普通依赖 `db-command` 为 v3.1.0（`bb7d457eee101315bc2309643e8092bf83da6e19`），开发依赖 `package-command` 也为 v3.1.0（`2b16ce4e88fb05a838a643cc16d023759467dc7a`）。[打包器](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/utils/make-phar.php#L124-L167)生成 `COMPOSER_VERSIONS` 时只遍历普通依赖；[完整打包路径](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/utils/make-phar.php#L226-L270)则单独收集已安装的命令文件。发布说明明确 Phar 含 `wp package`。因此版本清单没有列出该命令，不能据此断言发布物不含它。锁文件、内部版本清单和实际归档成员应分别记录；本轮未读取实际 Phar 成员或验证发布签名。
