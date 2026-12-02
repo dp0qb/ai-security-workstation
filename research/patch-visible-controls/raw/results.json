@@ -1,0 +1,50 @@
+[
+  {
+    "case": "old",
+    "expected": "candidate",
+    "observed": "unknown",
+    "passed": false,
+    "exit": 0,
+    "row": "| 排入確認 | LAB-纸鹤 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-11-30 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+  },
+  {
+    "case": "fixed",
+    "expected": "floor_met",
+    "observed": "unknown",
+    "passed": false,
+    "exit": 0,
+    "row": "| 排入確認 | LAB-纸鹤 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-11-30 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+  },
+  {
+    "case": "missing-version",
+    "expected": "unknown",
+    "observed": "unknown",
+    "passed": true,
+    "exit": 0,
+    "row": "| 排入確認 | LAB-纸鹤 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-11-30 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+  },
+  {
+    "case": "missing-completion",
+    "expected": "unknown",
+    "observed": "unknown",
+    "passed": true,
+    "exit": 0,
+    "row": "| 排入確認 | LAB-纸鹤 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-11-30 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+  },
+  {
+    "case": "uncovered-line",
+    "expected": "unknown",
+    "observed": "unknown",
+    "passed": true,
+    "exit": 0,
+    "row": "| 排入確認 | LAB-纸鹤 | [CVE-2026-136716](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716) | 2026-11-27／2026-11-30 | 未評估／未評估／未評估 | 資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+  },
+  {
+    "case": "different-component",
+    "expected": "inapplicable",
+    "observed": "unknown",
+    "passed": false,
+    "exit": 0,
+    "row": "- LAB-纸鹤（Example Fixture／Paper Ledger）待資產負責人確認正式名稱。版本、適用性與修補均未評估。"
+  }
+]
