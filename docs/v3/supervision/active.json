@@ -1638,24 +1638,55 @@
     {
       "task_id": "node-permission-evidence-export-20261202",
       "kind": "independent_defensive_app_control",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b102660-06a8-83ec-b98f-696e44976032",
         "platform_turn_id": "01a23715-f9a5-712a-8017-ed0142c2f51b",
         "task_link": "https://chatgpt.com/c/6b102660-06a8-83ec-b98f-696e44976032"
       },
       "started_at": "2026-12-02T14:08:37.000Z",
-      "last_progress_at": "2026-12-02T14:08:46.848Z",
+      "last_progress_at": "2026-12-02T14:40:38.000Z",
       "deadline_at": "2026-12-02T15:08:09.514Z",
-      "stage": "Native turn inProgress",
+      "stage": "Node subprocess exit codes and actual outputs independently verified; three controls passed.",
       "checkpoint": {
-        "research_commit": "1be92f4c5112e6d1f91ff140aa75f4a3434b349d"
+        "research_commit": "1be92f4c5112e6d1f91ff140aa75f4a3434b349d",
+        "archive_commit": "48d8fbbba49a8bdc1ee81f3c578359e692081b7d",
+        "archive_path": "research/node-permission-export"
       },
       "finish_condition": "Actual local Node process full normal export and documented allow/deny business observations, no sandbox bypass testing.",
-      "next": "Verify original runtime and ship supported configuration as a study only.",
+      "next": "Closed file permissions check; not sandbox proof.",
       "retry_policy": "Do not duplicate or bypass platform stops.",
       "notice_required": false,
-      "execution_id": "01a23715-f9a5-712a-8017-ed0142c2f51b"
+      "execution_id": "01a23715-f9a5-712a-8017-ed0142c2f51b",
+      "result": {
+        "platform_duration_ms": 1921220,
+        "controls_passed": 3,
+        "exits": [
+          0,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "task_id": "sqlite-wal-backup-recovery-20261202",
+      "kind": "independent_defensive_application_recovery",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T14:41:17.572Z",
+      "deadline_at": "2026-12-02T15:41:17.572Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d"
+      },
+      "finish_condition": "Exercise stock SQLite backup against a real offline component-owned database, verify restored business state while WAL is live, without altering production.",
+      "next": "Read native result and archive.",
+      "retry_policy": "No duplicate execution or retry of platform-stopped turns.",
+      "notice_required": false
     }
   ]
 }
