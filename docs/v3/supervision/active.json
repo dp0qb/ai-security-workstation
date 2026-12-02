@@ -1609,22 +1609,24 @@
     {
       "task_id": "npm-release-contents-dry-run-20261202",
       "kind": "independent_defensive_build_artifact_control",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b102556-392c-83ec-8765-e16e3b01103d",
+        "platform_turn_id": "01a23711-ec17-75eb-8fcf-988436f13127",
+        "task_link": "https://chatgpt.com/c/6b102556-392c-83ec-8765-e16e3b01103d"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:03:37.527Z",
+      "started_at": "2026-12-02T14:04:11.000Z",
+      "last_progress_at": "2026-12-02T14:04:20.602Z",
       "deadline_at": "2026-12-02T15:03:37.527Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "1dd8eb6f8c8036380f12637cf079e13ec3ba8f86"
       },
       "finish_condition": "Execute npm native local pack dry-run and compare declared file surface, ignore rules, and benign required distribution files.",
       "next": "Read original worker and archive raw manifest and exit codes.",
       "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23711-ec17-75eb-8fcf-988436f13127"
     }
   ]
 }
