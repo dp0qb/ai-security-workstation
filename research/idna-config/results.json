@@ -1,0 +1,168 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "idna": "3.18",
+  "unicode": "15.0.0",
+  "rows": [
+    {
+      "saved": "garten.test",
+      "codepoints": [
+        "0x67",
+        "0x61",
+        "0x72",
+        "0x74",
+        "0x65",
+        "0x6e"
+      ],
+      "stdlib": {
+        "client_ascii": "garten.test",
+        "display": "garten.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "client_ascii": "garten.test",
+        "display": "garten.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_policy": {
+        "client_ascii": "garten.test",
+        "display": "garten.test",
+        "exact": true,
+        "stable_bytes": true
+      }
+    },
+    {
+      "saved": "云杉.test",
+      "codepoints": [
+        "0x4e91",
+        "0x6749"
+      ],
+      "stdlib": {
+        "client_ascii": "xn--9kq951d.test",
+        "display": "云杉.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "client_ascii": "xn--9kq951d.test",
+        "display": "云杉.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_policy": {
+        "client_ascii": "xn--9kq951d.test",
+        "display": "云杉.test",
+        "exact": true,
+        "stable_bytes": true
+      }
+    },
+    {
+      "saved": "grün.test",
+      "codepoints": [
+        "0x67",
+        "0x72",
+        "0xfc",
+        "0x6e"
+      ],
+      "stdlib": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_policy": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": true,
+        "stable_bytes": true
+      }
+    },
+    {
+      "saved": "fußweg.test",
+      "codepoints": [
+        "0x66",
+        "0x75",
+        "0xdf",
+        "0x77",
+        "0x65",
+        "0x67"
+      ],
+      "stdlib": {
+        "client_ascii": "fussweg.test",
+        "display": "fussweg.test",
+        "exact": false,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "client_ascii": "xn--fuweg-mqa.test",
+        "display": "fußweg.test",
+        "exact": true,
+        "stable_bytes": true
+      },
+      "package_policy": {
+        "client_ascii": "xn--fuweg-mqa.test",
+        "display": "fußweg.test",
+        "exact": true,
+        "stable_bytes": true
+      }
+    },
+    {
+      "saved": "GRÜN.test",
+      "codepoints": [
+        "0x47",
+        "0x52",
+        "0xdc",
+        "0x4e"
+      ],
+      "stdlib": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": false,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "encode_error": "InvalidCodepoint",
+        "detail": "Codepoint U+0047 at position 1 of 'GRÜN' not allowed"
+      },
+      "package_policy": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": false,
+        "stable_bytes": true
+      }
+    },
+    {
+      "saved": "grün.test",
+      "codepoints": [
+        "0x67",
+        "0x72",
+        "0x75",
+        "0x308",
+        "0x6e"
+      ],
+      "stdlib": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": false,
+        "stable_bytes": true
+      },
+      "package_default": {
+        "encode_error": "IDNAError",
+        "detail": "Label must be in Normalization Form C"
+      },
+      "package_policy": {
+        "client_ascii": "xn--grn-ioa.test",
+        "display": "grün.test",
+        "exact": false,
+        "stable_bytes": true
+      }
+    }
+  ]
+}
