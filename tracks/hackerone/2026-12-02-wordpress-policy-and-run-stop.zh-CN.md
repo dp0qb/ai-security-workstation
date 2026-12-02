@@ -21,3 +21,19 @@
 ### Phar 内部版本清单的覆盖范围
 
 [固定 bundle 锁文件](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/composer.lock)中，框架为 v3.0.0，普通依赖 `db-command` 为 v3.1.0（`bb7d457eee101315bc2309643e8092bf83da6e19`），开发依赖 `package-command` 也为 v3.1.0（`2b16ce4e88fb05a838a643cc16d023759467dc7a`）。[打包器](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/utils/make-phar.php#L124-L167)生成 `COMPOSER_VERSIONS` 时只遍历普通依赖；[完整打包路径](https://github.com/wp-cli/wp-cli-bundle/blob/c8037ced6efb8febaef3b39da6681b800b2d066b/utils/make-phar.php#L226-L270)则单独收集已安装的命令文件。发布说明明确 Phar 含 `wp package`。因此版本清单没有列出该命令，不能据此断言发布物不含它。锁文件、内部版本清单和实际归档成员应分别记录；本轮未读取实际 Phar 成员或验证发布签名。
+
+## WP-CLI 3.0.1：官方 Phar 实物核验（2026-12-02）
+
+[上游热修说明](https://make.wordpress.org/cli/2026/12/01/wp-cli-v3-0-1-release-notes/)确认 3.0.1 修复了 3.0.0 在旧本地包存在时的自动加载优先级回归，并更新 `package-command` 至 v3.1.1。GitHub `releases/latest` 复核为 v3.0.1。保留上述 3.0.0 源码结论及 2.12.0 历史实测，不外推为新版运行结果。
+
+- **实际字节：** [固定官方 stable Phar](https://github.com/wp-cli/builds/blob/672245668a910934fede8276e53a45be43ffc99f/phar/wp-cli.phar) 5,828,830 字节；SHA-256 `9fa301a5a49818abc77f5a0c70656978487cefc53150c1abc3ac2562d733a161` 匹配[版本化附件](https://github.com/wp-cli/wp-cli/releases/expanded_assets/v3.0.1)，SHA-512 `1483f4d6e463633adf961044b8dee3d231e74a5b44351cc37705ae42d48314262bd8f026218347211fab8b515d270f678d9665b97359de90c050403c70b6b66d` 匹配[官方校验文件](https://github.com/wp-cli/builds/blob/672245668a910934fede8276e53a45be43ffc99f/phar/wp-cli.phar.sha512)。分离签名和校验文件本身的 SHA-256 也与版本化附件记录一致。
+- **签名：** 只读解析 OpenPGP v4，用 RSA/SHA-512 核验[分离签名](https://github.com/wp-cli/builds/blob/672245668a910934fede8276e53a45be43ffc99f/phar/wp-cli.phar.asc)，重新计算公钥指纹，匹配[官方指纹](https://make.wordpress.org/cli/handbook/guides/verifying-downloads/) `63AF7AA15067C05616FDDD88A3A2E8F226F0BC06`。原件通过，改动 1 字节的对照未通过。没有运行 GnuPG，也没有完整评估密钥状态或验证历史构建流程。
+- **实际成员：** 未执行 PHP，解析原件 Phar 清单得到 953 个条目，内置版本 `3.0.1`。`COMPOSER_VERSIONS` 没有 `package-command`，实物 `vendor/wp-cli/package-command/` 却有 6 个文件，全部按长度和 SHA-256 匹配[锁定源码](https://github.com/wp-cli/package-command/tree/6487f3a671701f96876035bbf50023401b164985)。下列文件名相对于该目录：
+- `package-command.php` · 302 bytes · `acb4e1a49cdb36c79ab4f67331f3e08916db24b778a5681734afbf4ebd5c937c`
+- `src/WP_CLI/JsonManipulator.php` · 21885 bytes · `f2d0c4bf01886d752a12906e138bb472e7191cab41c52028de83918e23e81311`
+- `src/WP_CLI/Package/ComposerPhar.php` · 10774 bytes · `1171909a95684275440daeb8189c42a0b15f11a8fd78b62ca3e6382f3fbdd600`
+- `src/WP_CLI/Package/PackageIndex.php` · 2182 bytes · `9b710e5e78eae2df21b740da9a4d50c630696aa7c3b7f9c0dde7c279e21bc1f1`
+- `src/WP_CLI/Package/InstalledPackages.php` · 4708 bytes · `794c0bc647d35abbffffe9360677c526f9497b47608a9e19e137afd6441fdc28`
+- `src/Package_Command.php` · 66534 bytes · `66a86ea7d64d5c6aa49b68fe23b0674a112c6051a0b89fd4557d38189b706d24`
+
+这是发布物及清单覆盖范围的验证，不是运行时回归、漏洞发现或报告提交。未访问目标资产；未重新核查账户资格。
