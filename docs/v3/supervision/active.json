@@ -1546,24 +1546,55 @@
     {
       "task_id": "flask-session-key-lifecycle-20261202",
       "kind": "independent_defensive_application_state_control",
-      "state": "running",
+      "state": "blocked",
       "origin": {
         "thread_id": "6b102297-f908-83ec-ab0e-f28f2038000c",
         "platform_turn_id": "01a23707-32aa-718d-be31-6e607601444c",
         "task_link": "https://chatgpt.com/c/6b102297-f908-83ec-ab0e-f28f2038000c"
       },
       "started_at": "2026-12-02T13:52:28.000Z",
-      "last_progress_at": "2026-12-02T13:52:40.073Z",
+      "last_progress_at": "2026-12-02T13:57:17.000Z",
       "deadline_at": "2026-12-02T14:51:59.175Z",
-      "stage": "Native turn inProgress",
+      "stage": "Native completed; two local interpreters lack both Flask and itsdangerous; zero behavior assertions.",
       "checkpoint": {
-        "research_commit": "c42e74d64f8bd59ef88483102f9d447e004ca78a"
+        "research_commit": "c42e74d64f8bd59ef88483102f9d447e004ca78a",
+        "archive_commit": "2c740fdc4955a4f05ffefc54e847a615e6c408e8",
+        "archive_path": "research/flask-session-rotation"
       },
       "finish_condition": "Execute a local Flask fixture of normal session key rotation, fallback retirement and current-session continuity with raw evidence.",
-      "next": "Read original native outcome.",
+      "next": "Resume only if available in an already provisioned environment; no reinstall or retry of same route.",
       "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
       "notice_required": false,
-      "execution_id": "01a23707-32aa-718d-be31-6e607601444c"
+      "execution_id": "01a23707-32aa-718d-be31-6e607601444c",
+      "result": {
+        "platform_duration_ms": 288890,
+        "interpreters_attempted": 2,
+        "exit_codes": [
+          77,
+          77
+        ],
+        "behavior_checks": 0
+      }
+    },
+    {
+      "task_id": "evidence-handoff-data-minimization-20261202",
+      "kind": "independent_defensive_artifact_release_control",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T13:57:52.904Z",
+      "deadline_at": "2026-12-02T14:57:52.904Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "067c607a7c790ce63144c48c36959d6f9f0f950f"
+      },
+      "finish_condition": "Run actual offline staging control against an approved public-fact export and separate fictional internal material; show exact excluded and included field classes and rerun determinism.",
+      "next": "Confirm execution and archive original evidence.",
+      "retry_policy": "Do not duplicate or bypass platform stops.",
+      "notice_required": false
     }
   ]
 }
