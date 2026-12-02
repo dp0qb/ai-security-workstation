@@ -1456,24 +1456,52 @@
     {
       "task_id": "patch-evidence-independent-review-20261202",
       "kind": "independent_defensive_review_of_candidate",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b101fbe-7130-83ec-87d1-773037553029",
         "platform_turn_id": "01a236fc-137c-7456-99ad-3ba1f1a1c10c",
         "task_link": "https://chatgpt.com/c/6b101fbe-7130-83ec-87d1-773037553029"
       },
       "started_at": "2026-12-02T13:40:19.000Z",
-      "last_progress_at": "2026-12-02T13:40:29.481Z",
+      "last_progress_at": "2026-12-02T13:44:06.000Z",
       "deadline_at": "2026-12-02T14:39:48.749Z",
-      "stage": "Native turn verified inProgress",
+      "stage": "Seven independent CLI runs; partial inventory asset row lacks scope warning; version comparison itself correct.",
       "checkpoint": {
-        "research_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0"
+        "research_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0",
+        "archive_commit": "47095800da41556efc9df43206c71a2b937c51a9",
+        "archive_path": "research/inventory-ambiguities"
       },
       "finish_condition": "Independent reviewer tests realistic ambiguous offline patch evidence and documents whether candidate advice remains conservative, without merging.",
-      "next": "Verify reviewer outputs and prioritize any materially incorrect conclusion.",
+      "next": "Correct only the misleading report scope.",
       "retry_policy": "No duplicate task or retry of platform stops.",
       "notice_required": false,
-      "execution_id": "01a236fc-137c-7456-99ad-3ba1f1a1c10c"
+      "execution_id": "01a236fc-137c-7456-99ad-3ba1f1a1c10c",
+      "result": {
+        "platform_duration_ms": 226587,
+        "actual_cli_runs": 7,
+        "report_scope_gap": true,
+        "version_comparison_error": false
+      }
+    },
+    {
+      "task_id": "patch-scope-warning-20261202",
+      "kind": "independent_defensive_reporting_fix",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T13:44:28.300Z",
+      "deadline_at": "2026-12-02T14:44:28.300Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "47095800da41556efc9df43206c71a2b937c51a9"
+      },
+      "finish_condition": "Independent partial-inventory reproduction produces explicit install-only scope plus needed follow-up; legacy output unchanged.",
+      "next": "On completion confirm and store candidate without merging.",
+      "retry_policy": "No duplicate native task or bypass of a platform stop.",
+      "notice_required": false
     }
   ]
 }
