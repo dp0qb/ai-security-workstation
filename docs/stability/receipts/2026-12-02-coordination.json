@@ -1,11 +1,27 @@
 {
   "run_id": "kev-2026-12-02",
   "scheduled_for": "2026-12-02T00:00:00Z",
-  "state": "collector_admitted",
+  "state": "published_awaiting_independent_audit",
   "thread_id": "6b0f60ca-dcf4-83ec-b88c-1e2af9481089",
   "turn_id": "01a23412-305b-75c2-a6f3-9a38f10e61b9",
   "formal_state_before": "d5feae462fc6ff52e021954a81f73d751dbbe837",
   "approved_code": "d33bd7ae2f11d10ea9aed4661bc4a79613f88d96",
   "handoff_branch": "research/kev-formal-handoff-20261202",
-  "publication": null
+  "publication": {
+    "commit": "03f875672c1f59129bca9ca04f816e4893cfbd4d",
+    "three_files_read_back": true,
+    "git_tree_action_approval_pause_observed": true
+  },
+  "handoff_commit": "7921c963092647fc369dbe5e0271b606583cd2f4",
+  "input_logs_sha256_verified": 18,
+  "collection": {
+    "catalog_version": "2026.11.30",
+    "record_count": 1810,
+    "new": 2,
+    "changed": 0,
+    "removed": 0,
+    "command_exits_zero": 9,
+    "checkpoint_and_report_byte_replay": true
+  },
+  "next": "Existing 18:00 Asia/Taipei independent audit; do not count from this publication receipt alone."
 }
