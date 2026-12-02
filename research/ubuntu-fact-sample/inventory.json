@@ -1,0 +1,41 @@
+[
+  {
+    "record": "DEMO-press-cli",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "DEMO-press-cli",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "DEMO-press-library",
+    "release": "26.04",
+    "package": "libssl3t64",
+    "installed": {
+      "installation": "DEMO-press-library",
+      "release": "26.04",
+      "package": "libssl3t64",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.4"
+    }
+  },
+  {
+    "record": "DEMO-shelf-cache",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "DEMO-shelf-cache",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "downloaded",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  }
+]

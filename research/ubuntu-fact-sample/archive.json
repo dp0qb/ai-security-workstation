@@ -1,0 +1,20 @@
+{
+  "facts": [
+    {
+      "classification": "approved_public",
+      "fact": {
+        "fact_id": "USN-8678-3",
+        "source": "https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-August/011102.html",
+        "statement": "针对 CVE-2026-75803，Canonical 将 Ubuntu 26.04 的 openssl 和 libssl3t64 更正下限列为 3.5.5-1ubuntu3.5，并要求更新后重启。",
+        "conditions": [
+          "限 Ubuntu 26.04 官方发行包及本公告涉及的 CVE。",
+          "版本判读限所列安装；单个包达到下限仍需核实更新后重启及其余部署范围。"
+        ]
+      }
+    }
+  ],
+  "internal_id": "DEMO-paper-press",
+  "raw_evidence": [
+    "虚构印刷间，货架上只有下载缓存。"
+  ]
+}
