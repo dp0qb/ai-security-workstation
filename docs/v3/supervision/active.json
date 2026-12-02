@@ -2006,25 +2006,53 @@
     {
       "task_id": "woocommerce-node-component-20261202",
       "kind": "independent_defensive_open_source_application_component",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b103fe3-ea74-83ec-9c8b-85bdcf677032",
         "platform_turn_id": "01a23779-a7d6-7128-bf53-8f1611a10788",
         "task_link": "https://chatgpt.com/c/6b103fe3-ea74-83ec-9c8b-85bdcf677032"
       },
       "started_at": "2026-12-02T15:57:30.000Z",
-      "last_progress_at": "2026-12-02T15:57:41.268Z",
+      "last_progress_at": "2026-12-02T16:00:47.000Z",
       "deadline_at": "2026-12-02T16:56:59.331Z",
-      "stage": "Native turn inProgress",
+      "stage": "Seven native Node cases against actual pinned WooCommerce accounting.js, no server-side accounting established.",
       "checkpoint": {
         "research_commit": "98e84253931f76b6cf0fd1aaf6dd4f8a527185ad",
-        "published_historical_woo_commit": "89153b67a27a0bcbf983d4ffd020a86f90e493ec"
+        "published_historical_woo_commit": "89153b67a27a0bcbf983d4ffd020a86f90e493ec",
+        "archive_commit": "19680021b5a059d0ad4444d8dd73c0e08f7cf13f",
+        "archive_path": "research/wc-node-money"
       },
       "finish_condition": "Find a real released WooCommerce public JS component with a normal business invariant runnable in existing Node; execute directly using official unmodified source/built artifact, without deploy.",
-      "next": "Keep whole-app runtime blocked; independent JS only. Read actual outcome.",
+      "next": "Close component scope; do not re-open blocked whole site.",
       "retry_policy": "No Docker or PHP install retries; no platform-stop bypass.",
       "notice_required": false,
-      "execution_id": "01a23779-a7d6-7128-bf53-8f1611a10788"
+      "execution_id": "01a23779-a7d6-7128-bf53-8f1611a10788",
+      "result": {
+        "platform_duration_ms": 196635,
+        "controls_passed": 7,
+        "own_reimplementation": false,
+        "new_bounty_issue": false
+      }
+    },
+    {
+      "task_id": "npm-spdx-policy-eval-20261202",
+      "kind": "independent_defensive_supply_chain_policy_regression",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T16:01:36.449Z",
+      "deadline_at": "2026-12-02T17:01:36.449Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "7e1167a88ae5dfb90d7d9135c70f0f61114509b6"
+      },
+      "finish_condition": "Use actual npm distribution SPDX parser and test expression semantics against explicitly hypothetical local admission rules.",
+      "next": "Read original evidence; never infer a real legal outcome.",
+      "retry_policy": "No retry of platform stops or duplicate executions.",
+      "notice_required": false
     }
   ]
 }
