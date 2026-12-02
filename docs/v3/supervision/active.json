@@ -1761,15 +1761,16 @@
     {
       "task_id": "vendor-revision-report-integration-20261202",
       "kind": "independent_defensive_product_evidence_integration",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b1031ae-9084-83ec-9ba0-fe5c32b0d029",
+        "platform_turn_id": "01a23742-23ba-707e-89d1-da9cd30287e7",
+        "task_link": "https://chatgpt.com/c/6b1031ae-9084-83ec-9ba0-fe5c32b0d029"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:56:21.411Z",
+      "started_at": "2026-12-02T14:56:52.000Z",
+      "last_progress_at": "2026-12-02T14:57:06.171Z",
       "deadline_at": "2026-12-02T15:56:21.411Z",
-      "stage": "Pre-registered; admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "4d7ab45fcde66f60867c9334e155daaf403fbb71",
         "reference_commit": "8c211aeee56d7a679098547f635e859a6a8511b3"
@@ -1777,7 +1778,8 @@
       "finish_condition": "Combine existing native Ubuntu comparison checks and real offline report entry on a narrowly supported historical notice; demonstrate clear and conservative rendered outputs.",
       "next": "Check actual results and preserve independent candidate.",
       "retry_policy": "No duplicate active task and no retry of platform stopped tasks.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23742-23ba-707e-89d1-da9cd30287e7"
     }
   ]
 }
