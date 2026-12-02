@@ -2006,15 +2006,16 @@
     {
       "task_id": "woocommerce-node-component-20261202",
       "kind": "independent_defensive_open_source_application_component",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b103fe3-ea74-83ec-9c8b-85bdcf677032",
+        "platform_turn_id": "01a23779-a7d6-7128-bf53-8f1611a10788",
+        "task_link": "https://chatgpt.com/c/6b103fe3-ea74-83ec-9c8b-85bdcf677032"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T15:56:59.331Z",
+      "started_at": "2026-12-02T15:57:30.000Z",
+      "last_progress_at": "2026-12-02T15:57:41.268Z",
       "deadline_at": "2026-12-02T16:56:59.331Z",
-      "stage": "Pre-registered; admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "98e84253931f76b6cf0fd1aaf6dd4f8a527185ad",
         "published_historical_woo_commit": "89153b67a27a0bcbf983d4ffd020a86f90e493ec"
@@ -2022,7 +2023,8 @@
       "finish_condition": "Find a real released WooCommerce public JS component with a normal business invariant runnable in existing Node; execute directly using official unmodified source/built artifact, without deploy.",
       "next": "Keep whole-app runtime blocked; independent JS only. Read actual outcome.",
       "retry_policy": "No Docker or PHP install retries; no platform-stop bypass.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23779-a7d6-7128-bf53-8f1611a10788"
     }
   ]
 }
