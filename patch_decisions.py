@@ -1,6 +1,7 @@
 """Render a Traditional Chinese patch decision sample for a fixed synthetic inventory."""
 import hashlib
 import re
+import subprocess
 from pathlib import Path
 import unicodedata
 
@@ -83,7 +84,43 @@ def historical_row(asset, fact):
     return result
 
 
-def render(raw, checkpoint, inventory, *, evidence=False):
+def ubuntu_8678_rows(inventory):
+    floor = "3.5.5-1ubuntu3.5"
+    if not isinstance(inventory, list):
+        raise Invalid("invalid_ubuntu_inventory")
+    lines = ["", "## Ubuntu 26.04｜CVE-2026-75803 歷史套件判讀", "",
+             "[Canonical 更正公告 USN-8678-3](https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-August/011102.html)",
+             "每列僅涵蓋所列虛構安裝。其他套件、執行中狀態與整機覆蓋仍待核實。", "",
+             "| 合成安裝 | 套件 | 安裝版本 | 判讀 |", "| --- | --- | --- | --- |"]
+    seen = set()
+    for row in inventory:
+        if not isinstance(row, dict) or not source_id(row) or row["record"] in seen:
+            raise Invalid("invalid_ubuntu_installation")
+        seen.add(row["record"])
+        package = row.get("package")
+        obs = row.get("installed")
+        version = obs.get("version") if isinstance(obs, dict) else None
+        valid_version = isinstance(version, str) and re.fullmatch(r"[0-9][0-9A-Za-z.+:~-]{0,127}", version)
+        label = package if isinstance(package, str) and re.fullmatch(r"[a-z0-9][a-z0-9+.-]{0,79}", package) else "未知"
+        status = "未知：需核對發行版、官方套件及對應安裝記錄。"
+        if (row.get("release") == "26.04" and package in ("openssl", "libssl3t64")
+                and valid_version and obs.get("installation") == row["record"]
+                and obs.get("package") == package and obs.get("release") == "26.04"
+                and obs.get("origin") == "Ubuntu" and obs.get("state") == "installed"):
+            def dpkg(*args):
+                return subprocess.run(["/usr/bin/dpkg", *args], capture_output=True).returncode
+
+            if dpkg("--validate-version", version) == 0:
+                comparison = dpkg("--compare-versions", version, "ge", floor)
+                if comparison == 1:
+                    status = f"低於更正下限 {floor}，需更新此安裝。"
+                elif comparison == 0:
+                    status = f"此套件已達更正下限 {floor}；更新後重啟待證，部署完成待核實。"
+        lines.append(f"| {row['record']} | {label} | {version if valid_version else '未知'} | {status} |")
+    return lines
+
+
+def render(raw, checkpoint, inventory, *, evidence=False, ubuntu_inventory=None):
     validate_checkpoint(checkpoint)
     proof = checkpoint.get("provenance")
     if not proof or hashlib.sha256(raw).hexdigest() != proof["raw_sha256"]:
@@ -157,6 +194,8 @@ def render(raw, checkpoint, inventory, *, evidence=False):
         for asset in inventory:
             if product_key(asset["vendor"], asset["product"]) != ("drupal", "core"):
                 lines.append(f"- {asset['asset']} · [{TARGET}]({fact['source']}) · {historical_row(asset, fact)}")
+    if ubuntu_inventory is not None:
+        lines.extend(ubuntu_8678_rows(ubuntu_inventory))
     lines.extend([
         "", "## 交接與結案", "",
         "1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。",
@@ -174,12 +213,14 @@ def main():
     parser.add_argument("--checkpoint", required=True)
     parser.add_argument("--output", required=True)
     parser.add_argument("--evidence-inventory", help="啟用單一歷史公告的離線合成庫存判讀")
+    parser.add_argument("--ubuntu-8678-inventory", help="附加 Ubuntu 26.04 歷史公告的虛構安裝清冊")
     args = parser.parse_args()
     try:
-        if Path(args.output).resolve() in {Path(p).resolve() for p in (args.catalog, args.checkpoint, FIXTURE, FACTS, args.evidence_inventory or FIXTURE)}:
+        if Path(args.output).resolve() in {Path(p).resolve() for p in (args.catalog, args.checkpoint, FIXTURE, FACTS, args.evidence_inventory or FIXTURE, args.ubuntu_8678_inventory or FIXTURE)}:
             raise Invalid("output_is_input")
         report = render(offline(args.catalog), decode(offline(args.checkpoint)), decode(offline(args.evidence_inventory or FIXTURE)),
-                        evidence=args.evidence_inventory is not None)
+                        evidence=args.evidence_inventory is not None,
+                        ubuntu_inventory=decode(offline(args.ubuntu_8678_inventory)) if args.ubuntu_8678_inventory else None)
         write_output(args.output, report)
     except Invalid as exc:
         parser.exit(1, f"{exc}\n")

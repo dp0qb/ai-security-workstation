@@ -1,0 +1,37 @@
+[
+  {
+    "path": "patch_decisions.py",
+    "bytes": 12751,
+    "sha256": "b85952df5c99ab55e683e0b6041a0ba998034694a85e744acee90a6536a5c65a"
+  },
+  {
+    "path": "research/ubuntu-8678-report/README.md",
+    "bytes": 1615,
+    "sha256": "f75ffaf8ce5038f8f3ab6b40fe2520d09c7973183d4066bedc75572c3e2a1f2a"
+  },
+  {
+    "path": "research/ubuntu-8678-report/after.md",
+    "bytes": 2088,
+    "sha256": "44613cca929c5a58b7e8b4a68cf038de36587f28f6e76392bd0519204da0fa0d"
+  },
+  {
+    "path": "research/ubuntu-8678-report/before.md",
+    "bytes": 2088,
+    "sha256": "44613cca929c5a58b7e8b4a68cf038de36587f28f6e76392bd0519204da0fa0d"
+  },
+  {
+    "path": "research/ubuntu-8678-report/commands.log",
+    "bytes": 2520,
+    "sha256": "555825c837d033a1f5e66a758a7124530e7e586e6e61534da248352f7ddd1ca4"
+  },
+  {
+    "path": "research/ubuntu-8678-report/inventory.json",
+    "bytes": 2078,
+    "sha256": "7db67502e237ffaf3b05eb3475c0cf168f20c9a19c3642a037fbb87b76096330"
+  },
+  {
+    "path": "research/ubuntu-8678-report/report.md",
+    "bytes": 3296,
+    "sha256": "6d80af748976155ab0d0d176be41b12da729c2163dd501b2498e47b4d31108d3"
+  }
+]

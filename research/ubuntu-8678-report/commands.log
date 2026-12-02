@@ -1,0 +1,27 @@
+974   execve("/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python", ["python", "patch_decisions.py", "--catalog", "research/inventory-ambiguities/raw/synthetic-catalog.json", "--checkpoint", "research/inventory-ambiguities/raw/synthetic-checkpoint.json", "--output", "research/ubuntu-8678-report/report.md", "--ubuntu-8678-inventory", "research/ubuntu-8678-report/inventory.json"], 0x7ffe2e788f90 /* 68 vars */) = 0
+975   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--validate-version", "3.5.5-1ubuntu3.4"], 0x7ffdaac9e340 /* 68 vars */) = 0
+975   exit_group(0)                     = ?
+975   +++ exited with 0 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=975, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+976   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--compare-versions", "3.5.5-1ubuntu3.4", "ge", "3.5.5-1ubuntu3.5"], 0x7ffdaac9e340 /* 68 vars */) = 0
+976   exit_group(1)                     = ?
+976   +++ exited with 1 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=976, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+977   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--validate-version", "3.5.5-1ubuntu3.5"], 0x7ffdaac9e340 /* 68 vars */) = 0
+977   exit_group(0)                     = ?
+977   +++ exited with 0 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=977, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+978   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--compare-versions", "3.5.5-1ubuntu3.5", "ge", "3.5.5-1ubuntu3.5"], 0x7ffdaac9e340 /* 68 vars */) = 0
+978   exit_group(0)                     = ?
+978   +++ exited with 0 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=978, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+979   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--validate-version", "3.5.5-1ubuntu3.5"], 0x7ffdaac9e340 /* 68 vars */) = 0
+979   exit_group(0)                     = ?
+979   +++ exited with 0 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=979, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+980   execve("/usr/bin/dpkg", ["/usr/bin/dpkg", "--compare-versions", "3.5.5-1ubuntu3.5", "ge", "3.5.5-1ubuntu3.5"], 0x7ffdaac9e340 /* 68 vars */) = 0
+980   exit_group(0)                     = ?
+980   +++ exited with 0 +++
+974   --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=980, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+974   exit_group(0)                     = ?
+974   +++ exited with 0 +++

@@ -1,0 +1,93 @@
+[
+  {
+    "record": "LAB-old",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "LAB-old",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.4"
+    }
+  },
+  {
+    "record": "LAB-corrected",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "LAB-corrected",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "LAB-library",
+    "release": "26.04",
+    "package": "libssl3t64",
+    "installed": {
+      "installation": "LAB-library",
+      "release": "26.04",
+      "package": "libssl3t64",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "LAB-firmware",
+    "release": "26.04",
+    "package": "edk2",
+    "installed": {
+      "installation": "LAB-firmware",
+      "release": "26.04",
+      "package": "edk2",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "LAB-release",
+    "release": "24.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "LAB-release",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "LAB-wrong-install",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "LAB-other",
+      "release": "26.04",
+      "package": "openssl",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  },
+  {
+    "record": "LAB-wrong-package",
+    "release": "26.04",
+    "package": "openssl",
+    "installed": {
+      "installation": "LAB-wrong-package",
+      "release": "26.04",
+      "package": "libssl3t64",
+      "origin": "Ubuntu",
+      "state": "installed",
+      "version": "3.5.5-1ubuntu3.5"
+    }
+  }
+]
