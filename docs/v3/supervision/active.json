@@ -1794,22 +1794,24 @@
     {
       "task_id": "kev-due-date-business-boundary-20261202",
       "kind": "independent_defensive_operator_output_regression",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b1032fe-0bd8-83ec-8ea2-aca127af5030",
+        "platform_turn_id": "01a23747-42de-7290-9126-718384248243",
+        "task_link": "https://chatgpt.com/c/6b1032fe-0bd8-83ec-8ea2-aca127af5030"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T15:01:36.464Z",
+      "started_at": "2026-12-02T15:02:27.000Z",
+      "last_progress_at": "2026-12-02T15:02:39.811Z",
       "deadline_at": "2026-12-02T16:01:36.464Z",
-      "stage": "Pre-registered; admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "6a08636a1c7ce2d210d0666dc4a67d4be3117c42"
       },
       "finish_condition": "Actual user-visible output using a pinned public/local policy boundary and fictional data; distinguish vendor due date and operator deadline/date math.",
       "next": "Read original result and archive.",
       "retry_policy": "Do not duplicate or bypass a platform stop.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23747-42de-7290-9126-718384248243"
     }
   ]
 }
