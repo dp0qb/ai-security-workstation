@@ -1,0 +1,4 @@
+Python 3.12.14 AnyIO 4.14.2 SQLite 3.53.1 asyncio
+{"case": "drain", "accepted": ["sample-01", "sample-02", "sample-03"], "picked": ["sample-01", "sample-02", "sample-03"], "receipts": ["sample-01", "sample-02", "sample-03"], "readback": ["sample-01", "sample-02", "sample-03"], "unresolved": []}
+{"case": "cancel", "accepted": ["sample-01", "sample-02", "sample-03"], "picked": ["sample-01", "sample-02"], "receipts": ["sample-01"], "readback": ["sample-01"], "unresolved": ["sample-02", "sample-03"]}
+PASS
