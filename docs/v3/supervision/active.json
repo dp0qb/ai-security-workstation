@@ -1794,24 +1794,52 @@
     {
       "task_id": "kev-due-date-business-boundary-20261202",
       "kind": "independent_defensive_operator_output_regression",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b1032fe-0bd8-83ec-8ea2-aca127af5030",
         "platform_turn_id": "01a23747-42de-7290-9126-718384248243",
         "task_link": "https://chatgpt.com/c/6b1032fe-0bd8-83ec-8ea2-aca127af5030"
       },
       "started_at": "2026-12-02T15:02:27.000Z",
-      "last_progress_at": "2026-12-02T15:02:39.811Z",
+      "last_progress_at": "2026-12-02T15:12:56.000Z",
       "deadline_at": "2026-12-02T16:01:36.464Z",
-      "stage": "Native turn inProgress",
+      "stage": "Two real reports byte-identical across four fixed clock controls; due date is copied, not a local SLA.",
       "checkpoint": {
-        "research_commit": "6a08636a1c7ce2d210d0666dc4a67d4be3117c42"
+        "research_commit": "6a08636a1c7ce2d210d0666dc4a67d4be3117c42",
+        "archive_commit": "ac91e6e9e7987237b6974a1558522e1be73cab67",
+        "archive_path": "research/kev-date-semantics"
       },
       "finish_condition": "Actual user-visible output using a pinned public/local policy boundary and fictional data; distinguish vendor due date and operator deadline/date math.",
-      "next": "Read original result and archive.",
+      "next": "Close no-defect result; no expansion of report date logic.",
       "retry_policy": "Do not duplicate or bypass a platform stop.",
       "notice_required": false,
-      "execution_id": "01a23747-42de-7290-9126-718384248243"
+      "execution_id": "01a23747-42de-7290-9126-718384248243",
+      "result": {
+        "platform_duration_ms": 629056,
+        "clock_controls": 4,
+        "report_types": 2,
+        "date_bug": false
+      }
+    },
+    {
+      "task_id": "local-tls-certificate-controls-20261202",
+      "kind": "independent_defensive_tls_configuration_regression",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:13:40.317Z",
+      "deadline_at": "2026-12-02T16:13:40.317Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "dfe81d9f1aefb0f8f94a2e140ee8c851222fb4ad"
+      },
+      "finish_condition": "Actually exercise local TLS checks over own synthetic certificate identities; separate chain/hostname and do not expose key material.",
+      "next": "Read original native output and close limited result.",
+      "retry_policy": "Do not bypass platform restrictions or duplicate active work.",
+      "notice_required": false
     }
   ]
 }
