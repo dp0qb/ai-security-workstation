@@ -1231,7 +1231,7 @@
         "task_link": "https://chatgpt.com/c/6b10109d-e1fc-83ec-a49e-ed505af2500d"
       },
       "started_at": "2026-12-02T12:35:51.000Z",
-      "last_progress_at": "2026-12-02T12:39:29.000Z",
+      "last_progress_at": "2026-12-02T12:40:45.810Z",
       "deadline_at": "2026-12-02T13:35:11.588Z",
       "stage": "Native task completed; public patched-source and package verification passed; application runtime blocked by missing native PHP/database and Docker resource controls unsupported.",
       "checkpoint": {
@@ -1242,9 +1242,9 @@
         "manifest": "research/woocommerce-patched-normal-checkout-20261202/manifest.json"
       },
       "finish_condition": "Pinned patched source review and benign checkout/cart on owned disposable data with receipts, or explicit runtime blocker plus independently useful executed offline check.",
-      "next": "Do not retry the same Docker route. Check approved Dot native prerequisites, then run only if existing isolation requirements are met; if absent, choose a distinct defensive task.",
+      "next": "Pause only this runtime check until a supported ready PHP + MariaDB/MySQL + disposable WordPress environment exists. No re-run of the Docker branch or repeated installation/preflight loop. Keep verified package and source evidence.",
       "retry_policy": "Do not retry or bypass an explicit platform stop; stop unsupported prerequisites and retain verified defensive evidence.",
-      "notice_required": true,
+      "notice_required": false,
       "execution_id": "01a236c0-fa3a-767e-a9df-df16eceac4c8",
       "result": {
         "platform_duration_ms": 218596,
@@ -1254,8 +1254,17 @@
         "runtime_http_requests": 0,
         "browser_observed": false,
         "checkout_verified": false,
-        "new_vulnerability": false
-      }
+        "new_vulnerability": false,
+        "dot_native_preflight": {
+          "checked": "PATH and existing user workspace/shared/temp tool and fixture locations",
+          "php_found": false,
+          "mysql_or_mariadb_found": false,
+          "wp_fixture_found": false,
+          "environment": "Dot managed cloud",
+          "exit": 0
+        }
+      },
+      "notification_state": "sent"
     }
   ]
 }
