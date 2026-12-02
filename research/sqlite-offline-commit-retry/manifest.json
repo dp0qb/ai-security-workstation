@@ -1,0 +1,27 @@
+[
+  {
+    "path": "research/sqlite-offline-commit-retry/REPORT.zh-CN.md",
+    "bytes": 2273,
+    "sha256": "de48fe7b08395d7bf8bd99696a1d31a364d6b12b308952addd09277c5fc420d1"
+  },
+  {
+    "path": "research/sqlite-offline-commit-retry/regression.py",
+    "bytes": 3670,
+    "sha256": "d7e2067f523c3dfbfce69fe0d94f7450c4cc37b4577e56e808d4ac0b3eb945cb"
+  },
+  {
+    "path": "research/sqlite-offline-commit-retry/raw.stdout",
+    "bytes": 8403,
+    "sha256": "c9370ad76b5ecf4d4a87e9aa5f2688d873646b8adadb57f8d50aa9adf8dd952e"
+  },
+  {
+    "path": "research/sqlite-offline-commit-retry/raw.stderr",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "research/sqlite-offline-commit-retry/run.exit",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  }
+]
