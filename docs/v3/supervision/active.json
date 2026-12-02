@@ -1452,22 +1452,24 @@
     {
       "task_id": "patch-evidence-independent-review-20261202",
       "kind": "independent_defensive_review_of_candidate",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b101fbe-7130-83ec-87d1-773037553029",
+        "platform_turn_id": "01a236fc-137c-7456-99ad-3ba1f1a1c10c",
+        "task_link": "https://chatgpt.com/c/6b101fbe-7130-83ec-87d1-773037553029"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T13:39:48.749Z",
+      "started_at": "2026-12-02T13:40:19.000Z",
+      "last_progress_at": "2026-12-02T13:40:29.481Z",
       "deadline_at": "2026-12-02T14:39:48.749Z",
-      "stage": "Pre-registered; platform admission pending.",
+      "stage": "Native turn verified inProgress",
       "checkpoint": {
         "research_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0"
       },
       "finish_condition": "Independent reviewer tests realistic ambiguous offline patch evidence and documents whether candidate advice remains conservative, without merging.",
       "next": "Verify reviewer outputs and prioritize any materially incorrect conclusion.",
       "retry_policy": "No duplicate task or retry of platform stops.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236fc-137c-7456-99ad-3ba1f1a1c10c"
     }
   ]
 }
