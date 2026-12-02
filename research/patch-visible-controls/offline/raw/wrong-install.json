@@ -1,0 +1,28 @@
+[
+  {
+    "asset": "LAB-纸鹤",
+    "vendor": "Drupal",
+    "product": "Core",
+    "upstream_version": "10.6.23",
+    "upstream_channel": "upstream",
+    "update_completed": true,
+    "inventory_complete": true,
+    "bundled_components": [],
+    "installed": {
+      "record": "LAB-install-1",
+      "component": "composer:drupal/core",
+      "version": "10.6.23",
+      "line": "10.6",
+      "channel": "upstream"
+    },
+    "completion": {
+      "record": "LAB-update-1",
+      "advisory": "CVE-2026-136716",
+      "component": "composer:drupal/core",
+      "version": "10.6.23",
+      "installation": "LAB-other",
+      "step": "vendor-update-completion",
+      "completed": true
+    }
+  }
+]

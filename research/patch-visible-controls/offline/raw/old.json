@@ -1,0 +1,19 @@
+[
+  {
+    "asset": "LAB-纸鹤",
+    "vendor": "Drupal",
+    "product": "Core",
+    "upstream_version": "10.6.22",
+    "upstream_channel": "upstream",
+    "update_completed": false,
+    "inventory_complete": true,
+    "bundled_components": [],
+    "installed": {
+      "record": "LAB-install-1",
+      "component": "composer:drupal/core",
+      "version": "10.6.22",
+      "line": "10.6",
+      "channel": "upstream"
+    }
+  }
+]

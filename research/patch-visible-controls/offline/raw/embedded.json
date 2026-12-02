@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "LAB-纸鹤",
+    "vendor": "Example Fixture",
+    "product": "Paper Ledger",
+    "upstream_version": "1.0.0",
+    "upstream_channel": "upstream",
+    "update_completed": true,
+    "inventory_complete": true,
+    "bundled_components": [],
+    "scope": {
+      "record": "LAB-scope-1",
+      "verified_complete": true,
+      "canonical_components_including_bundled": [
+        "fixture:paper-ledger",
+        "composer:drupal/core"
+      ]
+    }
+  }
+]

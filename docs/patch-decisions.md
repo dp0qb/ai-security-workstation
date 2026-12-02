@@ -22,3 +22,20 @@ cmp reports/patch-decisions.zh-TW.md work/patch-decisions.zh-TW.md
 
 輸入固定使用[合成資產清單](../tests/fixtures/synthetic-inventory.json)。維護時只修改
 合成資料。變更後先執行離線測試，再比對來源連結、狀態標示、未匹配項及預期順序。
+
+### 單一歷史公告的證據模式
+
+加上 `--evidence-inventory 本機合成清單.json` 可讀取自選清單。未加參數時沿用原固定清單與文字。
+本模式只解讀 CVE-2026-136716、上游 Drupal Core 10.6 正式三段版本，廠商下限取自
+凍結且校驗摘要的 A8 approved-facts.json。安裝記錄須指明正式套件、版本、通道、發布線及記錄編號。
+完成記錄須指向同次安裝、版本、公告及廠商要求的步驟。清冊的完整性聲明須涵蓋內嵌組件，
+帶有記錄編號並使用已知識別碼。記錄均為本機演練資料，程式無法獨立認證記錄出具人。
+
+[六組既有原始結果](../research/patch-visible-controls/raw/results.json)可與
+[新版輸入及完整 Markdown](../research/patch-visible-controls/offline/raw)逐項比對。
+取得上文指定摘要的目錄後，在倉庫根目錄執行：
+
+```sh
+python3 research/patch-visible-controls/offline/replay.py work/sample-catalog.json /tmp/patch-after
+diff -qr research/patch-visible-controls/offline/raw /tmp/patch-after
+```

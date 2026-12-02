@@ -1,5 +1,6 @@
 """Render a Traditional Chinese patch decision sample for a fixed synthetic inventory."""
 import hashlib
+import re
 from pathlib import Path
 import unicodedata
 
@@ -19,7 +20,67 @@ def product_key(vendor, product):
     return canonical_label(vendor), canonical_label(product)
 
 
-def render(raw, checkpoint, inventory):
+TARGET = "CVE-2026-136716"
+FACTS = Path(__file__).resolve().parent / "docs/a8-comparator/evidence-prototype/approved-facts.json"
+FACTS_SHA = "959c8302f30cef413755d54db79eda74e1ccec086c12cbf1741494d97eab06b9"
+# Only identities with explicit mappings in this synthetic exercise can exclude a match.
+IDENTITIES = {("drupal", "core"): "composer:drupal/core",
+              ("example fixture", "paper ledger"): "fixture:paper-ledger"}
+TRIPLET = re.compile(r"(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})\.(0|[1-9][0-9]{0,5})")
+
+
+def frozen_fact():
+    raw = offline(FACTS)
+    if hashlib.sha256(raw).hexdigest() != FACTS_SHA:
+        raise Invalid("approved_fact_digest_mismatch")
+    return decode(raw)["advisories"][TARGET]
+
+
+def source_id(record):
+    value = record.get("record")
+    return isinstance(value, str) and re.fullmatch(r"[A-Za-z0-9_-]{1,80}", value)
+
+
+def historical_row(asset, fact):
+    component = fact["component"]
+    identity = IDENTITIES.get(product_key(asset["vendor"], asset["product"]))
+    scope = asset.get("scope")
+    if identity != component:
+        if isinstance(scope, dict) and source_id(scope) and scope.get("verified_complete") is True:
+            items = scope.get("canonical_components_including_bundled")
+            if (asset.get("inventory_complete", True) is True
+                    and asset.get("bundled_components", []) == []
+                    and identity and isinstance(items, list) and identity in items
+                    and all(isinstance(i, str) and i in IDENTITIES.values() for i in items)
+                    and component not in items):
+                return f"不適用於受檢範圍（完整組件清冊 {scope['record']}）"
+        return "待核實：核對含內嵌組件及正式套件識別碼的完整清冊。"
+    observation = asset.get("installed")
+    if not isinstance(observation, dict) or not source_id(observation):
+        return "待核實：核對有記錄編號的現行安裝版本清單。"
+    version = observation.get("version")
+    match = TRIPLET.fullmatch(version) if isinstance(version, str) else None
+    if (not match or observation.get("component") != component
+            or asset.get("upstream_version", version) != version):
+        return "待核實：核對現行套件識別碼及完整正式版本記錄。"
+    line = ".".join(match.groups()[:2])
+    floor = fact["release_lines"].get(line)
+    if not floor or observation.get("line") != line or observation.get("channel") != "upstream" or asset.get("upstream_channel", "upstream") != "upstream":
+        return "待核實：核對此發行通道與發布線的廠商公告或回移修補記錄。"
+    basis = f"{version}，上游 {line} 下限 {floor}，安裝記錄 {observation['record']}"
+    if tuple(map(int, match.groups())) < tuple(map(int, floor.split("."))):
+        return f"低於此公告修補下限，列為修補候選（{basis}）。"
+    completion = asset.get("completion")
+    expected = dict(advisory=TARGET, component=component, version=version,
+                    installation=observation["record"], step=fact["completion"])
+    if (not isinstance(completion, dict) or not source_id(completion)
+            or asset.get("update_completed", True) is not True or completion.get("completed") is not True
+            or any(completion.get(k) != v for k, v in expected.items())):
+        return f"待核實：核對對應本次安裝及廠商必要更新步驟的完成記錄（{basis}）。"
+    return f"已達此歷史公告下限（{basis}，完成記錄 {completion['record']}）。"
+
+
+def render(raw, checkpoint, inventory, *, evidence=False):
     validate_checkpoint(checkpoint)
     proof = checkpoint.get("provenance")
     if not proof or hashlib.sha256(raw).hexdigest() != proof["raw_sha256"]:
@@ -47,30 +108,52 @@ def render(raw, checkpoint, inventory):
         "| 處理順序 | 合成資產 | 公告證據 | 加入日／目錄期限 | 版本／適用性／修補 | 接手人與下一步 |",
         "| --- | --- | --- | --- | --- | --- |",
     ]
+    if not isinstance(inventory, list) or any(
+        not isinstance(row, dict) or any(not isinstance(row.get(k), str) or not row[k].strip()
+                                        for k in ("asset", "vendor", "product")) for row in inventory
+    ):
+        raise Invalid("invalid_inventory")
+    if evidence:
+        if TARGET not in by_product.get(("drupal", "core"), set()):
+            raise Invalid("target_advisory_catalog_mismatch")
+        if len({row["asset"] for row in inventory}) != len(inventory):
+            raise Invalid("ambiguous_asset_evidence")
+        fact = frozen_fact()
     matches = []
     unmatched = []
     for asset in inventory:
         key = product_key(asset["vendor"], asset["product"])
         ids = by_product.get(key)
         if ids:
-            matches.extend((cve, asset["asset"]) for cve in ids)
+            matches.extend((cve, asset) for cve in ids)
         else:
             unmatched.append(asset)
     matches.sort(key=lambda match: (
-        entries[match[0]]["ransomware"] != "Known", entries[match[0]]["due"], match[0], match[1],
+        entries[match[0]]["ransomware"] != "Known", entries[match[0]]["due"], match[0], match[1]["asset"],
     ))
     for cve, asset in matches:
         entry = entries[cve]
         priority = "優先確認" if entry["ransomware"] == "Known" else "排入確認"
+        status = "未評估／未評估／未評估"
+        action = "資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。"
+        if evidence and cve == TARGET:
+            status = historical_row(asset, fact)
+            action = f"[凍結廠商公告]({fact['source']})"
         lines.append(
-            f"| {priority} | {asset} | [{cve}]({CISA}?search_api_fulltext={cve}) | "
-            f"{entry['added']}／{entry['due']} | 未評估／未評估／未評估 | "
-            "資產負責人核對安裝版本與供應商公告，確認後交變更窗口排程。 |"
+            f"| {priority} | {asset['asset']} | [{cve}]({CISA}?search_api_fulltext={cve}) | "
+            f"{entry['added']}／{entry['due']} | {status} | {action} |"
         )
     lines.extend(["", "## 無精確名稱匹配", ""])
     for asset in unmatched:
+        if evidence:
+            lines.append(f"- {asset['asset']}（{asset['vendor']}／{asset['product']}）未命中目錄正式名稱。")
+            continue
         lines.append(f"- {asset['asset']}（{asset['vendor']}／{asset['product']}）"
                      "待資產負責人確認正式名稱。版本、適用性與修補均未評估。")
+    if evidence:
+        for asset in inventory:
+            if product_key(asset["vendor"], asset["product"]) != ("drupal", "core"):
+                lines.append(f"- {asset['asset']} · [{TARGET}]({fact['source']}) · {historical_row(asset, fact)}")
     lines.extend([
         "", "## 交接與結案", "",
         "1. 資產負責人記錄實際產品、版本及供應商公告，將候選項標為適用、不適用或待釐清。",
@@ -87,11 +170,13 @@ def main():
     parser.add_argument("--catalog", required=True)
     parser.add_argument("--checkpoint", required=True)
     parser.add_argument("--output", required=True)
+    parser.add_argument("--evidence-inventory", help="啟用單一歷史公告的離線合成庫存判讀")
     args = parser.parse_args()
     try:
-        if Path(args.output).resolve() in {Path(p).resolve() for p in (args.catalog, args.checkpoint, FIXTURE)}:
+        if Path(args.output).resolve() in {Path(p).resolve() for p in (args.catalog, args.checkpoint, FIXTURE, FACTS, args.evidence_inventory or FIXTURE)}:
             raise Invalid("output_is_input")
-        report = render(offline(args.catalog), decode(offline(args.checkpoint)), decode(offline(FIXTURE)))
+        report = render(offline(args.catalog), decode(offline(args.checkpoint)), decode(offline(args.evidence_inventory or FIXTURE)),
+                        evidence=args.evidence_inventory is not None)
         write_output(args.output, report)
     except Invalid as exc:
         parser.exit(1, f"{exc}\n")
