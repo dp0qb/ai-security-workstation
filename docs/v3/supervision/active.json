@@ -1301,24 +1301,53 @@
     {
       "task_id": "python-dependency-inventory-20261202",
       "kind": "independent_defensive_dependency_inventory",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b10184c-28fc-83ec-8221-6be48c398011",
         "platform_turn_id": "01a236de-fb32-72ca-8fba-05fd857d53de",
         "task_link": "https://chatgpt.com/c/6b10184c-28fc-83ec-8221-6be48c398011"
       },
       "started_at": "2026-12-02T13:08:32.000Z",
-      "last_progress_at": "2026-12-02T13:08:49.028Z",
+      "last_progress_at": "2026-12-02T13:11:43.000Z",
       "deadline_at": "2026-12-02T14:08:02.100Z",
-      "stage": "Native turn confirmed inProgress; evidence pending.",
+      "stage": "Native completed; original default and extra CLI results and regression result read back.",
       "checkpoint": {
-        "research_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d"
+        "research_commit": "9f6d7d777fdebe5f916c7dbe8bff8d2d432f882d",
+        "archive_commit": "5aee4ee3bccc1b0b8005527eee60e66b2fca79de",
+        "archive_path": "research/dependency-markers"
       },
       "finish_condition": "Actual offline validation of mandatory, optional and conditional dependencies with executable checks, raw evidence and conclusion.",
-      "next": "Confirm native thread admission and check original result on completion.",
+      "next": "Use only for explicitly chosen deployment extras and direct dependencies; move to patch decision evidence.",
       "retry_policy": "Do not duplicate a running turn or retry a platform stop.",
       "notice_required": false,
-      "execution_id": "01a236de-fb32-72ca-8fba-05fd857d53de"
+      "execution_id": "01a236de-fb32-72ca-8fba-05fd857d53de",
+      "result": {
+        "platform_duration_ms": 190708,
+        "checks_passed": 5,
+        "default_required": 2,
+        "trio_required": 3,
+        "trio_missing": 1
+      }
+    },
+    {
+      "task_id": "patch-pack-decision-evidence-20261202",
+      "kind": "independent_defensive_report_correctness",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T13:12:12.308Z",
+      "deadline_at": "2026-12-02T14:12:12.308Z",
+      "stage": "Pre-registered for independent task; admission not yet confirmed.",
+      "checkpoint": {
+        "research_commit": "78d21cd5329c32975b69266ab20ac162c53ba88f"
+      },
+      "finish_condition": "Execute a real existing offline patch decision/report entry point; independently verify version or evidence classification. Keep frozen trial unmodified.",
+      "next": "Read original task and results after native completion.",
+      "retry_policy": "Do not duplicate or retry a platform stopped operation.",
+      "notice_required": false
     }
   ]
 }
