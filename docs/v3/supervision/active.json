@@ -1393,22 +1393,24 @@
     {
       "task_id": "ubuntu-advisory-version-controls-20261202",
       "kind": "independent_defensive_vendor_package_version_evaluation",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b101dd3-2748-83ec-9779-740cab38a015",
+        "platform_turn_id": "01a236f4-960f-7685-8074-6f57b4355c4f",
+        "task_link": "https://chatgpt.com/c/6b101dd3-2748-83ec-9779-740cab38a015"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T13:31:26.740Z",
+      "started_at": "2026-12-02T13:32:08.000Z",
+      "last_progress_at": "2026-12-02T13:32:23.599Z",
       "deadline_at": "2026-12-02T14:31:26.740Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn verified inProgress; results not yet available.",
       "checkpoint": {
         "research_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0"
       },
       "finish_condition": "Execute native distro package comparison on fictional inventories with vendor notice corrections, package/release matching and reboot-evidence separation.",
       "next": "Confirm thread and exact run; obtain original logs on completion.",
       "retry_policy": "Do not retry platform stops or duplicate active execution.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236f4-960f-7685-8074-6f57b4355c4f"
     }
   ]
 }
