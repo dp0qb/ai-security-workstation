@@ -1,0 +1,41 @@
+[
+  {
+    "id": "fictional-release-fixture@1.0.0",
+    "name": "fictional-release-fixture",
+    "version": "1.0.0",
+    "size": 332,
+    "unpackedSize": 171,
+    "shasum": "6db87a18b8bc70611777d0058c0b2dc7c46965ce",
+    "integrity": "sha512-WGKwWfKzL/2tIcYBha7GTdxr0QsR5XyZxr4O/H+UBmy2fOEhipo01Q/+FAetOMqvxPdSbvpgexULx6nkojFW/g==",
+    "filename": "fictional-release-fixture-1.0.0.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 12,
+        "mode": 384
+      },
+      {
+        "path": "README.md",
+        "size": 20,
+        "mode": 384
+      },
+      {
+        "path": "dist/public.txt",
+        "size": 21,
+        "mode": 384
+      },
+      {
+        "path": "entry.js",
+        "size": 21,
+        "mode": 384
+      },
+      {
+        "path": "package.json",
+        "size": 97,
+        "mode": 384
+      }
+    ],
+    "entryCount": 5,
+    "bundled": []
+  }
+]

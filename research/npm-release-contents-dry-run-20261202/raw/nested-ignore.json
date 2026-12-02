@@ -1,0 +1,38 @@
+{
+  "input": [
+    ".npmignore",
+    "LICENSE",
+    "README.md",
+    "dist/.npmignore",
+    "dist/draft.txt",
+    "dist/public.txt",
+    "entry.js",
+    "internal/notes.md",
+    "package.json"
+  ],
+  "expected": [
+    "LICENSE",
+    "README.md",
+    "dist/public.txt",
+    "entry.js",
+    "package.json"
+  ],
+  "observed": [
+    "LICENSE",
+    "README.md",
+    "dist/public.txt",
+    "entry.js",
+    "package.json"
+  ],
+  "after": [
+    ".npmignore",
+    "LICENSE",
+    "README.md",
+    "dist/.npmignore",
+    "dist/draft.txt",
+    "dist/public.txt",
+    "entry.js",
+    "internal/notes.md",
+    "package.json"
+  ]
+}
