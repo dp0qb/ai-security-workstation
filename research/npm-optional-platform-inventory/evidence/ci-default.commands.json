@@ -1,0 +1,32 @@
+[
+  {
+    "argv": [
+      "npm",
+      "ci"
+    ],
+    "stdout": "\nadded 2 packages in 212ms\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "npm",
+      "ls",
+      "--all",
+      "--json"
+    ],
+    "stdout": "{\n  \"version\": \"1.0.0\",\n  \"name\": \"fixture-root\",\n  \"dependencies\": {\n    \"fixture-compatible\": {\n      \"version\": \"1.0.0\",\n      \"resolved\": \"file:/tmp/tmps133a9zc/fixture-compatible.tgz\",\n      \"overridden\": false\n    },\n    \"fixture-incompatible\": {},\n    \"fixture-required\": {\n      \"version\": \"1.0.0\",\n      \"resolved\": \"file:/tmp/tmps133a9zc/fixture-required.tgz\",\n      \"overridden\": false\n    }\n  }\n}\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "npm",
+      "ls",
+      "--all"
+    ],
+    "stdout": "fixture-root@1.0.0 /tmp/tmps133a9zc/ci-default\n+-- fixture-compatible@1.0.0\n+-- UNMET OPTIONAL DEPENDENCY fixture-incompatible@file:../fixture-incompatible.tgz\n`-- fixture-required@1.0.0\n\n",
+    "stderr": "",
+    "exit": 0
+  }
+]

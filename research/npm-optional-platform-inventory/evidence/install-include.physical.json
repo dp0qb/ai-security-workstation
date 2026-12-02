@@ -1,0 +1,13 @@
+{
+  "fixture-compatible": {
+    "name": "fixture-compatible",
+    "version": "1.0.0",
+    "os": [
+      "linux"
+    ]
+  },
+  "fixture-required": {
+    "name": "fixture-required",
+    "version": "1.0.0"
+  }
+}

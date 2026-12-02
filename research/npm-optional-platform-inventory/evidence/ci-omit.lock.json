@@ -1,0 +1,42 @@
+{
+  "name": "fixture-root",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "fixture-root",
+      "version": "1.0.0",
+      "dependencies": {
+        "fixture-required": "file:../fixture-required.tgz"
+      },
+      "optionalDependencies": {
+        "fixture-compatible": "file:../fixture-compatible.tgz",
+        "fixture-incompatible": "file:../fixture-incompatible.tgz"
+      }
+    },
+    "node_modules/fixture-compatible": {
+      "version": "1.0.0",
+      "resolved": "file:../fixture-compatible.tgz",
+      "integrity": "sha512-WAfs43mPd9Y39AWX9ANeZl/9W2OQFtV0qKcvZkdCfXVtOi68dPWbbSUGaKPOU97hA/t/Rnkk8A7DuyyImGiePw==",
+      "optional": true,
+      "os": [
+        "linux"
+      ]
+    },
+    "node_modules/fixture-incompatible": {
+      "version": "1.0.0",
+      "resolved": "file:../fixture-incompatible.tgz",
+      "integrity": "sha512-2598ikHeM1J2teeshQB64T05/hNydetRziQLWruAgqtugeUFpkSByn8V9jsmKshgyCz1+aCMqtn8RFe2Z/hhsA==",
+      "optional": true,
+      "os": [
+        "win32"
+      ]
+    },
+    "node_modules/fixture-required": {
+      "version": "1.0.0",
+      "resolved": "file:../fixture-required.tgz",
+      "integrity": "sha512-bC9BMn9l0qFMzc7evz9XiT2gwCkiUbmG8ipX88ipTBINzO2DrDkVH18IN0P+VEvvNXJ4ANsEzAzwzVy+bFoMZg=="
+    }
+  }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "argv": [
+      "npm",
+      "ci",
+      "--omit=optional"
+    ],
+    "stdout": "\nadded 1 package in 226ms\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "npm",
+      "ls",
+      "--all",
+      "--json"
+    ],
+    "stdout": "{\n  \"version\": \"1.0.0\",\n  \"name\": \"fixture-root\",\n  \"dependencies\": {\n    \"fixture-compatible\": {},\n    \"fixture-incompatible\": {},\n    \"fixture-required\": {\n      \"version\": \"1.0.0\",\n      \"resolved\": \"file:/tmp/tmps133a9zc/fixture-required.tgz\",\n      \"overridden\": false\n    }\n  }\n}\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "npm",
+      "ls",
+      "--all"
+    ],
+    "stdout": "fixture-root@1.0.0 /tmp/tmps133a9zc/ci-omit\n+-- UNMET OPTIONAL DEPENDENCY fixture-compatible@file:../fixture-compatible.tgz\n+-- UNMET OPTIONAL DEPENDENCY fixture-incompatible@file:../fixture-incompatible.tgz\n`-- fixture-required@1.0.0\n\n",
+    "stderr": "",
+    "exit": 0
+  }
+]

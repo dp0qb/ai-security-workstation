@@ -1,0 +1,40 @@
+[
+  {
+    "argv": [
+      "node",
+      "-p",
+      "process.platform"
+    ],
+    "stdout": "linux\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "node",
+      "-p",
+      "process.arch"
+    ],
+    "stdout": "x64\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "node",
+      "-v"
+    ],
+    "stdout": "v24.22.3\n",
+    "stderr": "",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "npm",
+      "-v"
+    ],
+    "stdout": "11.19.1\n",
+    "stderr": "",
+    "exit": 0
+  }
+]
