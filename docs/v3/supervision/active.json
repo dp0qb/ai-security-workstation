@@ -1362,22 +1362,24 @@
     {
       "task_id": "patch-pack-evidence-fix-20261202",
       "kind": "independent_defensive_report_fix",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b101c02-a84c-83ec-821b-1ff2e5761023",
+        "platform_turn_id": "01a236ed-8006-7675-8c0d-85c5a9b18d2b",
+        "task_link": "https://chatgpt.com/c/6b101c02-a84c-83ec-821b-1ff2e5761023"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T13:23:53.599Z",
+      "started_at": "2026-12-02T13:24:24.000Z",
+      "last_progress_at": "2026-12-02T13:24:34.793Z",
       "deadline_at": "2026-12-02T14:23:53.599Z",
-      "stage": "Pre-registered, no platform admission yet.",
+      "stage": "Native turn verified inProgress, patch output pending.",
       "checkpoint": {
         "research_commit": "11e5cfd981eeee38b209a483483f9a6eccb86c57"
       },
       "finish_condition": "A runnable opt-in evidence propagation patch, existing opaque inputs retain unknown, with logged before/after regressions.",
       "next": "Read completion and archive before considering adoption.",
       "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236ed-8006-7675-8c0d-85c5a9b18d2b"
     }
   ]
 }
