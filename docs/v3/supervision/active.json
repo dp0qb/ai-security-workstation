@@ -1731,22 +1731,24 @@
     {
       "task_id": "node-report-data-validation-20261202",
       "kind": "independent_defensive_generated_tool_review",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b103080-cb2c-83ec-9d7d-61ac4219d01b",
+        "platform_turn_id": "01a2373d-880a-72a5-9487-add448201ee2",
+        "task_link": "https://chatgpt.com/c/6b103080-cb2c-83ec-9d7d-61ac4219d01b"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:51:19.804Z",
+      "started_at": "2026-12-02T14:51:50.000Z",
+      "last_progress_at": "2026-12-02T14:52:00.720Z",
       "deadline_at": "2026-12-02T15:51:19.804Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "48d8fbbba49a8bdc1ee81f3c578359e692081b7d"
       },
       "finish_condition": "Review generated reporting CLI for explicitly defined numeric and file integrity contract, run tests and implement narrow defensive patch only if supported.",
       "next": "Verify actual original results and preserve archive.",
       "retry_policy": "No duplicate runs or bypass of platform stops.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a2373d-880a-72a5-9487-add448201ee2"
     }
   ]
 }
