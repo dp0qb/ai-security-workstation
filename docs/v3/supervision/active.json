@@ -1362,24 +1362,53 @@
     {
       "task_id": "patch-pack-evidence-fix-20261202",
       "kind": "independent_defensive_report_fix",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b101c02-a84c-83ec-821b-1ff2e5761023",
         "platform_turn_id": "01a236ed-8006-7675-8c0d-85c5a9b18d2b",
         "task_link": "https://chatgpt.com/c/6b101c02-a84c-83ec-821b-1ff2e5761023"
       },
       "started_at": "2026-12-02T13:24:24.000Z",
-      "last_progress_at": "2026-12-02T13:24:34.793Z",
+      "last_progress_at": "2026-12-02T13:31:01.000Z",
       "deadline_at": "2026-12-02T14:23:53.599Z",
-      "stage": "Native turn verified inProgress, patch output pending.",
+      "stage": "Native patch complete; candidate only, report evidence paths read back.",
       "checkpoint": {
-        "research_commit": "11e5cfd981eeee38b209a483483f9a6eccb86c57"
+        "research_commit": "11e5cfd981eeee38b209a483483f9a6eccb86c57",
+        "archive_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0",
+        "archive_path": "research/patch-visible-controls/offline"
       },
       "finish_condition": "A runnable opt-in evidence propagation patch, existing opaque inputs retain unknown, with logged before/after regressions.",
-      "next": "Read completion and archive before considering adoption.",
+      "next": "Keep candidate independent; do not generalize upstream comparisons to distro package versions.",
       "retry_policy": "Do not duplicate or restart platform-stopped tasks.",
       "notice_required": false,
-      "execution_id": "01a236ed-8006-7675-8c0d-85c5a9b18d2b"
+      "execution_id": "01a236ed-8006-7675-8c0d-85c5a9b18d2b",
+      "result": {
+        "platform_duration_ms": 396744,
+        "controls_passed": 10,
+        "existing_tests_passed": 16,
+        "legacy_bytes_unchanged": true,
+        "merged": false
+      }
+    },
+    {
+      "task_id": "ubuntu-advisory-version-controls-20261202",
+      "kind": "independent_defensive_vendor_package_version_evaluation",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T13:31:26.740Z",
+      "deadline_at": "2026-12-02T14:31:26.740Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "84f3c348c796d840ba1e7f2cb590e306f1ff79d0"
+      },
+      "finish_condition": "Execute native distro package comparison on fictional inventories with vendor notice corrections, package/release matching and reboot-evidence separation.",
+      "next": "Confirm thread and exact run; obtain original logs on completion.",
+      "retry_policy": "Do not retry platform stops or duplicate active execution.",
+      "notice_required": false
     }
   ]
 }
