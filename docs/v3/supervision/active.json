@@ -1332,22 +1332,24 @@
     {
       "task_id": "patch-pack-decision-evidence-20261202",
       "kind": "independent_defensive_report_correctness",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b101946-515c-83ec-9551-31178c7c7023",
+        "platform_turn_id": "01a236e2-d1ac-70d6-873b-55ce4923b577",
+        "task_link": "https://chatgpt.com/c/6b101946-515c-83ec-9551-31178c7c7023"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T13:12:12.308Z",
+      "started_at": "2026-12-02T13:12:44.000Z",
+      "last_progress_at": "2026-12-02T13:12:57.015Z",
       "deadline_at": "2026-12-02T14:12:12.308Z",
-      "stage": "Pre-registered for independent task; admission not yet confirmed.",
+      "stage": "Native turn confirmed inProgress; test outputs not yet available.",
       "checkpoint": {
         "research_commit": "78d21cd5329c32975b69266ab20ac162c53ba88f"
       },
       "finish_condition": "Execute a real existing offline patch decision/report entry point; independently verify version or evidence classification. Keep frozen trial unmodified.",
       "next": "Read original task and results after native completion.",
       "retry_policy": "Do not duplicate or retry a platform stopped operation.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a236e2-d1ac-70d6-873b-55ce4923b577"
     }
   ]
 }
