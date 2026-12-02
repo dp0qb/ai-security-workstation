@@ -1853,24 +1853,53 @@
     {
       "task_id": "httpx-owned-app-response-contract-20261202",
       "kind": "independent_defensive_application_integration",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b1036d5-146c-83ec-8f3b-2025a85ed012",
         "platform_turn_id": "01a23756-4329-7140-92fa-e505d024f989",
         "task_link": "https://chatgpt.com/c/6b1036d5-146c-83ec-8f3b-2025a85ed012"
       },
       "started_at": "2026-12-02T15:18:50.000Z",
-      "last_progress_at": "2026-12-02T15:19:03.259Z",
+      "last_progress_at": "2026-12-02T15:23:30.000Z",
       "deadline_at": "2026-12-02T16:18:10.660Z",
-      "stage": "Native turn inProgress",
+      "stage": "Independent original records confirm all five HTTP requests match committed business state and expected uncertainty.",
       "checkpoint": {
-        "research_commit": "cec0c30d8446a6f81b6e25fad98fc0ded6a6f5eb"
+        "research_commit": "cec0c30d8446a6f81b6e25fad98fc0ded6a6f5eb",
+        "archive_commit": "c74cc750c6bbcbcff83eaaa194d7ce841bb7a60e",
+        "archive_path": "research/httpx-owned-job-receipts"
       },
       "finish_condition": "Actual owned in-process app and HTTPX normal integration; compare operator outcomes and persistent job state when 202, 200 and ordinary unavailable occur.",
-      "next": "Check original task, archive, and decide whether any demonstrated issue merits further work.",
+      "next": "Close bounded local application integration; not a production service.",
       "retry_policy": "Do not duplicate or re-run a platform stop.",
       "notice_required": false,
-      "execution_id": "01a23756-4329-7140-92fa-e505d024f989"
+      "execution_id": "01a23756-4329-7140-92fa-e505d024f989",
+      "result": {
+        "platform_duration_ms": 279617,
+        "actual_requests": 5,
+        "readback_each": true,
+        "real_network": false
+      }
+    },
+    {
+      "task_id": "patch-shareable-evidence-e2e-20261202",
+      "kind": "independent_defensive_product_demonstrator",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:24:17.640Z",
+      "deadline_at": "2026-12-02T16:24:17.640Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "report_commit": "cba8c108e9308aae96a88307a3084a2bfd222b47",
+        "export_commit": "9cb6a0e154b0d5647e7b002277beb02798fe242f"
+      },
+      "finish_condition": "Run the actual report and evidence exporter together on a new public-safe sample, confirm Chinese report and approved fact handoff remain aligned.",
+      "next": "Read actual native outcome; do not publish or contact outside parties.",
+      "retry_policy": "No duplicate active task and no retry of platform stops.",
+      "notice_required": false
     }
   ]
 }
