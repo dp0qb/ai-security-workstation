@@ -1824,24 +1824,51 @@
     {
       "task_id": "local-tls-certificate-controls-20261202",
       "kind": "independent_defensive_tls_configuration_regression",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b1035bd-bac0-83ec-9a22-f56733505028",
         "platform_turn_id": "01a23751-fdcd-71ad-b21d-96c6d6b0601f",
         "task_link": "https://chatgpt.com/c/6b1035bd-bac0-83ec-9a22-f56733505028"
       },
       "started_at": "2026-12-02T15:14:11.000Z",
-      "last_progress_at": "2026-12-02T15:14:21.995Z",
+      "last_progress_at": "2026-12-02T15:17:40.000Z",
       "deadline_at": "2026-12-02T16:13:40.317Z",
-      "stage": "Native turn inProgress",
+      "stage": "Six native OpenSSL certificate validation results checked against archived commands and outputs; no handshake.",
       "checkpoint": {
-        "research_commit": "dfe81d9f1aefb0f8f94a2e140ee8c851222fb4ad"
+        "research_commit": "dfe81d9f1aefb0f8f94a2e140ee8c851222fb4ad",
+        "archive_commit": "8de3f5251a117ca9dad27b6e24a996d08065d53a",
+        "archive_path": "research/openssl-service-dns"
       },
       "finish_condition": "Actually exercise local TLS checks over own synthetic certificate identities; separate chain/hostname and do not expose key material.",
-      "next": "Read original native output and close limited result.",
+      "next": "Close certificate file checks, no repeat CISA or TLS study.",
       "retry_policy": "Do not bypass platform restrictions or duplicate active work.",
       "notice_required": false,
-      "execution_id": "01a23751-fdcd-71ad-b21d-96c6d6b0601f"
+      "execution_id": "01a23751-fdcd-71ad-b21d-96c6d6b0601f",
+      "result": {
+        "platform_duration_ms": 208998,
+        "controls_passed": 6,
+        "network_handshakes": 0
+      }
+    },
+    {
+      "task_id": "httpx-owned-app-response-contract-20261202",
+      "kind": "independent_defensive_application_integration",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:18:10.660Z",
+      "deadline_at": "2026-12-02T16:18:10.660Z",
+      "stage": "Pre-registered; native admission pending.",
+      "checkpoint": {
+        "research_commit": "cec0c30d8446a6f81b6e25fad98fc0ded6a6f5eb"
+      },
+      "finish_condition": "Actual owned in-process app and HTTPX normal integration; compare operator outcomes and persistent job state when 202, 200 and ordinary unavailable occur.",
+      "next": "Check original task, archive, and decide whether any demonstrated issue merits further work.",
+      "retry_policy": "Do not duplicate or re-run a platform stop.",
+      "notice_required": false
     }
   ]
 }
