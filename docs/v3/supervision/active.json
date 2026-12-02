@@ -1422,7 +1422,7 @@
     {
       "task_id": "anyio-worker-shutdown-20261202",
       "kind": "independent_defensive_application_component_regression",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b101ec2-b58c-83ec-89de-0767a6d24033",
         "platform_turn_id": "01a236fb-68f6-76ae-a1ef-f45c02d99c62",
@@ -1430,15 +1430,17 @@
         "research_turn_id": "01a236f8-3e76-75b9-adc2-63e091cd75f3"
       },
       "started_at": "2026-12-02T13:36:08.000Z",
-      "last_progress_at": "2026-12-02T13:39:48.749Z",
+      "last_progress_at": "2026-12-02T13:41:00.000Z",
       "deadline_at": "2026-12-02T14:35:36.766Z",
-      "stage": "Research turn completed with local evidence; distinct original-thread archival turn started. No remote archive confirmed yet.",
+      "stage": "Archive turn completed; parent independently read back the five-line original PASS stdout from private GitHub.",
       "checkpoint": {
         "research_commit": "da735986165bc259bc5bb81d880bfa9a1d2e55f6",
-        "local_commit": "f1e8450fe77b67bd30bc45a6f97ad0c5914e4636"
+        "local_commit": "f1e8450fe77b67bd30bc45a6f97ad0c5914e4636",
+        "archive_commit": "f1e8450fe77b67bd30bc45a6f97ad0c5914e4636",
+        "archive_path": "research/anyio-worker-receipts"
       },
       "finish_condition": "Execute existing AnyIO async task and stream components with benign synthetic jobs; account for completed and unresolved receipts under two shutdown cases.",
-      "next": "Verify remote readback after the archival turn; no test rerun.",
+      "next": "Closed bounded shutdown check; independent patch candidate review continues.",
       "retry_policy": "No duplicate active execution, no retry of platform stops.",
       "notice_required": false,
       "execution_id": "01a236fb-68f6-76ae-a1ef-f45c02d99c62",
@@ -1446,7 +1448,9 @@
         "platform_duration_ms": 184980,
         "normal_committed": 3,
         "cancel_committed": 1,
-        "reported_by_native_only": true
+        "reported_by_native_only": false,
+        "original_stdout_read_back": true,
+        "cancellation_unresolved": 2
       }
     },
     {
