@@ -1,0 +1,143 @@
++ date -u
+Wed Dec  2 12:37:16 UTC 2026
++ for name in php wp mysqld mariadbd mysql
++ command -v php
++ echo 'php absent from PATH'
+php absent from PATH
++ for name in php wp mysqld mariadbd mysql
++ command -v wp
++ echo 'wp absent from PATH'
+wp absent from PATH
++ for name in php wp mysqld mariadbd mysql
++ command -v mysqld
++ echo 'mysqld absent from PATH'
+mysqld absent from PATH
++ for name in php wp mysqld mariadbd mysql
++ command -v mariadbd
++ echo 'mariadbd absent from PATH'
+mariadbd absent from PATH
++ for name in php wp mysqld mariadbd mysql
++ command -v mysql
++ echo 'mysql absent from PATH'
+mysql absent from PATH
++ docker --host=unix:///var/run/docker.sock image ls
+IMAGE   ID             DISK USAGE   CONTENT SIZE   EXTRA
++ docker pull wordpress:7.0-php8.3-apache
+7.0-php8.3-apache: Pulling from library/wordpress
+26c307b5e35a: Pulling fs layer
+0494d45beee5: Pulling fs layer
+60e3a14f5e69: Pulling fs layer
+2bfabad6b2b2: Pulling fs layer
+cb855eea19d7: Pulling fs layer
+84afdefd22c9: Pulling fs layer
+a4213aad90eb: Pulling fs layer
+329c983b5eca: Pulling fs layer
+c9fcf2751ddc: Pulling fs layer
+c04ad35fdccc: Pulling fs layer
+9f76894aae6e: Pulling fs layer
+2f0f7142dcd0: Pulling fs layer
+b0d1a6e64d6a: Pulling fs layer
+4401218f47e8: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+d4a0278748ea: Pulling fs layer
+7f1fe54adea4: Pulling fs layer
+913ae38cd456: Pulling fs layer
+0234771f9570: Pulling fs layer
+9a50e2ded002: Pulling fs layer
+2bfabad6b2b2: Waiting
+cb855eea19d7: Waiting
+84afdefd22c9: Waiting
+a4213aad90eb: Waiting
+329c983b5eca: Waiting
+c9fcf2751ddc: Waiting
+c04ad35fdccc: Waiting
+9f76894aae6e: Waiting
+2f0f7142dcd0: Waiting
+b0d1a6e64d6a: Waiting
+4401218f47e8: Waiting
+4f4fb700ef54: Waiting
+d4a0278748ea: Waiting
+7f1fe54adea4: Waiting
+913ae38cd456: Waiting
+0234771f9570: Waiting
+5756ec610bd0: Pulling fs layer
+d70f416265e4: Pulling fs layer
+f5c5dc4cfd10: Pulling fs layer
+35629f802dfe: Pulling fs layer
+9a50e2ded002: Waiting
+d70f416265e4: Waiting
+f5c5dc4cfd10: Waiting
+35629f802dfe: Waiting
+5756ec610bd0: Waiting
+0494d45beee5: Verifying Checksum
+0494d45beee5: Download complete
+2bfabad6b2b2: Verifying Checksum
+2bfabad6b2b2: Download complete
+cb855eea19d7: Verifying Checksum
+cb855eea19d7: Download complete
+26c307b5e35a: Verifying Checksum
+26c307b5e35a: Download complete
+84afdefd22c9: Verifying Checksum
+84afdefd22c9: Download complete
+a4213aad90eb: Verifying Checksum
+a4213aad90eb: Download complete
+c9fcf2751ddc: Verifying Checksum
+c9fcf2751ddc: Download complete
+329c983b5eca: Verifying Checksum
+329c983b5eca: Download complete
+26c307b5e35a: Pull complete
+9f76894aae6e: Verifying Checksum
+9f76894aae6e: Download complete
+0494d45beee5: Pull complete
+c04ad35fdccc: Verifying Checksum
+c04ad35fdccc: Download complete
+2f0f7142dcd0: Verifying Checksum
+2f0f7142dcd0: Download complete
+b0d1a6e64d6a: Verifying Checksum
+b0d1a6e64d6a: Download complete
+4401218f47e8: Verifying Checksum
+4401218f47e8: Download complete
+4f4fb700ef54: Download complete
+60e3a14f5e69: Verifying Checksum
+60e3a14f5e69: Download complete
+913ae38cd456: Verifying Checksum
+913ae38cd456: Download complete
+0234771f9570: Verifying Checksum
+0234771f9570: Download complete
+9a50e2ded002: Verifying Checksum
+9a50e2ded002: Download complete
+d4a0278748ea: Verifying Checksum
+d4a0278748ea: Download complete
+d70f416265e4: Download complete
+7f1fe54adea4: Verifying Checksum
+f5c5dc4cfd10: Verifying Checksum
+f5c5dc4cfd10: Download complete
+35629f802dfe: Verifying Checksum
+35629f802dfe: Download complete
+5756ec610bd0: Verifying Checksum
+5756ec610bd0: Download complete
+60e3a14f5e69: Pull complete
+2bfabad6b2b2: Pull complete
+cb855eea19d7: Pull complete
+84afdefd22c9: Pull complete
+a4213aad90eb: Pull complete
+329c983b5eca: Pull complete
+c9fcf2751ddc: Pull complete
+c04ad35fdccc: Pull complete
+9f76894aae6e: Pull complete
+2f0f7142dcd0: Pull complete
+b0d1a6e64d6a: Pull complete
+4401218f47e8: Pull complete
+4f4fb700ef54: Pull complete
+d4a0278748ea: Pull complete
+7f1fe54adea4: Pull complete
+913ae38cd456: Pull complete
+0234771f9570: Pull complete
+9a50e2ded002: Pull complete
+5756ec610bd0: Pull complete
+d70f416265e4: Pull complete
+f5c5dc4cfd10: Pull complete
+35629f802dfe: Pull complete
+Digest: sha256:b427cec767f5de2aa649390cb8805aa1fe320e1e0d57fc1f467754edb6cc0a49
+Status: Downloaded newer image for wordpress:7.0-php8.3-apache
+docker.io/library/wordpress:7.0-php8.3-apache

@@ -1,0 +1,41 @@
+11.4: Pulling from library/mariadb
+245c91b0e5fd: Pulling fs layer
+808be4f3a338: Pulling fs layer
+b3685b60d6a5: Pulling fs layer
+32d6d8bf1ab8: Pulling fs layer
+125a8e341b36: Pulling fs layer
+812e508605eb: Pulling fs layer
+253bd8dbc51a: Pulling fs layer
+1230cefc38d5: Pulling fs layer
+125a8e341b36: Waiting
+812e508605eb: Waiting
+253bd8dbc51a: Waiting
+1230cefc38d5: Waiting
+32d6d8bf1ab8: Waiting
+808be4f3a338: Verifying Checksum
+808be4f3a338: Download complete
+32d6d8bf1ab8: Verifying Checksum
+32d6d8bf1ab8: Download complete
+b3685b60d6a5: Verifying Checksum
+b3685b60d6a5: Download complete
+125a8e341b36: Verifying Checksum
+125a8e341b36: Download complete
+245c91b0e5fd: Verifying Checksum
+245c91b0e5fd: Download complete
+253bd8dbc51a: Verifying Checksum
+253bd8dbc51a: Download complete
+1230cefc38d5: Verifying Checksum
+1230cefc38d5: Download complete
+245c91b0e5fd: Pull complete
+808be4f3a338: Pull complete
+812e508605eb: Verifying Checksum
+812e508605eb: Download complete
+b3685b60d6a5: Pull complete
+32d6d8bf1ab8: Pull complete
+125a8e341b36: Pull complete
+812e508605eb: Pull complete
+253bd8dbc51a: Pull complete
+1230cefc38d5: Pull complete
+Digest: sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476
+Status: Downloaded newer image for mariadb:11.4
+docker.io/library/mariadb:11.4

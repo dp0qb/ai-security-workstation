@@ -1,0 +1,17 @@
+https://github.com/woocommerce/woocommerce/releases/download/11.3.1/woocommerce.zip sha256:8fe15ed36796eefd8aebc84363520ea10b95e034071353ba3e4773333f09f278 16848204
+Authentication.php byte match c94688ebb4f2a48c11bf4245aed354fb3ca5a08b462657c0feacc7b4ef3800ed 16722
+		$allowed_origin = is_allowed_http_origin( $origin );
+
+		// Send standard CORS headers.
+		$server->send_header( 'Access-Control-Allow-Methods', 'OPTIONS, GET, POST, PUT, PATCH, DELETE' );
+		if ( $allowed_origin ) {
+			$server->send_header( 'Access-Control-Allow-Credentials', 'true' );
+		}
+		$server->send_header( 'Vary', 'Origin', false );
+
+		// Allow preflight requests, certain http origins, and any origin if a cart token is present. Preflight requests
+		// are allowed because we'll be unable to validate cart token headers at that point.
+		if ( $this->is_preflight() || CartTokenUtils::validate_cart_token( $this->get_cart_token( $request ) ) || $allowed_origin ) {
+			$server->send_header( 'Access-Control-Allow-Origin', $origin );
+		}
+23:	public function test_cors_credentials( string $origin_type, string $token_type, bool $allow_origin, bool $allow_credentials ): void {

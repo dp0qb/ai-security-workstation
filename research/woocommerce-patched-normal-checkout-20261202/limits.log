@@ -1,0 +1,6 @@
++ set -eu
++ docker info --format 'driver={{.CgroupDriver}} version={{.CgroupVersion}} memory={{.MemoryLimit}} cpu-quota={{.CPUCfsQuota}} pids={{.PidsLimit}}'
+driver=none version=2 memory=false cpu-quota=false pids=false
++ docker image inspect --format '{{join .RepoDigests " "}}' wordpress:7.0-php8.3-apache mariadb:11.4
+wordpress@sha256:b427cec767f5de2aa649390cb8805aa1fe320e1e0d57fc1f467754edb6cc0a49
+mariadb@sha256:221c31c85c2243416cd7067326bc803694243bcf1d1edd3e655bee3e3124a476
