@@ -1946,25 +1946,53 @@
     {
       "task_id": "memorybio-tls-application-receipt-20261202",
       "kind": "independent_defensive_runtime_protocol_integration",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b103bff-b4c4-83ec-8f62-f4df39b7d022",
         "platform_turn_id": "01a2376a-71e3-708f-a53a-20c4edabef4f",
         "task_link": "https://chatgpt.com/c/6b103bff-b4c4-83ec-8f62-f4df39b7d022"
       },
       "started_at": "2026-12-02T15:40:53.000Z",
-      "last_progress_at": "2026-12-02T15:41:04.826Z",
+      "last_progress_at": "2026-12-02T15:51:51.000Z",
       "deadline_at": "2026-12-02T16:40:11.952Z",
-      "stage": "Native turn inProgress",
+      "stage": "Four actual TLS 1.3 application cases; success distinguished from unknown business result and verification refusals.",
       "checkpoint": {
         "research_commit": "d26c3e868a9b3bc9bac146603506fa8cd283e382",
-        "tls_reference": "8de3f5251a117ca9dad27b6e24a996d08065d53a"
+        "tls_reference": "8de3f5251a117ca9dad27b6e24a996d08065d53a",
+        "archive_commit": "b41b42aa22058791d0ddcb802b690623be73f167",
+        "archive_path": "research/openssl-service-dns/memorybio"
       },
       "finish_condition": "Execute actual Python TLS handshake off-network, then demonstrate application data only released on intended authenticated normal connection, preserving ordinary refusal diagnostics.",
-      "next": "Read actual result and archive; do not restart CISA network troubleshooting.",
+      "next": "Close local TLS thread after wire-equivalent in-memory exchange.",
       "retry_policy": "No duplicate active operation or bypass of platform stops.",
       "notice_required": false,
-      "execution_id": "01a2376a-71e3-708f-a53a-20c4edabef4f"
+      "execution_id": "01a2376a-71e3-708f-a53a-20c4edabef4f",
+      "result": {
+        "platform_duration_ms": 658224,
+        "controls_passed": 4,
+        "real_tls_handshakes_completed": 2,
+        "real_network": false
+      }
+    },
+    {
+      "task_id": "idna-config-normalization-20261202",
+      "kind": "independent_defensive_runtime_dependency_behavior",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:52:31.179Z",
+      "deadline_at": "2026-12-02T16:52:31.179Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "a6fc9d9bcb8ca1453b7d40bbd33ceb064e5734a8"
+      },
+      "finish_condition": "Actually execute maintained IDNA package and runtime codecs in ordinary local configuration cases and report interoperability implications.",
+      "next": "Read original and archive. No target access or spoofing exercise.",
+      "retry_policy": "No duplicates or retry of platform stops.",
+      "notice_required": false
     }
   ]
 }
