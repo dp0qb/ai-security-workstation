@@ -1731,24 +1731,53 @@
     {
       "task_id": "node-report-data-validation-20261202",
       "kind": "independent_defensive_generated_tool_review",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b103080-cb2c-83ec-9d7d-61ac4219d01b",
         "platform_turn_id": "01a2373d-880a-72a5-9487-add448201ee2",
         "task_link": "https://chatgpt.com/c/6b103080-cb2c-83ec-9d7d-61ac4219d01b"
       },
       "started_at": "2026-12-02T14:51:50.000Z",
-      "last_progress_at": "2026-12-02T14:52:00.720Z",
+      "last_progress_at": "2026-12-02T14:55:50.000Z",
       "deadline_at": "2026-12-02T15:51:19.804Z",
-      "stage": "Native turn inProgress",
+      "stage": "Generated tool candidate preserves previous output on all 14 invalid inputs; three positive cases exact.",
       "checkpoint": {
-        "research_commit": "48d8fbbba49a8bdc1ee81f3c578359e692081b7d"
+        "research_commit": "48d8fbbba49a8bdc1ee81f3c578359e692081b7d",
+        "archive_commit": "86f1bf958a9cfa1d5b9d937f9ebec3cd35ab1053",
+        "archive_path": "research/node-summary-integrity"
       },
       "finish_condition": "Review generated reporting CLI for explicitly defined numeric and file integrity contract, run tests and implement narrow defensive patch only if supported.",
-      "next": "Verify actual original results and preserve archive.",
+      "next": "Close generated tool check, no production rollout.",
       "retry_policy": "No duplicate runs or bypass of platform stops.",
       "notice_required": false,
-      "execution_id": "01a2373d-880a-72a5-9487-add448201ee2"
+      "execution_id": "01a2373d-880a-72a5-9487-add448201ee2",
+      "result": {
+        "platform_duration_ms": 240246,
+        "positive_pass": 3,
+        "negative_pass": 14,
+        "old_wrong_overwrites": 12
+      }
+    },
+    {
+      "task_id": "vendor-revision-report-integration-20261202",
+      "kind": "independent_defensive_product_evidence_integration",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T14:56:21.411Z",
+      "deadline_at": "2026-12-02T15:56:21.411Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "4d7ab45fcde66f60867c9334e155daaf403fbb71",
+        "reference_commit": "8c211aeee56d7a679098547f635e859a6a8511b3"
+      },
+      "finish_condition": "Combine existing native Ubuntu comparison checks and real offline report entry on a narrowly supported historical notice; demonstrate clear and conservative rendered outputs.",
+      "next": "Check actual results and preserve independent candidate.",
+      "retry_policy": "No duplicate active task and no retry of platform stopped tasks.",
+      "notice_required": false
     }
   ]
 }
