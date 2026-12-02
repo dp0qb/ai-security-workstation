@@ -1638,22 +1638,24 @@
     {
       "task_id": "node-permission-evidence-export-20261202",
       "kind": "independent_defensive_app_control",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b102660-06a8-83ec-b98f-696e44976032",
+        "platform_turn_id": "01a23715-f9a5-712a-8017-ed0142c2f51b",
+        "task_link": "https://chatgpt.com/c/6b102660-06a8-83ec-b98f-696e44976032"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T14:08:09.514Z",
+      "started_at": "2026-12-02T14:08:37.000Z",
+      "last_progress_at": "2026-12-02T14:08:46.848Z",
       "deadline_at": "2026-12-02T15:08:09.514Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "1be92f4c5112e6d1f91ff140aa75f4a3434b349d"
       },
       "finish_condition": "Actual local Node process full normal export and documented allow/deny business observations, no sandbox bypass testing.",
       "next": "Verify original runtime and ship supported configuration as a study only.",
       "retry_policy": "Do not duplicate or bypass platform stops.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a23715-f9a5-712a-8017-ed0142c2f51b"
     }
   ]
 }
