@@ -1915,24 +1915,54 @@
     {
       "task_id": "npm-optional-platform-inventory-20261202",
       "kind": "independent_defensive_supply_chain_runtime_inventory",
-      "state": "running",
+      "state": "completed",
       "origin": {
         "thread_id": "6b103953-e99c-83ec-a002-b74ad1a8d00f",
         "platform_turn_id": "01a23760-00c4-77a4-a611-1a62023fca89",
         "task_link": "https://chatgpt.com/c/6b103953-e99c-83ec-a002-b74ad1a8d00f"
       },
       "started_at": "2026-12-02T15:29:29.000Z",
-      "last_progress_at": "2026-12-02T15:29:41.130Z",
+      "last_progress_at": "2026-12-02T15:39:32.000Z",
       "deadline_at": "2026-12-02T16:28:59.851Z",
-      "stage": "Native turn inProgress",
+      "stage": "Six actual local installations and npm listings distinguish retention in lock vs physical installation.",
       "checkpoint": {
-        "research_commit": "995e7ebf173816d713429f01abf7e245927f901e"
+        "research_commit": "995e7ebf173816d713429f01abf7e245927f901e",
+        "archive_commit": "37d6efee0ef150b5d2614c67cc558460a0afd605",
+        "archive_path": "research/npm-optional-platform-inventory"
       },
       "finish_condition": "Run local npm install and observe lock entries and actual installed paths for required/optional/platform-specific dependencies.",
-      "next": "Read original outputs and archive.",
+      "next": "Conclude platform-specific npm inventory result without rerunning.",
       "retry_policy": "Do not duplicate active work or repeat platform stops.",
       "notice_required": false,
-      "execution_id": "01a23760-00c4-77a4-a611-1a62023fca89"
+      "execution_id": "01a23760-00c4-77a4-a611-1a62023fca89",
+      "result": {
+        "platform_duration_ms": 602586,
+        "installs": 6,
+        "list_commands": 12,
+        "lock_optional_overcount_default": 1,
+        "lock_optional_overcount_omit": 2
+      }
+    },
+    {
+      "task_id": "memorybio-tls-application-receipt-20261202",
+      "kind": "independent_defensive_runtime_protocol_integration",
+      "state": "queued",
+      "origin": {
+        "thread_id": null,
+        "platform_turn_id": null
+      },
+      "started_at": null,
+      "last_progress_at": "2026-12-02T15:40:11.952Z",
+      "deadline_at": "2026-12-02T16:40:11.952Z",
+      "stage": "Pre-registered; admission pending.",
+      "checkpoint": {
+        "research_commit": "d26c3e868a9b3bc9bac146603506fa8cd283e382",
+        "tls_reference": "8de3f5251a117ca9dad27b6e24a996d08065d53a"
+      },
+      "finish_condition": "Execute actual Python TLS handshake off-network, then demonstrate application data only released on intended authenticated normal connection, preserving ordinary refusal diagnostics.",
+      "next": "Read actual result and archive; do not restart CISA network troubleshooting.",
+      "retry_policy": "No duplicate active operation or bypass of platform stops.",
+      "notice_required": false
     }
   ]
 }
