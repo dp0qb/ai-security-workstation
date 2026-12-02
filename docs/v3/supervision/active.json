@@ -2037,22 +2037,24 @@
     {
       "task_id": "npm-spdx-policy-eval-20261202",
       "kind": "independent_defensive_supply_chain_policy_regression",
-      "state": "queued",
+      "state": "running",
       "origin": {
-        "thread_id": null,
-        "platform_turn_id": null
+        "thread_id": "6b104100-a35c-83ec-b7b0-77323b4a9005",
+        "platform_turn_id": "01a2377d-fc64-74fd-b2e9-717aa1859bb4",
+        "task_link": "https://chatgpt.com/c/6b104100-a35c-83ec-b7b0-77323b4a9005"
       },
-      "started_at": null,
-      "last_progress_at": "2026-12-02T16:01:36.449Z",
+      "started_at": "2026-12-02T16:02:14.000Z",
+      "last_progress_at": "2026-12-02T16:02:26.360Z",
       "deadline_at": "2026-12-02T17:01:36.449Z",
-      "stage": "Pre-registered; native admission pending.",
+      "stage": "Native turn inProgress",
       "checkpoint": {
         "research_commit": "7e1167a88ae5dfb90d7d9135c70f0f61114509b6"
       },
       "finish_condition": "Use actual npm distribution SPDX parser and test expression semantics against explicitly hypothetical local admission rules.",
       "next": "Read original evidence; never infer a real legal outcome.",
       "retry_policy": "No retry of platform stops or duplicate executions.",
-      "notice_required": false
+      "notice_required": false,
+      "execution_id": "01a2377d-fc64-74fd-b2e9-717aa1859bb4"
     }
   ]
 }
