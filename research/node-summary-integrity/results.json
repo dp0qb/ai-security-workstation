@@ -1,0 +1,685 @@
+{
+  "node": "v24.22.3",
+  "runs": [
+    {
+      "program": "node-permission-export",
+      "case": "ordinary",
+      "input": "[2,3,7]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/ordinary/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/ordinary/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/ordinary/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/ordinary/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":3,\"total\":12}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-permission-export",
+      "case": "empty",
+      "input": "[]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/empty/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/empty/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/empty/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/empty/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":0,\"total\":0}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-permission-export",
+      "case": "boundary",
+      "input": "[0,9007199254740990,1]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/boundary/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/boundary/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/boundary/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/boundary/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":3,\"total\":9007199254740991}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-permission-export",
+      "case": "text",
+      "input": "[2,\"3\"]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/text/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/text/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/text/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/text/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":\"23\"}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "null",
+      "input": "[2,null]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/null/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/null/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/null/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/null/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":2}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "negative",
+      "input": "[-1]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/negative/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/negative/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/negative/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/negative/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":-1}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "fraction",
+      "input": "[0.25]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/fraction/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/fraction/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/fraction/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/fraction/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":0.25}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "rounded-fraction",
+      "input": "[1.0000000000000001]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/rounded-fraction/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/rounded-fraction/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/rounded-fraction/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/rounded-fraction/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":1}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "range",
+      "input": "[9007199254740992]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/range/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/range/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/range/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/range/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":9007199254740992}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "total",
+      "input": "[9007199254740991,2]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/total/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/total/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/total/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/total/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":9007199254740992}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "object",
+      "input": "{}",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/object/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/object/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/object/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/object/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs:4\nconst summary = { count: amounts.length, total: amounts.reduce((a, b) => a + b, 0) };\n                                                        ^\n\nTypeError: amounts.reduce is not a function\n    at Object.<anonymous> (/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs:4:57)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47\n\nNode.js v24.22.3\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-permission-export",
+      "case": "truncated",
+      "input": "[2,",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/truncated/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/truncated/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/truncated/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/truncated/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "<anonymous_script>:1\n[2,\n\nSyntaxError: Unexpected end of JSON input\n    at JSON.parse (<anonymous>)\n    at Object.<anonymous> (/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs:3:22)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47\n\nNode.js v24.22.3\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-permission-export",
+      "case": "nested",
+      "input": "[[]]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/nested/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/nested/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/nested/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/nested/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":\"0\"}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "boolean",
+      "input": "[true]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/boolean/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/boolean/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/boolean/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/boolean/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":1}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "decimal-spelling",
+      "input": "[1.0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/decimal-spelling/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/decimal-spelling/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/decimal-spelling/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/decimal-spelling/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":1}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "exponent-spelling",
+      "input": "[1e0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/exponent-spelling/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/exponent-spelling/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/exponent-spelling/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/exponent-spelling/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":1}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-permission-export",
+      "case": "signed-zero",
+      "input": "[-0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-permission-export/signed-zero/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-permission-export/signed-zero/summary.json",
+        "/workspace/ai-security-workstation/research/node-permission-export/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-permission-export/signed-zero/input.json",
+        "/tmp/tmp0wapurjv/node-permission-export/signed-zero/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":1,\"total\":0}\n",
+      "contract_met": false
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "ordinary",
+      "input": "[2,3,7]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/ordinary/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/ordinary/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/ordinary/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/ordinary/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":3,\"total\":12}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "empty",
+      "input": "[]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/empty/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/empty/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/empty/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/empty/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":0,\"total\":0}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "boundary",
+      "input": "[0,9007199254740990,1]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/boundary/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/boundary/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/boundary/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/boundary/summary.json"
+      ],
+      "exit": 0,
+      "stdout": "exported\n",
+      "stderr": "",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":3,\"total\":9007199254740991}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "text",
+      "input": "[2,\"3\"]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/text/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/text/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/text/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/text/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "null",
+      "input": "[2,null]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/null/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/null/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/null/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/null/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "negative",
+      "input": "[-1]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/negative/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/negative/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/negative/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/negative/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "fraction",
+      "input": "[0.25]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/fraction/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/fraction/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/fraction/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/fraction/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "rounded-fraction",
+      "input": "[1.0000000000000001]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/rounded-fraction/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/rounded-fraction/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/rounded-fraction/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/rounded-fraction/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "range",
+      "input": "[9007199254740992]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/range/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/range/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/range/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/range/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "total",
+      "input": "[9007199254740991,2]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/total/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/total/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/total/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/total/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "total exceeds safe integer range\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "object",
+      "input": "{}",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/object/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/object/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/object/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/object/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "truncated",
+      "input": "[2,",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/truncated/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/truncated/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/truncated/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/truncated/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Unexpected end of JSON input\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "nested",
+      "input": "[[]]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/nested/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/nested/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/nested/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/nested/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "boolean",
+      "input": "[true]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/boolean/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/boolean/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/boolean/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/boolean/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "decimal-spelling",
+      "input": "[1.0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/decimal-spelling/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/decimal-spelling/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/decimal-spelling/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/decimal-spelling/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "exponent-spelling",
+      "input": "[1e0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/exponent-spelling/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/exponent-spelling/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/exponent-spelling/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/exponent-spelling/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    },
+    {
+      "program": "node-summary-integrity",
+      "case": "signed-zero",
+      "input": "[-0]",
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "--permission",
+        "--allow-fs-read=/tmp/tmp0wapurjv/node-summary-integrity/signed-zero/input.json",
+        "--allow-fs-write=/tmp/tmp0wapurjv/node-summary-integrity/signed-zero/summary.json",
+        "/workspace/ai-security-workstation/research/node-summary-integrity/summarize.cjs",
+        "/tmp/tmp0wapurjv/node-summary-integrity/signed-zero/input.json",
+        "/tmp/tmp0wapurjv/node-summary-integrity/signed-zero/summary.json"
+      ],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "expected an array of nonnegative safe integer literals\n",
+      "before": "{\"count\":2,\"total\":18}\n",
+      "after": "{\"count\":2,\"total\":18}\n",
+      "contract_met": true
+    }
+  ]
+}
